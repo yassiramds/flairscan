@@ -40,7 +40,7 @@ NOISE = re.compile(
     r"\b(vs\.?|v\.|o/u|over/under|spread|map \d|game \d|set \d|up or down|"
     r"nba|nfl|nhl|mlb|ncaa|epl|ufc|atp|wta|premier league|la liga|serie a|bundesliga|"
     r"champions league|counter-strike|cs2|dota|valorant|league of legends|lol:|pgl|esl|blast|iem|major|"
-    r"points|rebounds|assists|touchdowns?|goals?|win on 20\d\d|price of|highest temperature)\b",
+    r"(bitcoin|btc|ethereum|eth|solana|xrp|dogecoin) (dip|reach|above|below|hit)|points|rebounds|assists|touchdowns?|goals?|win on 20\d\d|price of|highest temperature)\b",
     re.I)
 KALSHI_NOISE_CATS = {"Sports", "Crypto", "Commodities", "Financials", "Climate and Weather"}
 KALSHI_NOISE_PREFIX = ("KXMVE",)  # parlays multi-sports
