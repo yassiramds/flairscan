@@ -1,7 +1,7 @@
 name: FlairScan
 on:
   schedule:
-    - cron: "*/30 * * * *"   # toutes les 30 min (GitHub peut décaler de quelques minutes)
+    - cron: "13,43 * * * *"   # minutes impaires : GitHub saute souvent les crons pile à :00/:30
   workflow_dispatch:
 permissions:
   contents: write
