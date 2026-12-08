@@ -56,3 +56,44 @@
    63 % → 40 % en 24 h · volume 24 h 11,900 $
    https://kalshi.com/markets/kxalbumequiv
 ```
+
+## Scan du 08/12/2026 21:13
+
+```
+[ 71] 🎯 Flux Kalshi · Kalshi · 08/12 21:12
+   Will Steven Cheung be out as White House Communications Director before 2027?
+   6,402 $ échangés en 24 h sur « YES — Steven Cheung » à 7 % — 75 % de tout le volume historique du marché [Politics]
+   https://kalshi.com/markets/kxtrumpadminleave
+
+[ 66] 🕵️ Wallet frais · Polymarket · 08/12 17:15
+   Jensen Huang announced resignation or removal again by March 31, 2027?
+   14,843 $ sur « Yes » à 35 % → gain potentiel 42,857 $ (1 ordre(s))
+   Portefeuille ibdsh — créé il y a 14.0 j, 10 trades au total
+   https://polymarket.com/market/jensen-huang-announced-resignation-or-removal-again-by-march-31-2027
+
+[ 57] 🚀 Envolée de cote · Kalshi · 08/12 21:12
+   Who will run for the Democratic presidential nomination in 2028? — Alexandria Ocasio-Cortez
+   32 % → 5 % en 24 h · volume 24 h 33,624 $
+   https://kalshi.com/markets/kx2028drun
+
+[ 47] 🕵️ Wallet frais · Polymarket · 08/12 16:42
+   Will J.D. Vance win the 2028 Republican presidential nomination?
+   3,185 $ sur « Yes » à 34 % → gain potentiel 9,321 $ (1 ordre(s))
+   Portefeuille bubblyfalcon1648 — créé il y a 19.9 j, 232 trades au total
+   https://polymarket.com/market/will-jd-vance-win-the-2028-republican-presidential-nomination
+
+[ 45] 🚀 Envolée de cote · Kalshi · 08/12 21:12
+   Will Alexandria Ocasio-Cortez announce a run for the Class 3 United States Senate seat from New York in 2028?
+   61 % → 99 % en 24 h · volume 24 h 9,728 $
+   https://kalshi.com/markets/kxnysenrun
+
+[ 34] 🚀 Envolée de cote · Kalshi · 08/12 21:12
+   Will Alexandria Ocasio-Cortez be the Democratic nominee for the Senate in New York?
+   58 % → 87 % en 24 h · volume 24 h 62,412 $
+   https://kalshi.com/markets/kxsenatenyd
+
+[ 32] 🚀 Envolée de cote · Kalshi · 08/12 21:12
+   Will the statewide average value of Iowa farmland for 2026 be above $11,750/acre? — Above $11,750/acre
+   70 % → 97 % en 24 h · volume 24 h 5,810 $
+   https://kalshi.com/markets/kxiafarmland
+```
