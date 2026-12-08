@@ -27,3 +27,32 @@
    50 % → 30 % en 24 h · volume 24 h 5,215 $
    https://kalshi.com/markets/kxggwinner
 ```
+
+## Scan du 08/12/2026 12:45
+
+```
+[100] 🚀 Envolée de cote · Polymarket · 08/12 12:44
+   Will Elon Musk post 380-399 tweets from December 1 to December 8, 2026?
+   17 % → 80 % en 24 h · volume 24 h 81,781 $
+   https://polymarket.com/event/elon-musk-of-tweets-december-1-december-8-2026
+
+[ 65] 🚀 Envolée de cote · Kalshi · 08/12 12:44
+   Will Melatonin win Best Dance/Electronic Recording at the Grammys?
+   12 % → 46 % en 24 h · volume 24 h 6,304 $
+   https://kalshi.com/markets/kxgrammy
+
+[ 37] 🎯 Flux Kalshi · Kalshi · 08/12 12:44
+   The Angry Birds Movie 3 Rotten Tomatoes score?
+   9,493 $ échangés en 24 h sur « YES — Above 60 » à 35 % — 43 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+
+[ 31] 🚀 Envolée de cote · Kalshi · 08/12 12:44
+   2027 Best Picture Oscar nominations? — Dune: Part Three
+   62 % → 36 % en 24 h · volume 24 h 23,255 $
+   https://kalshi.com/markets/kxoscarnompic
+
+[ 27] 🚀 Envolée de cote · Kalshi · 08/12 12:44
+   Will NITROUS by Don Toliver have above 160000 Album Equivalent Units during the December 04, 2026 - December 10, 2026 tracking week? — Above 160K
+   63 % → 40 % en 24 h · volume 24 h 11,900 $
+   https://kalshi.com/markets/kxalbumequiv
+```
