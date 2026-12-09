@@ -1,7 +1,9 @@
 name: FlairScan
+# Un « job » tourne ~5 h 45 et scanne toutes les 15 min. Le cron horaire ne sert qu'à relancer
+# la boucle quand elle se termine (GitHub n'en garde qu'un seul en attente grâce à `concurrency`).
 on:
   schedule:
-    - cron: "13,43 * * * *"   # minutes impaires : GitHub saute souvent les crons pile à :00/:30
+    - cron: "17 * * * *"
   workflow_dispatch:
 permissions:
   contents: write
@@ -11,7 +13,7 @@ concurrency:
 jobs:
   scan:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 355
     env:
       TZ: Europe/Paris
       NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
@@ -20,12 +22,16 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Scan
-        run: python3 flairscan.py
-      - name: Sauvegarder l'état et les alertes
-        if: always()
+      - name: Boucle de scan (toutes les 15 min)
         run: |
           git config user.name "flairscan-bot"
           git config user.email "flairscan-bot@users.noreply.github.com"
-          git add -A flairscan_state.json alertes.md alertes.jsonl 2>/dev/null || true
-          git diff --cached --quiet || (git commit -m "scan $(date '+%d/%m %H:%M')" && git pull --rebase -q && git push -q)
+          end=$((SECONDS + 5*3600 + 30*60))
+          while [ $SECONDS -lt $end ]; do
+            git pull -q --rebase || true
+            timeout 600 python3 flairscan.py || echo "scan en erreur, on continue"
+            git add -A flairscan_state.json alertes.md alertes.jsonl 2>/dev/null || true
+            git diff --cached --quiet || (git commit -qm "scan $(date '+%d/%m %H:%M')" && (git push -q || (git pull -q --rebase && git push -q)))
+            [ $((SECONDS + 900)) -lt $end ] || break
+            sleep 900
+          done

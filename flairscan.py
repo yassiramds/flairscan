@@ -316,7 +316,7 @@ def notify(a):
             msg += f"\nPortefeuille {a['who']} : créé il y a {a.get('wallet_age_days','?')} j, {a.get('wallet_trades','?')} trades"
     else:
         msg = f"{a['title']}\n{a['prev']*100:.0f} % → {a['price']*100:.0f} % en {a['window']}"
-    push(title, msg, a.get("url"), priority=4 if a["score"] >= 75 else 3)
+    push(title, msg, a.get("url"), priority=3 if a["score"] >= 75 else 2)  # 3 = son normal, 2 = discret
 
 
 # ---------------------------------------------------------------- suivi des paris jusqu'au résultat
@@ -387,7 +387,7 @@ def check_watch(state, notify_on=True):
             msg += f"\n({rest} pari(s) encore en attente)"
         lines_out.append(title + "\n" + msg)
         if notify_on:
-            push(title, msg, f"https://polymarket.com/profile/{wallet}", priority=4, tags=["checkered_flag"])
+            push(title, msg, f"https://polymarket.com/profile/{wallet}", priority=3, tags=["checkered_flag"])
     return lines_out
 
 
