@@ -256,3 +256,12 @@
    61 % → 81 % en 24 h · volume 24 h 6,726 $
    https://kalshi.com/markets/kxroleinproductiondoomsday
 ```
+
+## Scan du 09/12/2026 16:57
+
+```
+[ 38] 🚀 Envolée de cote · Polymarket · 09/12 16:57
+   Will Predict.fun launch a token by December 31, 2026?
+   66 % → 98 % en 24 h · volume 24 h 75,903 $
+   https://polymarket.com/event/will-predictfun-launch-a-token-by
+```
