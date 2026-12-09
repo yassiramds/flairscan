@@ -229,3 +229,12 @@
    34 % → 62 % en 24 h · volume 24 h 8,428 $
    https://kalshi.com/markets/kxgtaonline
 ```
+
+## Scan du 09/12/2026 15:41
+
+```
+[ 43] 🚀 Envolée de cote · Polymarket · 09/12 15:41
+   Will Vesna Spasojević Brkić be the next Prime Minister of Serbia?
+   8 % → 23 % en 1 h · volume 24 h 78,085 $
+   https://polymarket.com/event/next-prime-minister-of-serbia-20260629223938642
+```
