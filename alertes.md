@@ -302,3 +302,17 @@
    63 % → 42 % en 24 h · volume 24 h 9,113 $
    https://kalshi.com/markets/kxfedcombo
 ```
+
+## Scan du 09/12/2026 19:45
+
+```
+[ 54] 🎯 Flux Kalshi · Kalshi · 09/12 19:44
+   Will Gina Hinojosa be Time Person of the Year in 2026?
+   5,404 $ échangés en 24 h sur « YES — Gina Hinojosa » à 15 % — 46 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxtime
+
+[ 31] 🚀 Envolée de cote · Kalshi · 09/12 19:44
+   How many dissenting votes at the next Fed meeting? — 0
+   68 % → 42 % en 24 h · volume 24 h 16,306 $
+   https://kalshi.com/markets/kxfomcdissentcount
+```
