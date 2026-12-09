@@ -265,3 +265,12 @@
    66 % → 98 % en 24 h · volume 24 h 75,903 $
    https://polymarket.com/event/will-predictfun-launch-a-token-by
 ```
+
+## Scan du 09/12/2026 17:12
+
+```
+[ 58] 🚀 Envolée de cote · Polymarket · 09/12 17:12
+   Will Elon Musk post 140-164 tweets from December 7 to December 9, 2026?
+   28 % → 0 % en 24 h · volume 24 h 73,516 $
+   https://polymarket.com/event/elon-musk-of-tweets-december-7-december-9-2026
+```
