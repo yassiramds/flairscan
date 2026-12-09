@@ -274,3 +274,22 @@
    28 % → 0 % en 24 h · volume 24 h 73,516 $
    https://polymarket.com/event/elon-musk-of-tweets-december-7-december-9-2026
 ```
+
+## Scan du 09/12/2026 18:14
+
+```
+[ 76] 🚀 Envolée de cote · Polymarket · 09/12 18:13
+   Will Elon Musk post 115-139 tweets from December 7 to December 9, 2026?
+   43 % → 0 % en 24 h · volume 24 h 72,541 $
+   https://polymarket.com/event/elon-musk-of-tweets-december-7-december-9-2026
+
+[ 27] 🚀 Envolée de cote · Kalshi · 09/12 18:13
+   Will it be reported by any of the Source Agencies that the House Democratic Caucus adopts a rule limiting how long a member may serve as chair or ranking member of a House committee before Feb 1, 2027? — Yes
+   76 % → 99 % en 24 h · volume 24 h 5,557 $
+   https://kalshi.com/markets/kxdemtermlimits
+
+[ 25] 🚀 Envolée de cote · Kalshi · 09/12 18:13
+   Will Grand Theft Auto VI win the 2026 Game Award for Best Action/Adventure?
+   70 % → 91 % en 24 h · volume 24 h 8,060 $
+   https://kalshi.com/markets/kxgameawards
+```
