@@ -97,3 +97,73 @@
    70 % → 97 % en 24 h · volume 24 h 5,810 $
    https://kalshi.com/markets/kxiafarmland
 ```
+
+## Scan du 09/12/2026 05:48
+
+```
+[100] 🚀 Envolée de cote · Polymarket · 09/12 05:48
+   Will Jugoslav Gašić be the next Prime Minister of Serbia?
+   13 % → 82 % en 24 h · volume 24 h 68,265 $
+   https://polymarket.com/event/next-prime-minister-of-serbia-20260629223938642
+
+[ 99] 🚀 Envolée de cote · Kalshi · 09/12 05:48
+   Will NITROUS by Don Toliver have above 180000 Album Equivalent Units during the December 04, 2026 - December 10, 2026 tracking week? — Above 180K
+   5 % → 67 % en 24 h · volume 24 h 5,472 $
+   https://kalshi.com/markets/kxalbumequiv
+
+[ 87] 🕵️ Wallet frais · Polymarket · 08/12 21:41
+   Will there be no change in Fed interest rates after the December 2026 meeting?
+   4,140 $ sur « Yes » à 2 % → gain potentiel 259,444 $ (1 ordre(s))
+   Portefeuille niftypanda2578 — créé il y a 2.4 j, 1 trades au total
+   https://polymarket.com/market/will-there-be-no-change-in-fed-interest-rates-after-the-december-2026-meeting-20260729232808635
+
+[ 76] 🚀 Envolée de cote · Kalshi · 09/12 05:48
+   Will Andrew Clyde win the House Freedom Caucus Chair election for the 120th Congress?
+   35 % → 99 % en 24 h · volume 24 h 11,019 $
+   https://kalshi.com/markets/kxhfcchair
+
+[ 75] 🚀 Envolée de cote · Kalshi · 09/12 05:48
+   Will NITROUS by Don Toliver have above 160000 Album Equivalent Units during the December 04, 2026 - December 10, 2026 tracking week? — Above 160K
+   36 % → 99 % en 24 h · volume 24 h 16,352 $
+   https://kalshi.com/markets/kxalbumequiv
+
+[ 67] 🚀 Envolée de cote · Kalshi · 09/12 05:48
+   Who will run for the Democratic presidential nomination in 2028? — Alexandria Ocasio-Cortez
+   41 % → 6 % en 24 h · volume 24 h 42,555 $
+   https://kalshi.com/markets/kx2028drun
+
+[ 62] 🚀 Envolée de cote · Kalshi · 09/12 05:48
+   Will Alexandria Ocasio-Cortez announce a run for the Class 3 United States Senate seat from New York in 2028?
+   47 % → 99 % en 24 h · volume 24 h 9,234 $
+   https://kalshi.com/markets/kxnysenrun
+
+[ 56] 🚀 Envolée de cote · Kalshi · 09/12 05:48
+   Will Steven Cheung be out as White House Communications Director before 2027?
+   3 % → 29 % en 24 h · volume 24 h 66,636 $
+   https://kalshi.com/markets/kxtrumpadminleave
+
+[ 55] 🚀 Envolée de cote · Polymarket · 09/12 05:48
+   Will Dejan Šoškić be the next Prime Minister of Serbia?
+   37 % → 11 % en 24 h · volume 24 h 75,958 $
+   https://polymarket.com/event/next-prime-minister-of-serbia-20260629223938642
+
+[ 54] 🚀 Envolée de cote · Kalshi · 09/12 05:48
+   Will Grand Theft Auto VI be the #1 rank on Google’s Year in Search 2026 Global - Games list?
+   86 % → 41 % en 24 h · volume 24 h 7,065 $
+   https://kalshi.com/markets/kxgooglesearch
+
+[ 37] 🎯 Flux Kalshi · Kalshi · 09/12 05:48
+   The Angry Birds Movie 3 Rotten Tomatoes score?
+   9,379 $ échangés en 24 h sur « YES — Above 60 » à 35 % — 43 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+
+[ 32] 🚀 Envolée de cote · Kalshi · 09/12 05:48
+   Will Alexandria Ocasio-Cortez be the Democratic nominee for the Senate in New York?
+   59 % → 86 % en 24 h · volume 24 h 68,375 $
+   https://kalshi.com/markets/kxsenatenyd
+
+[ 25] 🚀 Envolée de cote · Kalshi · 09/12 05:48
+   Will Hawaii’s total visitor arrivals for 2026 be above 9.6 million? — Above 9.6 million
+   97 % → 76 % en 24 h · volume 24 h 7,202 $
+   https://kalshi.com/markets/kxhivisitors
+```
