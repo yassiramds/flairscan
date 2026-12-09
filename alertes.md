@@ -167,3 +167,65 @@
    97 % → 76 % en 24 h · volume 24 h 7,202 $
    https://kalshi.com/markets/kxhivisitors
 ```
+
+## Scan du 09/12/2026 15:11
+
+```
+[100] 🚀 Envolée de cote · Polymarket · 09/12 15:11
+   Will Flávio Bolsonaro be the #1 searched person on Google this year?
+   17 % → 100 % en 24 h · volume 24 h 105,392 $
+   https://polymarket.com/event/1-searched-person-on-google-this-year-20260717214320563
+
+[100] 🚀 Envolée de cote · Kalshi · 09/12 15:11
+   Will Gina Hinojosa be the top ActBlue fundraiser on Dec 11 at 10:00 AM ET?
+   83 % → 6 % en 24 h · volume 24 h 10,434 $
+   https://kalshi.com/markets/kxactbluetop
+
+[ 97] 🕵️ Wallet frais · Polymarket · 09/12 09:40
+   Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?
+   9,389 $ sur « Yes » à 1 % → gain potentiel 839,897 $ (2 ordre(s))
+   Portefeuille terry998 — créé il y a 13.7 j, 1 trades au total
+   https://polymarket.com/market/will-the-fed-increase-interest-rates-by-50-bps-after-the-december-2026-meeting-20260729232808637
+
+[ 94] 💰 Gros pari improbable · Polymarket · 09/12 14:46
+   Will the Fed increase interest rates by 25 bps after the December 2026 meeting?
+   36,158 $ sur « No » à 2 % → gain potentiel 1,591,299 $ (15 ordre(s))
+   Portefeuille timetowander — créé il y a 593.8 j, 1943 trades au total
+   https://polymarket.com/market/will-the-fed-increase-interest-rates-by-25-bps-after-the-december-2026-meeting-20260729232808636
+
+[ 79] 🕵️ Wallet frais · Polymarket · 09/12 15:03
+   Will Jean-Luc Mélenchon win the 2027 French presidential election?
+   5,511 $ sur « Yes » à 11 % → gain potentiel 50,097 $ (1 ordre(s))
+   Portefeuille 0xfb40c57e47ac03d69e6bf9 — créé il y a 29.7 j, 6 trades au total
+   https://polymarket.com/market/will-jean-luc-mlenchon-win-the-2027-french-presidential-election
+
+[ 77] 🎯 Flux Kalshi · Kalshi · 09/12 15:11
+   Will Sara Nelson be the nominee for the Presidency for the Democratic party?
+   9,029 $ échangés en 24 h sur « YES — Sara Nelson » à 1 % — 51 % de tout le volume historique du marché [Elections]
+   https://kalshi.com/markets/kxpresnomd
+
+[ 74] 🚀 Envolée de cote · Kalshi · 09/12 15:11
+   What will Chewy say during their next earnings call? — Membership
+   37 % → 99 % en 24 h · volume 24 h 5,660 $
+   https://kalshi.com/markets/kxearningsmentionchwy
+
+[ 64] 🚀 Envolée de cote · Polymarket · 09/12 15:11
+   Will Lindsay Clancy be the #1 searched person on Google this year?
+   33 % → 0 % en 24 h · volume 24 h 65,191 $
+   https://polymarket.com/event/1-searched-person-on-google-this-year-20260717214320563
+
+[ 40] 🚀 Envolée de cote · Kalshi · 09/12 15:11
+   Will The Weeknd be featured on Grand Theft Auto VI: The Original Score?
+   94 % → 60 % en 24 h · volume 24 h 19,591 $
+   https://kalshi.com/markets/kxfeature
+
+[ 39] 🚀 Envolée de cote · Polymarket · 09/12 15:11
+   Will Elon Musk post 90-114 tweets from December 7 to December 9, 2026?
+   28 % → 62 % en 24 h · volume 24 h 68,139 $
+   https://polymarket.com/event/elon-musk-of-tweets-december-7-december-9-2026
+
+[ 33] 🚀 Envolée de cote · Kalshi · 09/12 15:11
+   Will Rockstar Games release GTA VI Online to the public before May 1, 2027 — Before May 2027
+   34 % → 62 % en 24 h · volume 24 h 8,428 $
+   https://kalshi.com/markets/kxgtaonline
+```
