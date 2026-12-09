@@ -293,3 +293,12 @@
    70 % → 91 % en 24 h · volume 24 h 8,060 $
    https://kalshi.com/markets/kxgameawards
 ```
+
+## Scan du 09/12/2026 18:59
+
+```
+[ 25] 🚀 Envolée de cote · Kalshi · 09/12 18:59
+   Will the Federal Funds Rate Decision be 25bp hike AND dissents be 0 for Dec 2026? — Rate: 25bp hike, Dissents: 0
+   63 % → 42 % en 24 h · volume 24 h 9,113 $
+   https://kalshi.com/markets/kxfedcombo
+```
