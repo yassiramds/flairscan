@@ -316,3 +316,12 @@
    68 % → 42 % en 24 h · volume 24 h 16,306 $
    https://kalshi.com/markets/kxfomcdissentcount
 ```
+
+## Scan du 09/12/2026 20:31
+
+```
+[ 33] 🚀 Envolée de cote · Kalshi · 09/12 20:30
+   Total Fed dissents in 2026: exactly 9 — Exactly 9
+   68 % → 96 % en 24 h · volume 24 h 5,111 $
+   https://kalshi.com/markets/kxfeddissentyear
+```
