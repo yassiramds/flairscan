@@ -238,3 +238,12 @@
    8 % → 23 % en 1 h · volume 24 h 78,085 $
    https://polymarket.com/event/next-prime-minister-of-serbia-20260629223938642
 ```
+
+## Scan du 09/12/2026 15:57
+
+```
+[ 24] 🚀 Envolée de cote · Kalshi · 09/12 15:56
+   Dune: Part Three Rotten Tomatoes score? — Above 82
+   54 % → 34 % en 24 h · volume 24 h 5,973 $
+   https://kalshi.com/markets/kxrt
+```
