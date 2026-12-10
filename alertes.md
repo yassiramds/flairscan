@@ -678,3 +678,12 @@
    70 % → 92 % en 24 h · volume 24 h 41,145 $
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 11/12/2026 00:10
+
+```
+[ 32] 🚀 Envolée de cote · Kalshi · 11/12 00:10
+   ZERO A.D.: The Birth of Christ Rotten Tomatoes score? — Above 40
+   55 % → 82 % en 24 h · volume 24 h 8,710 $
+   https://kalshi.com/markets/kxrt
+```
