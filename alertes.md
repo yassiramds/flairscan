@@ -550,3 +550,93 @@
    24 % → 98 % en 24 h · volume 24 h 55,272 $
    https://polymarket.com/event/will-predictfun-launch-a-token-by
 ```
+
+## Scan du 10/12/2026 21:54
+
+```
+[ 99] 🎯 Flux Kalshi · Kalshi · 10/12 21:54
+   Dune: Part Three Rotten Tomatoes score?
+   27,964 $ échangés en 24 h sur « YES — Above 85 » à 1 % — 54 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+
+[ 90] 🚀 Envolée de cote · Kalshi · 10/12 21:54
+   Will Donald Trump meet in person Mohammed bin Salman before Jan 1, 2027?
+   95 % → 20 % en 24 h · volume 24 h 12,342 $
+   https://kalshi.com/markets/kxtrumpmeeting
+
+[ 90] 🚀 Envolée de cote · Kalshi · 10/12 21:54
+   Will the President sign at least 2 Executive Orders between Dec 6, 2026 and Dec 12, 2026? — At least 2
+   24 % → 99 % en 24 h · volume 24 h 24,945 $
+   https://kalshi.com/markets/kxeoweek
+
+[ 88] 🕵️ Wallet frais · Polymarket · 10/12 16:52
+   Will there be no change in Fed interest rates after the January 2027 meeting?
+   26,726 $ sur « Yes » à 27 % → gain potentiel 99,244 $ (2 ordre(s))
+   Portefeuille Dodothetrader — créé il y a 136.2 j, 11 trades au total
+   https://polymarket.com/market/will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505
+
+[ 88] 🚀 Envolée de cote · Kalshi · 10/12 21:54
+   Will Kamala Harris endorse Alexandria Ocasio-Cortez in the 2028 New York U.S. Senate election (Democratic primary included) before Jan 1, 2027?
+   20 % → 94 % en 24 h · volume 24 h 17,393 $
+   https://kalshi.com/markets/kxendorseaocsen
+
+[ 84] 🚀 Envolée de cote · Kalshi · 10/12 21:54
+   Will Kamala Harris endorse Alexandria Ocasio-Cortez in the 2028 New York U.S. Senate election (Democratic primary included) before Jun 27, 2028?
+   26 % → 96 % en 24 h · volume 24 h 7,740 $
+   https://kalshi.com/markets/kxendorseaocsen
+
+[ 81] 🚀 Envolée de cote · Kalshi · 10/12 21:54
+   Will OpenAI release Astra 6.3 or greater before Dec 11, 2026? — Before Dec 11, 2026
+   88 % → 20 % en 24 h · volume 24 h 14,558 $
+   https://kalshi.com/markets/kxgpt
+
+[ 66] 🚀 Envolée de cote · Kalshi · 10/12 21:54
+   Will the House vote on the Protect College Sports Act? — Before Dec 15, 2026
+   99 % → 44 % en 24 h · volume 24 h 29,758 $
+   https://kalshi.com/markets/kxpcsahousevote
+
+[ 65] 🚀 Envolée de cote · Kalshi · 10/12 21:54
+   Will the number of Knesset seats held by the factions in Israel's next government be at least 55 when the Knesset approves it before Oct 28, 2027 (0 if it does not)? — At least 55
+   40 % → 95 % en 24 h · volume 24 h 18,316 $
+   https://kalshi.com/markets/kxisrcoalseats
+
+[ 57] 🎯 Flux Kalshi · Kalshi · 10/12 21:54
+   Will Port of New York and New Jersey total TEUs handled in 2026 be above 9.1 million TEUs?
+   13,272 $ échangés en 24 h sur « YES — Above 9.1 million TEUs » à 23 % — 47 % de tout le volume historique du marché [Economics]
+   https://kalshi.com/markets/kxnynjportteu
+
+[ 53] 🚀 Envolée de cote · Kalshi · 10/12 21:54
+   Will the Central Bank of Chile hike 1-25bps at the December Monetary Policy Meeting? — Hike 1-25bps
+   39 % → 15 % en 24 h · volume 24 h 6,331 $
+   https://kalshi.com/markets/kxcbdchile
+
+[ 49] 🚀 Envolée de cote · Kalshi · 10/12 21:54
+   Will the President's approval rating be between 38.0 and 38.2 according to RealClearPolitics? — 38.0 to 38.2
+   22 % → 63 % en 24 h · volume 24 h 5,204 $
+   https://kalshi.com/markets/kxaprpotus
+
+[ 46] 🚀 Envolée de cote · Kalshi · 10/12 21:54
+   Werwulf Rotten Tomatoes score? — Above 75
+   75 % → 36 % en 24 h · volume 24 h 10,639 $
+   https://kalshi.com/markets/kxrt
+
+[ 43] 🚀 Envolée de cote · Kalshi · 10/12 21:54
+   Werwulf Rotten Tomatoes score? — Above 80
+   64 % → 28 % en 24 h · volume 24 h 9,978 $
+   https://kalshi.com/markets/kxrt
+
+[ 35] 🚀 Envolée de cote · Kalshi · 10/12 21:54
+   ZERO A.D.: The Birth of Christ Rotten Tomatoes score? — Above 35
+   66 % → 96 % en 24 h · volume 24 h 9,887 $
+   https://kalshi.com/markets/kxrt
+
+[ 27] 🚀 Envolée de cote · Kalshi · 10/12 21:54
+   Will legislation that allows year-round nationwide sale of E15 fuel by extending the Clean Air Act Reid Vapor Pressure waiver to ethanol blends up to 15% become law before Jan 1, 2027? — E15 year-round sales
+   38 % → 61 % en 24 h · volume 24 h 8,684 $
+   https://kalshi.com/markets/kxbills
+
+[ 26] 🚀 Envolée de cote · Kalshi · 10/12 21:54
+   Will the next government funding bill become law before Dec 12, 2026? — Before Dec 12, 2026
+   63 % → 85 % en 24 h · volume 24 h 7,302 $
+   https://kalshi.com/markets/kxgovtfullfund
+```
