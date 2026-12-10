@@ -541,3 +541,12 @@
    Portefeuille jinccc — créé il y a 687.7 j, 4 trades au total
    https://polymarket.com/market/will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505
 ```
+
+## Scan du 10/12/2026 09:50
+
+```
+[ 88] 🚀 Envolée de cote · Polymarket · 10/12 09:50
+   Will Predict.fun launch a token by December 15, 2026?
+   24 % → 98 % en 24 h · volume 24 h 55,272 $
+   https://polymarket.com/event/will-predictfun-launch-a-token-by
+```
