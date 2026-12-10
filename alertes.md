@@ -499,3 +499,17 @@
    77 % → 98 % en 24 h · volume 24 h 14,796 $
    https://kalshi.com/markets/kxhfinservicechair
 ```
+
+## Scan du 10/12/2026 07:34
+
+```
+[ 60] 🎯 Flux Kalshi · Kalshi · 10/12 07:34
+   Werwulf Rotten Tomatoes score?
+   5,538 $ échangés en 24 h sur « YES — Above 90 » à 9 % — 42 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+
+[ 39] 🚀 Envolée de cote · Kalshi · 10/12 07:34
+   Will The Blood of Dawnwalker win the 2026 Game Award for Best Role Playing?
+   41 % → 74 % en 24 h · volume 24 h 5,280 $
+   https://kalshi.com/markets/kxgameawards
+```
