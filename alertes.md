@@ -513,3 +513,12 @@
    41 % → 74 % en 24 h · volume 24 h 5,280 $
    https://kalshi.com/markets/kxgameawards
 ```
+
+## Scan du 10/12/2026 08:20
+
+```
+[100] 🚀 Envolée de cote · Kalshi · 10/12 08:19
+   Will Gadi Eisenkot be Minister of the Interior as a result of the government formation following the 2026 Israeli legislative election?
+   10 % → 94 % en 24 h · volume 24 h 5,030 $
+   https://kalshi.com/markets/kxisrintmin
+```
