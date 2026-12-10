@@ -640,3 +640,17 @@
    63 % → 85 % en 24 h · volume 24 h 7,302 $
    https://kalshi.com/markets/kxgovtfullfund
 ```
+
+## Scan du 10/12/2026 22:40
+
+```
+[100] 🚀 Envolée de cote · Kalshi · 10/12 22:40
+   Will the President sign at least 3 Executive Orders between Dec 6, 2026 and Dec 12, 2026? — At least 3
+   14 % → 99 % en 24 h · volume 24 h 22,476 $
+   https://kalshi.com/markets/kxeoweek
+
+[ 57] 🚀 Envolée de cote · Kalshi · 10/12 22:40
+   Will there be at least 3 presidential actions in the week of Dec 6, 2026? — At least 3
+   51 % → 99 % en 24 h · volume 24 h 6,371 $
+   https://kalshi.com/markets/kxtrumpact
+```
