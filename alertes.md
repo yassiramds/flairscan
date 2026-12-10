@@ -522,3 +522,12 @@
    10 % → 94 % en 24 h · volume 24 h 5,030 $
    https://kalshi.com/markets/kxisrintmin
 ```
+
+## Scan du 10/12/2026 08:35
+
+```
+[ 43] 🚀 Envolée de cote · Polymarket · 10/12 08:35
+   Will Abdul El-Sayed be TIME Person of the Year 2026?
+   32 % → 17 % en 1 h · volume 24 h 196,416 $
+   https://polymarket.com/event/time-person-of-the-year-2026
+```
