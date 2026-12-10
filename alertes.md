@@ -654,3 +654,27 @@
    51 % → 99 % en 24 h · volume 24 h 6,371 $
    https://kalshi.com/markets/kxtrumpact
 ```
+
+## Scan du 10/12/2026 23:25
+
+```
+[ 69] 🎯 Flux Kalshi · Kalshi · 10/12 23:25
+   Dune: Part Three Rotten Tomatoes score?
+   9,276 $ échangés en 24 h sur « YES — Above 80 » à 7 % — 44 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+
+[ 62] 🎯 Flux Kalshi · Kalshi · 10/12 23:25
+   Dune: Part Three Rotten Tomatoes score?
+   22,254 $ échangés en 24 h sur « YES — Above 77 » à 29 % — 54 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+
+[ 44] 🚀 Envolée de cote · Kalshi · 10/12 23:25
+   Will Mike Waltz be out as Ambassador to the United Nations before 2027?
+   83 % → 46 % en 24 h · volume 24 h 55,157 $
+   https://kalshi.com/markets/kxtrumpadminleave
+
+[ 26] 🚀 Envolée de cote · Kalshi · 10/12 23:25
+   Dune: Part Three Rotten Tomatoes score? — Above 72
+   70 % → 92 % en 24 h · volume 24 h 41,145 $
+   https://kalshi.com/markets/kxrt
+```
