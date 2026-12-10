@@ -325,3 +325,177 @@
    68 % → 96 % en 24 h · volume 24 h 5,111 $
    https://kalshi.com/markets/kxfeddissentyear
 ```
+
+## Scan du 10/12/2026 06:03
+
+```
+[100] 🚀 Envolée de cote · Polymarket · 10/12 06:03
+   Will Zohran Mamdani be TIME Person of the Year 2026?
+   16 % → 86 % en 24 h · volume 24 h 1,088,580 $
+   https://polymarket.com/event/time-person-of-the-year-2026
+
+[100] 🎯 Flux Kalshi · Kalshi · 10/12 06:03
+   Will Donald Trump be Time Person of the Year in 2026?
+   128,345 $ échangés en 24 h sur « YES — Donald Trump » à 1 % — 41 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxtime
+
+[100] 🚀 Envolée de cote · Kalshi · 10/12 06:03
+   Will Zohran Mamdani be Time Person of the Year in 2026?
+   15 % → 85 % en 24 h · volume 24 h 4,337,537 $
+   https://kalshi.com/markets/kxtime
+
+[100] 🎯 Flux Kalshi · Kalshi · 10/12 06:03
+   Will Dario Amodei be Time Person of the Year in 2026?
+   126,137 $ échangés en 24 h sur « YES — Dario Amodei » à 4 % — 55 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxtime
+
+[100] 🎯 Flux Kalshi · Kalshi · 10/12 06:03
+   Will James Talarico be Time Person of the Year in 2026?
+   405,751 $ échangés en 24 h sur « YES — James Talarico » à 32 % — 52 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxtime
+
+[100] 🎯 Flux Kalshi · Kalshi · 10/12 06:03
+   Will Abdul El-Sayed be Time Person of the Year in 2026?
+   194,600 $ échangés en 24 h sur « YES — Abdul El-Sayed » à 32 % — 64 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxtime
+
+[100] 🎯 Flux Kalshi · Kalshi · 10/12 06:03
+   Will Annie Andrews be Time Person of the Year in 2026?
+   140,777 $ échangés en 24 h sur « YES — Annie Andrews » à 31 % — 74 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxtime
+
+[100] 🎯 Flux Kalshi · Kalshi · 10/12 06:03
+   Will Scott Colom be Time Person of the Year in 2026?
+   118,516 $ échangés en 24 h sur « YES — Scott Colom » à 29 % — 71 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxtime
+
+[100] 🎯 Flux Kalshi · Kalshi · 10/12 06:03
+   Will U.S. Democratic Party be Time Person of the Year in 2026?
+   66,489 $ échangés en 24 h sur « YES — U.S. Democratic Party » à 18 % — 63 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxtime
+
+[ 94] 🎯 Flux Kalshi · Kalshi · 10/12 06:03
+   Will Alexandria Ocasio-Cortez be Time Person of the Year in 2026?
+   28,963 $ échangés en 24 h sur « YES — Alexandria Ocasio-Cortez » à 11 % — 78 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxtime
+
+[ 91] 🚀 Envolée de cote · Kalshi · 10/12 06:03
+   Will The Legend of Zelda: Ocarina of Time win the 2026 Game Award for Best Art Direction?
+   9 % → 64 % en 24 h · volume 24 h 5,642 $
+   https://kalshi.com/markets/kxgameawards
+
+[ 89] 🎯 Flux Kalshi · Kalshi · 10/12 06:03
+   Will Xi Jinping be Time Person of the Year in 2026?
+   20,572 $ échangés en 24 h sur « YES — Xi Jinping » à 2 % — 46 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxtime
+
+[ 88] 🎯 Flux Kalshi · Kalshi · 10/12 06:03
+   Will Gina Hinojosa be Time Person of the Year in 2026?
+   29,238 $ échangés en 24 h sur « YES — Gina Hinojosa » à 16 % — 78 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxtime
+
+[ 83] 🚀 Envolée de cote · Kalshi · 10/12 06:03
+   Will Mina the Hollower win the 2026 Game Award for Best Independent Game?
+   19 % → 68 % en 24 h · volume 24 h 9,361 $
+   https://kalshi.com/markets/kxgameawards
+
+[ 82] 🎯 Flux Kalshi · Kalshi · 10/12 06:03
+   Will Joshua Turek be Time Person of the Year in 2026?
+   21,175 $ échangés en 24 h sur « YES — Joshua Turek » à 10 % — 52 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxtime
+
+[ 81] 🚀 Envolée de cote · Kalshi · 10/12 06:03
+   Will Alexandria Ocasio-Cortez be the top ActBlue fundraiser on Dec 11 at 10:00 AM ET?
+   27 % → 95 % en 24 h · volume 24 h 5,440 $
+   https://kalshi.com/markets/kxactbluetop
+
+[ 77] 🚀 Envolée de cote · Kalshi · 10/12 06:03
+   Dune: Part Three Rotten Tomatoes score? — Above 80
+   50 % → 6 % en 24 h · volume 24 h 48,640 $
+   https://kalshi.com/markets/kxrt
+
+[ 75] 🎯 Flux Kalshi · Kalshi · 10/12 06:03
+   Will Adam Hamilton be Time Person of the Year in 2026?
+   19,847 $ échangés en 24 h sur « YES — Adam Hamilton » à 15 % — 53 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxtime
+
+[ 71] 🎯 Flux Kalshi · Kalshi · 10/12 06:03
+   Will Mary Peltola be Time Person of the Year in 2026?
+   15,933 $ échangés en 24 h sur « YES — Mary Peltola » à 16 % — 61 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxtime
+
+[ 71] 🚀 Envolée de cote · Kalshi · 10/12 06:03
+   Dune: Part Three Rotten Tomatoes score? — Above 77
+   57 % → 18 % en 24 h · volume 24 h 38,278 $
+   https://kalshi.com/markets/kxrt
+
+[ 70] 🚀 Envolée de cote · Kalshi · 10/12 06:03
+   Dune: Part Three Rotten Tomatoes score? — Above 82
+   40 % → 2 % en 24 h · volume 24 h 27,253 $
+   https://kalshi.com/markets/kxrt
+
+[ 66] 🚀 Envolée de cote · Polymarket · 10/12 06:03
+   Will TIME’s 2026 Person of the Year fall under Democrats / Midterms?
+   36 % → 92 % en 24 h · volume 24 h 297,681 $
+   https://polymarket.com/event/time-person-of-the-year-2026-which-theme
+
+[ 66] 🎯 Flux Kalshi · Kalshi · 10/12 06:03
+   Will Troy Jackson be Time Person of the Year in 2026?
+   9,262 $ échangés en 24 h sur « YES — Troy Jackson » à 12 % — 55 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxtime
+
+[ 62] 🚀 Envolée de cote · Polymarket · 10/12 06:03
+   Will Dejan Šoškić be the next Prime Minister of Serbia?
+   11 % → 42 % en 24 h · volume 24 h 79,425 $
+   https://polymarket.com/event/next-prime-minister-of-serbia-20260629223938642
+
+[ 58] 🚀 Envolée de cote · Polymarket · 10/12 06:03
+   Will Jugoslav Gašić be the next Prime Minister of Serbia?
+   78 % → 30 % en 24 h · volume 24 h 81,586 $
+   https://polymarket.com/event/next-prime-minister-of-serbia-20260629223938642
+
+[ 52] 🚀 Envolée de cote · Kalshi · 10/12 06:03
+   Will Big Walk win the 2026 Game Award for Best Independent Game?
+   74 % → 30 % en 24 h · volume 24 h 5,689 $
+   https://kalshi.com/markets/kxgameawards
+
+[ 50] 🚀 Envolée de cote · Kalshi · 10/12 06:03
+   Will the President sign at least 1 Executive Order between Dec 6, 2026 and Dec 12, 2026? — At least 1
+   57 % → 99 % en 24 h · volume 24 h 7,576 $
+   https://kalshi.com/markets/kxeoweek
+
+[ 45] 🚀 Envolée de cote · Kalshi · 10/12 06:03
+   Will Avengers: Doomsday have the highest Rotten Tomatoes score among Dune: Part Three and Avengers: Doomsday on Dec 21, 2026 at 10:00 AM ET?
+   40 % → 78 % en 24 h · volume 24 h 7,112 $
+   https://kalshi.com/markets/kxrtcompare
+
+[ 39] 🚀 Envolée de cote · Kalshi · 10/12 06:03
+   Will The Weeknd be featured on Grand Theft Auto VI: The Original Score?
+   87 % → 54 % en 24 h · volume 24 h 52,369 $
+   https://kalshi.com/markets/kxfeature
+
+[ 37] 🚀 Envolée de cote · Polymarket · 10/12 06:03
+   Will Predict.fun launch a token by December 31, 2026?
+   66 % → 98 % en 24 h · volume 24 h 78,641 $
+   https://polymarket.com/event/will-predictfun-launch-a-token-by
+
+[ 37] 🚀 Envolée de cote · Kalshi · 10/12 06:03
+   Dune: Part Three Rotten Tomatoes score? — Above 75
+   69 % → 38 % en 24 h · volume 24 h 64,683 $
+   https://kalshi.com/markets/kxrt
+
+[ 27] 🚀 Envolée de cote · Kalshi · 10/12 06:03
+   Werwulf Rotten Tomatoes score? — Above 85
+   53 % → 30 % en 24 h · volume 24 h 8,454 $
+   https://kalshi.com/markets/kxrt
+
+[ 27] 🚀 Envolée de cote · Kalshi · 10/12 06:03
+   ZERO A.D.: The Birth of Christ Rotten Tomatoes score? — Above 45
+   72 % → 49 % en 24 h · volume 24 h 5,709 $
+   https://kalshi.com/markets/kxrt
+
+[ 25] 🚀 Envolée de cote · Kalshi · 10/12 06:03
+   Will Maxine Waters be Chair of House Financial Services?
+   77 % → 98 % en 24 h · volume 24 h 14,796 $
+   https://kalshi.com/markets/kxhfinservicechair
+```
