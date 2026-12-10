@@ -531,3 +531,13 @@
    32 % → 17 % en 1 h · volume 24 h 196,416 $
    https://polymarket.com/event/time-person-of-the-year-2026
 ```
+
+## Scan du 10/12/2026 09:05
+
+```
+[ 70] 🕵️ Wallet frais · Polymarket · 10/12 08:51
+   Will there be no change in Fed interest rates after the January 2027 meeting?
+   14,878 $ sur « Yes » à 32 % → gain potentiel 46,493 $ (1 ordre(s))
+   Portefeuille jinccc — créé il y a 687.7 j, 4 trades au total
+   https://polymarket.com/market/will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505
+```
