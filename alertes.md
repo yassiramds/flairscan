@@ -969,3 +969,17 @@
    55 % → 35 % en 24 h · volume 24 h 14,934 $
    https://kalshi.com/markets/kxcpi
 ```
+
+## Scan du 11/12/2026 15:43
+
+```
+[ 44] 🚀 Envolée de cote · Kalshi · 11/12 15:43
+   Will the rate of CPI inflation be above 3.4% for the year ending in December 2026? — Above 3.4%
+   65 % → 28 % en 24 h · volume 24 h 18,395 $
+   https://kalshi.com/markets/kxcpiyoy
+
+[ 25] 🚀 Envolée de cote · Kalshi · 11/12 15:43
+   Dune: Part Three Rotten Tomatoes score? — Above 75
+   41 % → 62 % en 24 h · volume 24 h 46,390 $
+   https://kalshi.com/markets/kxrt
+```
