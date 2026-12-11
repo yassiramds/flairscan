@@ -992,3 +992,12 @@
    39 % → 84 % en 24 h · volume 24 h 5,353 $
    https://kalshi.com/markets/kxtrumpact
 ```
+
+## Scan du 11/12/2026 17:14
+
+```
+[ 33] 🚀 Envolée de cote · Kalshi · 11/12 17:14
+   Will the rate of CPI inflation be above 3.3% for the year ending in December 2026? — Above 3.3%
+   84 % → 56 % en 24 h · volume 24 h 33,836 $
+   https://kalshi.com/markets/kxcpiyoy
+```
