@@ -790,3 +790,32 @@
    98 % → 32 % en 24 h · volume 24 h 5,588 $
    https://kalshi.com/markets/kxpcsahousevote
 ```
+
+## Scan du 11/12/2026 03:12
+
+```
+[ 72] 🎯 Flux Kalshi · Kalshi · 11/12 03:11
+   Will The Legend of Zelda: Ocarina of Time win the 2026 Game Award for Best Score and Music?
+   6,470 $ échangés en 24 h sur « YES — The Legend of Zelda: Ocarina of Time » à 1 % — 50 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxgameawards
+
+[ 47] 🚀 Envolée de cote · Kalshi · 11/12 03:11
+   OpenAI market share this week? — Above 17.7%
+   55 % → 95 % en 24 h · volume 24 h 5,316 $
+   https://kalshi.com/markets/kxopenshare
+
+[ 35] 🚀 Envolée de cote · Kalshi · 11/12 03:11
+   Will the number of Knesset seats held by the factions in Israel's next government be at least 55 when the Knesset approves it before Oct 28, 2027 (0 if it does not)? — At least 55
+   40 % → 70 % en 24 h · volume 24 h 25,494 $
+   https://kalshi.com/markets/kxisrcoalseats
+
+[ 25] 🚀 Envolée de cote · Kalshi · 11/12 03:11
+   Werwulf Rotten Tomatoes score? — Above 70
+   79 % → 58 % en 24 h · volume 24 h 9,765 $
+   https://kalshi.com/markets/kxrt
+
+[ 25] 🚀 Envolée de cote · Kalshi · 11/12 03:11
+   Will Grand Theft Auto VI win the 2026 Game Award for Best Score and Music?
+   78 % → 99 % en 24 h · volume 24 h 35,813 $
+   https://kalshi.com/markets/kxgameawards
+```
