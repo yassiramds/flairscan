@@ -928,3 +928,12 @@
    68 % → 88 % en 1 h · volume 24 h 128,026 $
    https://polymarket.com/event/predictfun-fdv-above-one-day-after-launch
 ```
+
+## Scan du 11/12/2026 12:41
+
+```
+[ 18] 🚀 Envolée de cote · Polymarket · 11/12 12:40
+   Predict.fun FDV above $1B one day after launch?
+   24 % → 39 % en 1 h · volume 24 h 109,042 $
+   https://polymarket.com/event/predictfun-fdv-above-one-day-after-launch
+```
