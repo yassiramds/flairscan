@@ -781,3 +781,12 @@
    68 % → 44 % en 24 h · volume 24 h 7,447 $
    https://kalshi.com/markets/kxgameawards
 ```
+
+## Scan du 11/12/2026 02:26
+
+```
+[ 79] 🚀 Envolée de cote · Kalshi · 11/12 02:26
+   Will the House vote on the Protect College Sports Act? — Before Jan 1, 2027
+   98 % → 32 % en 24 h · volume 24 h 5,588 $
+   https://kalshi.com/markets/kxpcsahousevote
+```
