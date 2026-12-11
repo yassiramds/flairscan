@@ -983,3 +983,12 @@
    41 % → 62 % en 24 h · volume 24 h 46,390 $
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 11/12/2026 16:29
+
+```
+[ 53] 🚀 Envolée de cote · Kalshi · 11/12 16:28
+   Will there be at least 4 presidential actions in the week of Dec 6, 2026? — At least 4
+   39 % → 84 % en 24 h · volume 24 h 5,353 $
+   https://kalshi.com/markets/kxtrumpact
+```
