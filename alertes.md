@@ -687,3 +687,97 @@
    55 % → 82 % en 24 h · volume 24 h 8,710 $
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 11/12/2026 01:41
+
+```
+[100] 🚀 Envolée de cote · Kalshi · 11/12 01:41
+   Will Donald Trump meet in person Mohammed bin Salman before Jan 1, 2027?
+   96 % → 7 % en 24 h · volume 24 h 13,697 $
+   https://kalshi.com/markets/kxtrumpmeeting
+
+[100] 🚀 Envolée de cote · Kalshi · 11/12 01:41
+   Will the House vote on the Protect College Sports Act? — Before Dec 15, 2026
+   98 % → 16 % en 24 h · volume 24 h 38,391 $
+   https://kalshi.com/markets/kxpcsahousevote
+
+[100] 🚀 Envolée de cote · Kalshi · 11/12 01:41
+   Will OpenAI release Astra 6.3 or greater before Dec 11, 2026? — Before Dec 11, 2026
+   75 % → 1 % en 24 h · volume 24 h 13,585 $
+   https://kalshi.com/markets/kxgpt
+
+[100] 🚀 Envolée de cote · Kalshi · 11/12 01:41
+   Will Kamala Harris endorse Alexandria Ocasio-Cortez in the 2028 New York U.S. Senate election (Democratic primary included) before Jan 1, 2027?
+   19 % → 94 % en 24 h · volume 24 h 17,392 $
+   https://kalshi.com/markets/kxendorseaocsen
+
+[100] 🚀 Envolée de cote · Kalshi · 11/12 01:41
+   Will the President sign at least 2 Executive Orders between Dec 6, 2026 and Dec 12, 2026? — At least 2
+   15 % → 99 % en 24 h · volume 24 h 24,940 $
+   https://kalshi.com/markets/kxeoweek
+
+[100] 🚀 Envolée de cote · Kalshi · 11/12 01:41
+   Will the President sign at least 3 Executive Orders between Dec 6, 2026 and Dec 12, 2026? — At least 3
+   14 % → 97 % en 24 h · volume 24 h 23,521 $
+   https://kalshi.com/markets/kxeoweek
+
+[ 85] 🚀 Envolée de cote · Kalshi · 11/12 01:41
+   Will The Weeknd be featured on Grand Theft Auto VI: The Original Score?
+   28 % → 99 % en 24 h · volume 24 h 84,024 $
+   https://kalshi.com/markets/kxfeature
+
+[ 79] 🚀 Envolée de cote · Kalshi · 11/12 01:41
+   Will Kamala Harris endorse Alexandria Ocasio-Cortez in the 2028 New York U.S. Senate election (Democratic primary included) before Jun 27, 2028?
+   30 % → 96 % en 24 h · volume 24 h 7,723 $
+   https://kalshi.com/markets/kxendorseaocsen
+
+[ 57] 🎯 Flux Kalshi · Kalshi · 11/12 01:41
+   Will Port of New York and New Jersey total TEUs handled in 2026 be above 9.1 million TEUs?
+   13,245 $ échangés en 24 h sur « YES — Above 9.1 million TEUs » à 23 % — 47 % de tout le volume historique du marché [Economics]
+   https://kalshi.com/markets/kxnynjportteu
+
+[ 57] 🚀 Envolée de cote · Kalshi · 11/12 01:41
+   Will there be at least 3 presidential actions in the week of Dec 6, 2026? — At least 3
+   51 % → 99 % en 24 h · volume 24 h 6,565 $
+   https://kalshi.com/markets/kxtrumpact
+
+[ 51] 🚀 Envolée de cote · Kalshi · 11/12 01:41
+   Werwulf Rotten Tomatoes score? — Above 85
+   29 % → 7 % en 24 h · volume 24 h 6,495 $
+   https://kalshi.com/markets/kxrt
+
+[ 51] 🚀 Envolée de cote · Kalshi · 11/12 01:41
+   Will the President's approval rating be between 38.0 and 38.2 according to RealClearPolitics? — 38.0 to 38.2
+   22 % → 65 % en 24 h · volume 24 h 5,485 $
+   https://kalshi.com/markets/kxaprpotus
+
+[ 50] 🚀 Envolée de cote · Kalshi · 11/12 01:41
+   Werwulf Rotten Tomatoes score? — Above 80
+   62 % → 20 % en 24 h · volume 24 h 12,659 $
+   https://kalshi.com/markets/kxrt
+
+[ 49] 🚀 Envolée de cote · Kalshi · 11/12 01:41
+   Werwulf Rotten Tomatoes score? — Above 75
+   74 % → 33 % en 24 h · volume 24 h 10,277 $
+   https://kalshi.com/markets/kxrt
+
+[ 36] 🚀 Envolée de cote · Kalshi · 11/12 01:41
+   Will Mike Waltz be out as Ambassador to the United Nations before 2027?
+   80 % → 50 % en 24 h · volume 24 h 56,421 $
+   https://kalshi.com/markets/kxtrumpadminleave
+
+[ 33] 🚀 Envolée de cote · Kalshi · 11/12 01:41
+   Will legislation that allows year-round nationwide sale of E15 fuel by extending the Clean Air Act Reid Vapor Pressure waiver to ethanol blends up to 15% become law before Jan 1, 2027? — E15 year-round sales
+   36 % → 64 % en 24 h · volume 24 h 9,328 $
+   https://kalshi.com/markets/kxbills
+
+[ 32] 🚀 Envolée de cote · Kalshi · 11/12 01:41
+   Will the upper bound of the target range for the federal funds rate in effect at 11:59 PM ET on December 31, 2027 be above 4.25%? — Above 4.25%
+   39 % → 66 % en 24 h · volume 24 h 5,149 $
+   https://kalshi.com/markets/kxfedfundsyear
+
+[ 28] 🚀 Envolée de cote · Kalshi · 11/12 01:41
+   Will Mina the Hollower win the 2026 Game Award for Best Independent Game?
+   68 % → 44 % en 24 h · volume 24 h 7,447 $
+   https://kalshi.com/markets/kxgameawards
+```
