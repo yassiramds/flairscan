@@ -819,3 +819,112 @@
    78 % → 99 % en 24 h · volume 24 h 35,813 $
    https://kalshi.com/markets/kxgameawards
 ```
+
+## Scan du 11/12/2026 11:55
+
+```
+[100] 🚀 Envolée de cote · Polymarket · 11/12 11:55
+   Trump declassifies new UFO files by December 15?
+   6 % → 92 % en 24 h · volume 24 h 72,998 $
+   https://polymarket.com/event/trump-declassifies-new-ufo-files-byptptpt-20261120
+
+[100] 🚀 Envolée de cote · Polymarket · 11/12 11:55
+   Will Trump meet with Mohammed bin Salman in 2026?
+   95 % → 5 % en 24 h · volume 24 h 54,930 $
+   https://polymarket.com/event/who-will-trump-meet-with-in-2026
+
+[100] 🚀 Envolée de cote · Kalshi · 11/12 11:55
+   Will Arknights: Endfield win the 2026 Game Award for Best Mobile Game?
+   74 % → 1 % en 24 h · volume 24 h 5,443 $
+   https://kalshi.com/markets/kxgameawards
+
+[ 82] 🚀 Envolée de cote · Kalshi · 11/12 11:55
+   Will NITROUS by Don Toliver have above 190000 Album Equivalent Units during the December 04, 2026 - December 10, 2026 tracking week? — Above 190K
+   27 % → 96 % en 24 h · volume 24 h 5,443 $
+   https://kalshi.com/markets/kxalbumequiv
+
+[ 76] 🚀 Envolée de cote · Kalshi · 11/12 11:55
+   Will NITROUS by Don Toliver have above 200000 Album Equivalent Units during the December 04, 2026 - December 10, 2026 tracking week? — Above 200K
+   31 % → 95 % en 24 h · volume 24 h 9,088 $
+   https://kalshi.com/markets/kxalbumequiv
+
+[ 74] 🚀 Envolée de cote · Kalshi · 11/12 11:55
+   Will NITROUS by Don Toliver have above 210000 Album Equivalent Units during the December 04, 2026 - December 10, 2026 tracking week? — Above 210K
+   10 % → 51 % en 24 h · volume 24 h 5,888 $
+   https://kalshi.com/markets/kxalbumequiv
+
+[ 66] 🎯 Flux Kalshi · Kalshi · 11/12 11:55
+   Werwulf Rotten Tomatoes score?
+   5,368 $ échangés en 24 h sur « YES — Above 90 » à 4 % — 45 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+
+[ 63] 🚀 Envolée de cote · Polymarket · 11/12 11:55
+   Will Elon Musk post 360-379 tweets from December 4 to December 11, 2026?
+   38 % → 90 % en 24 h · volume 24 h 76,889 $
+   https://polymarket.com/event/elon-musk-of-tweets-december-4-december-11-2026
+
+[ 59] 🚀 Envolée de cote · Kalshi · 11/12 11:55
+   Will Big Walk win the 2026 Game Award for Best Independent Game?
+   30 % → 1 % en 24 h · volume 24 h 5,403 $
+   https://kalshi.com/markets/kxgameawards
+
+[ 47] 🎯 Flux Kalshi · Kalshi · 11/12 11:55
+   Will the rate of CPI inflation be above 3.4% for the year ending in December 2026?
+   13,295 $ échangés en 24 h sur « YES — Above 3.4% » à 32 % — 46 % de tout le volume historique du marché [Economics]
+   https://kalshi.com/markets/kxcpiyoy
+
+[ 44] 🚀 Envolée de cote · Polymarket · 11/12 11:55
+   AI bubble burst in 2026?
+   28 % → 66 % en 24 h · volume 24 h 70,243 $
+   https://polymarket.com/event/ai-bubble-burst-by
+
+[ 39] 🚀 Envolée de cote · Kalshi · 11/12 11:55
+   Will an omnibus, multiyear law that governs an array of agricultural and food programs become law before Jan 1, 2027? — Before Jan 1, 2027
+   46 % → 79 % en 24 h · volume 24 h 6,188 $
+   https://kalshi.com/markets/kxfarmbill
+
+[ 37] 🚀 Envolée de cote · Kalshi · 11/12 11:55
+   Will NITROUS by Don Toliver have above 180000 Album Equivalent Units during the December 04, 2026 - December 10, 2026 tracking week? — Above 180K
+   68 % → 99 % en 24 h · volume 24 h 9,215 $
+   https://kalshi.com/markets/kxalbumequiv
+
+[ 36] 🚀 Envolée de cote · Kalshi · 11/12 11:55
+   Will OpenAI release Astra 6.3 or greater before Dec 18, 2026? — Before Dec 18, 2026
+   59 % → 89 % en 24 h · volume 24 h 8,252 $
+   https://kalshi.com/markets/kxgpt
+
+[ 36] 🚀 Envolée de cote · Kalshi · 11/12 11:55
+   Will Grand Theft Auto VI win the 2026 Game Award for Best Audio Design?
+   69 % → 99 % en 24 h · volume 24 h 31,063 $
+   https://kalshi.com/markets/kxgameawards
+
+[ 36] 🚀 Envolée de cote · Kalshi · 11/12 11:55
+   Will Pokémon Pokopia win the 2026 Game Award for Best Sim / Strategy?
+   69 % → 99 % en 24 h · volume 24 h 5,199 $
+   https://kalshi.com/markets/kxgameawards
+
+[ 34] 🚀 Envolée de cote · Polymarket · 11/12 11:55
+   Predict.fun FDV above $800M one day after launch?
+   32 % → 61 % en 1 h · volume 24 h 68,436 $
+   https://polymarket.com/event/predictfun-fdv-above-one-day-after-launch
+
+[ 31] 🚀 Envolée de cote · Kalshi · 11/12 11:55
+   Will Big Walk win the 2026 Game Award for Best Multiplayer?
+   73 % → 99 % en 24 h · volume 24 h 15,782 $
+   https://kalshi.com/markets/kxgameawards
+
+[ 26] 🚀 Envolée de cote · Kalshi · 11/12 11:55
+   ZERO A.D.: The Birth of Christ Rotten Tomatoes score? — Above 40
+   65 % → 87 % en 24 h · volume 24 h 8,585 $
+   https://kalshi.com/markets/kxrt
+
+[ 25] 🚀 Envolée de cote · Kalshi · 11/12 11:55
+   Will the Bank of England Hike 1-25bps at the December Monetary Policy Committee meeting?
+   93 % → 72 % en 24 h · volume 24 h 11,118 $
+   https://kalshi.com/markets/kxcbdecisionengland
+
+[ 23] 🚀 Envolée de cote · Polymarket · 11/12 11:55
+   Predict.fun FDV above $600M one day after launch?
+   68 % → 88 % en 1 h · volume 24 h 128,026 $
+   https://polymarket.com/event/predictfun-fdv-above-one-day-after-launch
+```
