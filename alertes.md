@@ -955,3 +955,17 @@
    9 % → 42 % en 1 h · volume 24 h 150,856 $
    https://polymarket.com/event/elon-musk-of-tweets-december-4-december-11-2026
 ```
+
+## Scan du 11/12/2026 14:58
+
+```
+[ 28] 🚀 Envolée de cote · Kalshi · 11/12 14:57
+   Will The Blood of Dawnwalker win the 2026 Game Award for Best Role Playing?
+   75 % → 99 % en 24 h · volume 24 h 8,731 $
+   https://kalshi.com/markets/kxgameawards
+
+[ 24] 🚀 Envolée de cote · Kalshi · 11/12 14:57
+   Will CPI rise more than 0.0% in December 2026? — Above 0.0%
+   55 % → 35 % en 24 h · volume 24 h 14,934 $
+   https://kalshi.com/markets/kxcpi
+```
