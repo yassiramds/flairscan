@@ -937,3 +937,12 @@
    24 % → 39 % en 1 h · volume 24 h 109,042 $
    https://polymarket.com/event/predictfun-fdv-above-one-day-after-launch
 ```
+
+## Scan du 11/12/2026 13:26
+
+```
+[ 50] 🚀 Envolée de cote · Kalshi · 11/12 13:26
+   Dune: Part Three Rotten Tomatoes score? — Above 77
+   7 % → 28 % en 24 h · volume 24 h 15,807 $
+   https://kalshi.com/markets/kxrt
+```
