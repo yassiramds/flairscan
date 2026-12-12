@@ -1227,3 +1227,22 @@
    44 % → 14 % en 24 h · volume 24 h 8,432 $
    https://kalshi.com/markets/kxtrumpmeeting
 ```
+
+## Scan du 12/12/2026 22:16
+
+```
+[100] 🚀 Envolée de cote · Polymarket · 12/12 22:15
+   Will OpenAI announce another Millennium Prize solution by December 31, 2026?
+   7 % → 100 % en 24 h · volume 24 h 71,080 $
+   https://polymarket.com/event/openai-announces-another-millennium-prize-solution-by
+
+[ 44] 🚀 Envolée de cote · Kalshi · 12/12 22:15
+   OpenAI market share this week? — Above 19.1%
+   62 % → 99 % en 24 h · volume 24 h 7,101 $
+   https://kalshi.com/markets/kxopenshare
+
+[ 25] 🚀 Envolée de cote · Kalshi · 12/12 22:15
+   Will Alexandria Ocasio-Cortez be the top ActBlue fundraiser on Dec 18 at 10:00 AM ET?
+   58 % → 79 % en 24 h · volume 24 h 5,472 $
+   https://kalshi.com/markets/kxactbluetop
+```
