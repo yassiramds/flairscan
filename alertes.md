@@ -1269,3 +1269,12 @@
    40 % → 67 % en 24 h · volume 24 h 5,244 $
    https://kalshi.com/markets/kxcahsr
 ```
+
+## Scan du 13/12/2026 00:02
+
+```
+[ 82] 🚀 Envolée de cote · Polymarket · 13/12 00:02
+   Israel military action against Syria by December 31, 2026?
+   30 % → 100 % en 1 h · volume 24 h 61,857 $
+   https://polymarket.com/event/israel-military-action-against-syria-byptptpt-21
+```
