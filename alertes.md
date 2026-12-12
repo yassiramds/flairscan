@@ -1145,3 +1145,17 @@
    48 % → 4 % en 24 h · volume 24 h 61,871 $
    https://polymarket.com/event/victoria-parliamentary-election-3rd-place
 ```
+
+## Scan du 12/12/2026 06:45
+
+```
+[ 56] 🚀 Envolée de cote · Kalshi · 12/12 06:44
+   Will the next government funding bill become law before Dec 15, 2026? — Before Dec 15, 2026
+   52 % → 99 % en 24 h · volume 24 h 10,182 $
+   https://kalshi.com/markets/kxgovtfullfund
+
+[ 52] 🚀 Envolée de cote · Polymarket · 12/12 06:44
+   Will Labor win the third-most seats in the next Victorian state election?
+   52 % → 96 % en 24 h · volume 24 h 58,610 $
+   https://polymarket.com/event/victoria-parliamentary-election-3rd-place
+```
