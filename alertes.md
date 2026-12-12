@@ -1159,3 +1159,12 @@
    52 % → 96 % en 24 h · volume 24 h 58,610 $
    https://polymarket.com/event/victoria-parliamentary-election-3rd-place
 ```
+
+## Scan du 12/12/2026 07:46
+
+```
+[ 34] 🚀 Envolée de cote · Polymarket · 12/12 07:46
+   Will the average Ornn H200 rental price in December 2026 be above $6.25?
+   60 % → 32 % en 24 h · volume 24 h 61,629 $
+   https://polymarket.com/event/h200-average-rental-price-in-december-2026
+```
