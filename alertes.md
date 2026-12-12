@@ -1255,3 +1255,17 @@
    34 % → 81 % en 24 h · volume 24 h 5,595 $
    https://kalshi.com/markets/kxtruthsocial
 ```
+
+## Scan du 12/12/2026 23:47
+
+```
+[ 44] 🚀 Envolée de cote · Kalshi · 12/12 23:46
+   Will OpenAI announce another Millennium Prize solution before Jan 1, 2028? — Before Jan 1, 2028
+   62 % → 99 % en 24 h · volume 24 h 5,599 $
+   https://kalshi.com/markets/kxopenaianothermillennium
+
+[ 32] 🚀 Envolée de cote · Kalshi · 12/12 23:46
+   Will the California High-Speed Rail Authority announce that permanent mainline track installation on the Central Valley high-speed rail guideway has physically begun (rail laid on the running alignment, not materials staging, railhead or yard trackwork, or a declared "track-laying phase") before Jan 1, 2027? — Before Jan 1, 2027
+   40 % → 67 % en 24 h · volume 24 h 5,244 $
+   https://kalshi.com/markets/kxcahsr
+```
