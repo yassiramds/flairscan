@@ -1001,3 +1001,114 @@
    84 % → 56 % en 24 h · volume 24 h 33,836 $
    https://kalshi.com/markets/kxcpiyoy
 ```
+
+## Scan du 12/12/2026 05:14
+
+```
+[100] 🚀 Envolée de cote · Polymarket · 12/12 05:13
+   Iran full airspace closure by December 15, 2026?
+   2 % → 67 % en 24 h · volume 24 h 194,703 $
+   https://polymarket.com/event/iran-full-airspace-closure-byptptpt-20260625195253028
+
+[100] 🚀 Envolée de cote · Kalshi · 12/12 05:13
+   Will there be at least 6 presidential actions in the week of Dec 6, 2026? — At least 6
+   8 % → 99 % en 24 h · volume 24 h 8,540 $
+   https://kalshi.com/markets/kxtrumpact
+
+[100] 🎯 Flux Kalshi · Kalshi · 12/12 05:13
+   Will the US government be shut down on Dec 12, 2026?
+   335,688 $ échangés en 24 h sur « YES — Yes » à 1 % — 44 % de tout le volume historique du marché [Politics]
+   https://kalshi.com/markets/kxgovtshutdown
+
+[ 98] 🚀 Envolée de cote · Polymarket · 12/12 05:13
+   Iran full airspace closure by December 31?
+   8 % → 68 % en 24 h · volume 24 h 170,907 $
+   https://polymarket.com/event/iran-full-airspace-closure-byptptpt-20260625195253028
+
+[ 85] 🚀 Envolée de cote · Kalshi · 12/12 05:13
+   Will the President sign at least 4 Executive Orders between Dec 6, 2026 and Dec 12, 2026? — At least 4
+   28 % → 99 % en 24 h · volume 24 h 19,927 $
+   https://kalshi.com/markets/kxeoweek
+
+[ 81] 🚀 Envolée de cote · Kalshi · 12/12 05:13
+   Will Donald Trump meet (including phone calls) Volodymyr Zelenskyy in Dec 2026?
+   31 % → 99 % en 24 h · volume 24 h 5,509 $
+   https://kalshi.com/markets/kxtrumpmeetm
+
+[ 75] 🚀 Envolée de cote · Kalshi · 12/12 05:13
+   ZERO A.D.: The Birth of Christ Rotten Tomatoes score? — Above 45
+   56 % → 14 % en 24 h · volume 24 h 5,686 $
+   https://kalshi.com/markets/kxrt
+
+[ 69] 🚀 Envolée de cote · Polymarket · 12/12 05:13
+   Will Fury win by KO/TKO?
+   38 % → 0 % en 24 h · volume 24 h 121,931 $
+   https://polymarket.com/event/zuffa-fury-joshu-2026-12-11
+
+[ 66] 🚀 Envolée de cote · Kalshi · 12/12 05:13
+   Will NITROUS by Don Toliver have above 200000 Album Equivalent Units during the December 04, 2026 - December 10, 2026 tracking week? — Above 200K
+   38 % → 93 % en 24 h · volume 24 h 8,100 $
+   https://kalshi.com/markets/kxalbumequiv
+
+[ 63] 🚀 Envolée de cote · Kalshi · 12/12 05:13
+   Will there be more than 10000 measles cases in 2026? — Above 10000
+   22 % → 75 % en 24 h · volume 24 h 7,984 $
+   https://kalshi.com/markets/kxmeasles
+
+[ 63] 🚀 Envolée de cote · Kalshi · 12/12 05:13
+   Will there be at least 5 presidential actions in the week of Dec 6, 2026? — At least 5
+   46 % → 99 % en 24 h · volume 24 h 13,438 $
+   https://kalshi.com/markets/kxtrumpact
+
+[ 59] 🚀 Envolée de cote · Polymarket · 12/12 05:13
+   Will Joshua win by KO/TKO?
+   28 % → 0 % en 24 h · volume 24 h 119,697 $
+   https://polymarket.com/event/zuffa-fury-joshu-2026-12-11
+
+[ 58] 🕵️ Wallet frais · Polymarket · 11/12 18:57
+   Will Joshua win by KO/TKO?
+   6,000 $ sur « Yes » à 30 % → gain potentiel 20,000 $ (2 ordre(s))
+   Portefeuille frothyraven2609 — créé il y a 0.4 j, 1 trades au total
+   https://polymarket.com/market/zuffa-fury-joshu-2026-12-11-joshua-win-by-ko-tko
+
+[ 57] 🕵️ Wallet frais · Polymarket · 11/12 22:41
+   Will Joshua win by KO/TKO?
+   5,300 $ sur « Yes » à 30 % → gain potentiel 17,795 $ (1 ordre(s))
+   Portefeuille Amirarr — créé il y a 358.0 j, 7 trades au total
+   https://polymarket.com/market/zuffa-fury-joshu-2026-12-11-joshua-win-by-ko-tko
+
+[ 57] 🚀 Envolée de cote · Kalshi · 12/12 05:13
+   Will the rate of CPI inflation be above 3.4% for the year ending in December 2026? — Above 3.4%
+   42 % → 15 % en 24 h · volume 24 h 7,903 $
+   https://kalshi.com/markets/kxcpiyoy
+
+[ 57] 🚀 Envolée de cote · Kalshi · 12/12 05:13
+   Will the number of distinct days with a Getty Images editorial photo of Trump be exactly 5 between Dec 7, 2026 and Dec 13, 2026?
+   50 % → 98 % en 24 h · volume 24 h 6,415 $
+   https://kalshi.com/markets/kxtrumpphoto
+
+[ 57] 🚀 Envolée de cote · Kalshi · 12/12 05:13
+   Will NITROUS by Don Toliver have above 210000 Album Equivalent Units during the December 04, 2026 - December 10, 2026 tracking week? — Above 210K
+   22 % → 70 % en 24 h · volume 24 h 13,182 $
+   https://kalshi.com/markets/kxalbumequiv
+
+[ 45] 🚀 Envolée de cote · Polymarket · 12/12 05:13
+   Predict.fun FDV above $800M one day after launch?
+   48 % → 85 % en 24 h · volume 24 h 136,543 $
+   https://polymarket.com/event/predictfun-fdv-above-one-day-after-launch
+
+[ 31] 🚀 Envolée de cote · Kalshi · 12/12 05:13
+   Will the EU-Indonesia trade deal take effect before Apr 1, 2027? — Before Apr 1, 2027
+   71 % → 97 % en 24 h · volume 24 h 5,168 $
+   https://kalshi.com/markets/kxeuidcepa
+
+[ 30] 🚀 Envolée de cote · Kalshi · 12/12 05:13
+   Will legislation that allows year-round nationwide sale of E15 fuel by extending the Clean Air Act Reid Vapor Pressure waiver to ethanol blends up to 15% become law before Jan 1, 2027? — E15 year-round sales
+   61 % → 86 % en 24 h · volume 24 h 12,429 $
+   https://kalshi.com/markets/kxbills
+
+[ 27] 🚀 Envolée de cote · Kalshi · 12/12 05:13
+   Will NITROUS by Don Toliver have above 180000 Album Equivalent Units during the December 04, 2026 - December 10, 2026 tracking week? — Above 180K
+   75 % → 98 % en 24 h · volume 24 h 10,143 $
+   https://kalshi.com/markets/kxalbumequiv
+```
