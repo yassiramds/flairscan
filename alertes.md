@@ -1246,3 +1246,12 @@
    58 % → 79 % en 24 h · volume 24 h 5,472 $
    https://kalshi.com/markets/kxactbluetop
 ```
+
+## Scan du 12/12/2026 23:01
+
+```
+[ 56] 🚀 Envolée de cote · Kalshi · 12/12 23:01
+   Will Donald Trump make between 80 and 99 Truth Social posts the week of Dec 6, 2026? — 80-99
+   34 % → 81 % en 24 h · volume 24 h 5,595 $
+   https://kalshi.com/markets/kxtruthsocial
+```
