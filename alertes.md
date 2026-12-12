@@ -1112,3 +1112,27 @@
    75 % → 98 % en 24 h · volume 24 h 10,143 $
    https://kalshi.com/markets/kxalbumequiv
 ```
+
+## Scan du 12/12/2026 05:59
+
+```
+[ 49] 🚀 Envolée de cote · Kalshi · 12/12 05:59
+   Will Taylor Swift (Taylor's Version) be announced this year? — Before 2027
+   14 % → 34 % en 24 h · volume 24 h 6,039 $
+   https://kalshi.com/markets/kxnewtaylor-ts
+
+[ 38] 🚀 Envolée de cote · Kalshi · 12/12 05:59
+   Will the next government funding bill become law before Dec 12, 2026? — Before Dec 12, 2026
+   58 % → 26 % en 24 h · volume 24 h 44,368 $
+   https://kalshi.com/markets/kxgovtfullfund
+
+[ 38] 🚀 Envolée de cote · Kalshi · 12/12 05:59
+   ZERO A.D.: The Birth of Christ Rotten Tomatoes score? — Above 40
+   82 % → 50 % en 24 h · volume 24 h 8,341 $
+   https://kalshi.com/markets/kxrt
+
+[ 30] 🚀 Envolée de cote · Kalshi · 12/12 05:59
+   Dune: Part Three Rotten Tomatoes score? — Above 75
+   40 % → 65 % en 24 h · volume 24 h 17,410 $
+   https://kalshi.com/markets/kxrt
+```
