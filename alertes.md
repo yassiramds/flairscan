@@ -1136,3 +1136,12 @@
    40 % → 65 % en 24 h · volume 24 h 17,410 $
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 12/12/2026 06:14
+
+```
+[ 77] 🚀 Envolée de cote · Polymarket · 12/12 06:14
+   Will One Nation win the third-most seats in the next Victorian state election?
+   48 % → 4 % en 24 h · volume 24 h 61,871 $
+   https://polymarket.com/event/victoria-parliamentary-election-3rd-place
+```
