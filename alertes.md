@@ -1177,3 +1177,12 @@
    28 % → 7 % en 1 h · volume 24 h 67,865 $
    https://polymarket.com/event/elon-musk-of-tweets-december-10-december-12-2026
 ```
+
+## Scan du 12/12/2026 10:18
+
+```
+[ 34] 🚀 Envolée de cote · Polymarket · 12/12 10:18
+   Will the average Ornn H200 rental price in December 2026 be above $6.00?
+   82 % → 53 % en 24 h · volume 24 h 79,380 $
+   https://polymarket.com/event/h200-average-rental-price-in-december-2026
+```
