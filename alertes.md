@@ -1278,3 +1278,12 @@
    30 % → 100 % en 1 h · volume 24 h 61,857 $
    https://polymarket.com/event/israel-military-action-against-syria-byptptpt-21
 ```
+
+## Scan du 13/12/2026 00:32
+
+```
+[ 73] 🚀 Envolée de cote · Kalshi · 13/12 00:32
+   Anthropic market share this week? — Above 7.1%
+   84 % → 23 % en 24 h · volume 24 h 5,363 $
+   https://kalshi.com/markets/kxanthshare
+```
