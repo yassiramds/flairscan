@@ -1168,3 +1168,12 @@
    60 % → 32 % en 24 h · volume 24 h 61,629 $
    https://polymarket.com/event/h200-average-rental-price-in-december-2026
 ```
+
+## Scan du 12/12/2026 09:17
+
+```
+[ 50] 🚀 Envolée de cote · Polymarket · 12/12 09:17
+   Will Elon Musk post 90-114 tweets from December 10 to December 12, 2026?
+   28 % → 7 % en 1 h · volume 24 h 67,865 $
+   https://polymarket.com/event/elon-musk-of-tweets-december-10-december-12-2026
+```
