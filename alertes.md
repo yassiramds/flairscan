@@ -1186,3 +1186,44 @@
    82 % → 53 % en 24 h · volume 24 h 79,380 $
    https://polymarket.com/event/h200-average-rental-price-in-december-2026
 ```
+
+## Scan du 12/12/2026 20:44
+
+```
+[100] 🚀 Envolée de cote · Kalshi · 12/12 20:44
+   Will OpenAI announce another Millennium Prize solution before Jan 1, 2027? — Before Jan 1, 2027
+   6 % → 97 % en 24 h · volume 24 h 26,005 $
+   https://kalshi.com/markets/kxopenaianothermillennium
+
+[ 94] 🚀 Envolée de cote · Polymarket · 12/12 20:44
+   AI lab announces Riemann Hypothesis solution in 2026?
+   20 % → 98 % en 24 h · volume 24 h 81,565 $
+   https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026
+
+[ 92] 🚀 Envolée de cote · Polymarket · 12/12 20:44
+   Will Elon Musk post 115-139 tweets from December 10 to December 12, 2026?
+   22 % → 100 % en 24 h · volume 24 h 81,656 $
+   https://polymarket.com/event/elon-musk-of-tweets-december-10-december-12-2026
+
+[ 77] 🕵️ Wallet frais · Polymarket · 12/12 11:21
+   Will Satoshi move any Bitcoin by June 30, 2027?
+   6,973 $ sur « Yes » à 15 % → gain potentiel 46,679 $ (1 ordre(s))
+   Portefeuille Dertp — créé il y a 391.1 j, 8 trades au total
+   https://polymarket.com/market/will-satoshi-move-any-bitcoin-by-june-30-2027
+
+[ 76] 🕵️ Wallet frais · Polymarket · 12/12 16:11
+   Will Satoshi move any Bitcoin by June 30, 2027?
+   5,701 $ sur « Yes » à 14 % → gain potentiel 40,834 $ (1 ordre(s))
+   Portefeuille sumipumi777 — créé il y a 399.1 j, 4 trades au total
+   https://polymarket.com/market/will-satoshi-move-any-bitcoin-by-june-30-2027
+
+[ 63] 🚀 Envolée de cote · Polymarket · 12/12 20:44
+   Predict.fun FDV above $1B one day after launch?
+   36 % → 5 % en 24 h · volume 24 h 108,255 $
+   https://polymarket.com/event/predictfun-fdv-above-one-day-after-launch
+
+[ 61] 🚀 Envolée de cote · Kalshi · 12/12 20:44
+   Will Donald Trump meet in person Gadi Eisenkot before Jan 1, 2027?
+   44 % → 14 % en 24 h · volume 24 h 8,432 $
+   https://kalshi.com/markets/kxtrumpmeeting
+```
