@@ -1364,3 +1364,37 @@
    5,081 $ échangés en 24 h sur « YES — P ≠ NP » à 26 % — 44 % de tout le volume historique du marché [Science and Technology]
    https://kalshi.com/markets/kxpnpdir
 ```
+
+## Scan du 13/12/2026 09:36
+
+```
+[ 91] 🚀 Envolée de cote · Polymarket · 13/12 09:36
+   AI lab announces Riemann Hypothesis solution next?
+   24 % → 100 % en 24 h · volume 24 h 51,261 $
+   https://polymarket.com/event/which-millennium-prize-problem-will-ai-solve-next
+
+[ 85] 🚀 Envolée de cote · Kalshi · 13/12 09:36
+   DeepSeek market share this week? — Above 31.5%
+   67 % → 17 % en 24 h · volume 24 h 8,339 $
+   https://kalshi.com/markets/kxdeepshare
+
+[ 42] 🚀 Envolée de cote · Kalshi · 13/12 09:36
+   Will the margin of victory for Gabe Firment in the 2026 LA-05 House runoff be at least 15%? — Gabe Firment, ≥15%
+   64 % → 99 % en 24 h · volume 24 h 37,433 $
+   https://kalshi.com/markets/kxhouserunoffmovd
+
+[ 38] 🚀 Envolée de cote · Kalshi · 13/12 09:36
+   Will the margin of victory for Blake Miguez in the 2026 LA-06 House runoff be at least 12%? — Blake Miguez, ≥12%
+   67 % → 99 % en 24 h · volume 24 h 46,312 $
+   https://kalshi.com/markets/kxhouserunoffmovd
+
+[ 36] 🚀 Envolée de cote · Kalshi · 13/12 09:36
+   Will timber volume harvested from Board of Forestry Lands in 2027 be above 160 million board feet? — Above 160 million board feet
+   78 % → 48 % en 24 h · volume 24 h 5,022 $
+   https://kalshi.com/markets/kxorbofharvest
+
+[ 27] 🚀 Envolée de cote · Kalshi · 13/12 09:36
+   ZERO A.D.: The Birth of Christ Rotten Tomatoes score? — Above 40
+   70 % → 93 % en 24 h · volume 24 h 23,905 $
+   https://kalshi.com/markets/kxrt
+```
