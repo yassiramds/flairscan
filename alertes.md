@@ -1416,3 +1416,12 @@
    91 % → 68 % en 24 h · volume 24 h 16,129 $
    https://kalshi.com/markets/kxroleinproductiondoomsday
 ```
+
+## Scan du 13/12/2026 12:37
+
+```
+[ 41] 🚀 Envolée de cote · Polymarket · 13/12 12:37
+   Rubio's Republican nomination odds hit 25% by December 31?
+   65 % → 100 % en 24 h · volume 24 h 73,743 $
+   https://polymarket.com/event/rubios-republican-nomination-odds-hit-by-december-31
+```
