@@ -1398,3 +1398,12 @@
    70 % → 93 % en 24 h · volume 24 h 23,905 $
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 13/12/2026 10:21
+
+```
+[ 46] 🚀 Envolée de cote · Kalshi · 13/12 10:21
+   Will NITROUS by Don Toliver have above 210000 Album Equivalent Units during the December 04, 2026 - December 10, 2026 tracking week? — Above 210K
+   58 % → 97 % en 24 h · volume 24 h 15,699 $
+   https://kalshi.com/markets/kxalbumequiv
+```
