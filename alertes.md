@@ -1355,3 +1355,12 @@
    71 % → 99 % en 24 h · volume 24 h 6,970 $
    https://kalshi.com/markets/kxopenshare
 ```
+
+## Scan du 13/12/2026 02:04
+
+```
+[ 40] 🎯 Flux Kalshi · Kalshi · 13/12 02:03
+   Will P ≠ NP be proven before 2028?
+   5,081 $ échangés en 24 h sur « YES — P ≠ NP » à 26 % — 44 % de tout le volume historique du marché [Science and Technology]
+   https://kalshi.com/markets/kxpnpdir
+```
