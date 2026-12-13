@@ -1407,3 +1407,12 @@
    58 % → 97 % en 24 h · volume 24 h 15,699 $
    https://kalshi.com/markets/kxalbumequiv
 ```
+
+## Scan du 13/12/2026 11:06
+
+```
+[ 27] 🚀 Envolée de cote · Kalshi · 13/12 11:06
+   Will Gwyneth Paltrow perform as Pepper Potts in Avengers: Doomsday? — Gwyneth Paltrow as Pepper Potts?
+   91 % → 68 % en 24 h · volume 24 h 16,129 $
+   https://kalshi.com/markets/kxroleinproductiondoomsday
+```
