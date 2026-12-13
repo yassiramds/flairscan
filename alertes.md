@@ -1287,3 +1287,32 @@
    84 % → 23 % en 24 h · volume 24 h 5,363 $
    https://kalshi.com/markets/kxanthshare
 ```
+
+## Scan du 13/12/2026 01:02
+
+```
+[100] 🚀 Envolée de cote · Polymarket · 13/12 01:02
+   Will One Nation win the third-most seats in the next Victorian state election?
+   94 % → 4 % en 24 h · volume 24 h 82,964 $
+   https://polymarket.com/event/victoria-parliamentary-election-3rd-place
+
+[ 94] 🚀 Envolée de cote · Polymarket · 13/12 01:02
+   AI lab announces Riemann Hypothesis solution in 2026?
+   21 % → 100 % en 24 h · volume 24 h 189,894 $
+   https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026
+
+[ 75] 🚀 Envolée de cote · Polymarket · 13/12 01:02
+   Israel military action against Syria by December 31, 2026?
+   37 % → 100 % en 24 h · volume 24 h 73,678 $
+   https://polymarket.com/event/israel-military-action-against-syria-byptptpt-21
+
+[ 42] 🚀 Envolée de cote · Polymarket · 13/12 01:02
+   Iran full airspace closure by December 31?
+   64 % → 28 % en 24 h · volume 24 h 140,859 $
+   https://polymarket.com/event/iran-full-airspace-closure-byptptpt-20260625195253028
+
+[ 40] 🚀 Envolée de cote · Polymarket · 13/12 01:02
+   Iran full airspace closure by December 15, 2026?
+   62 % → 28 % en 24 h · volume 24 h 287,822 $
+   https://polymarket.com/event/iran-full-airspace-closure-byptptpt-20260625195253028
+```
