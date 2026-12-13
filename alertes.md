@@ -1425,3 +1425,12 @@
    65 % → 100 % en 24 h · volume 24 h 73,743 $
    https://polymarket.com/event/rubios-republican-nomination-odds-hit-by-december-31
 ```
+
+## Scan du 13/12/2026 14:07
+
+```
+[ 55] 🚀 Envolée de cote · Kalshi · 13/12 14:07
+   OpenAI market share this week? — Above 19.8%
+   53 % → 99 % en 24 h · volume 24 h 5,776 $
+   https://kalshi.com/markets/kxopenshare
+```
