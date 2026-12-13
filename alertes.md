@@ -1316,3 +1316,42 @@
    62 % → 28 % en 24 h · volume 24 h 287,822 $
    https://polymarket.com/event/iran-full-airspace-closure-byptptpt-20260625195253028
 ```
+
+## Scan du 13/12/2026 01:18
+
+```
+[100] 🚀 Envolée de cote · Kalshi · 13/12 01:17
+   Will OpenAI announce another Millennium Prize solution before Jan 1, 2027? — Before Jan 1, 2027
+   6 % → 95 % en 24 h · volume 24 h 41,297 $
+   https://kalshi.com/markets/kxopenaianothermillennium
+
+[100] 🚀 Envolée de cote · Kalshi · 13/12 01:17
+   Anthropic market share this week? — Above 7.1%
+   84 % → 17 % en 24 h · volume 24 h 5,415 $
+   https://kalshi.com/markets/kxanthshare
+
+[ 52] 🚀 Envolée de cote · Kalshi · 13/12 01:17
+   Will Donald Trump meet in person Gadi Eisenkot before Jan 1, 2027?
+   38 % → 15 % en 24 h · volume 24 h 7,193 $
+   https://kalshi.com/markets/kxtrumpmeeting
+
+[ 50] 🚀 Envolée de cote · Kalshi · 13/12 01:17
+   Will the number of distinct days with a Getty Images editorial photo of Trump be exactly 5 between Dec 7, 2026 and Dec 13, 2026?
+   56 % → 98 % en 24 h · volume 24 h 8,922 $
+   https://kalshi.com/markets/kxtrumpphoto
+
+[ 49] 🚀 Envolée de cote · Kalshi · 13/12 01:17
+   Will Donald Trump make between 80 and 99 Truth Social posts the week of Dec 6, 2026? — 80-99
+   42 % → 83 % en 24 h · volume 24 h 7,097 $
+   https://kalshi.com/markets/kxtruthsocial
+
+[ 44] 🚀 Envolée de cote · Kalshi · 13/12 01:17
+   Will OpenAI announce another Millennium Prize solution before Jan 1, 2028? — Before Jan 1, 2028
+   62 % → 99 % en 24 h · volume 24 h 5,599 $
+   https://kalshi.com/markets/kxopenaianothermillennium
+
+[ 33] 🚀 Envolée de cote · Kalshi · 13/12 01:17
+   OpenAI market share this week? — Above 19.1%
+   71 % → 99 % en 24 h · volume 24 h 6,970 $
+   https://kalshi.com/markets/kxopenshare
+```
