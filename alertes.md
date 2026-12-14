@@ -1488,3 +1488,12 @@
    Portefeuille Magnacumlaude — créé il y a 17.3 j, 18 trades au total
    https://polymarket.com/market/will-gavin-newsom-win-the-2028-democratic-presidential-nomination-568
 ```
+
+## Scan du 14/12/2026 03:27
+
+```
+[ 61] 🚀 Envolée de cote · Kalshi · 14/12 03:27
+   The Angry Birds Movie 3 Rotten Tomatoes score? — Above 45
+   73 % → 22 % en 24 h · volume 24 h 5,841 $
+   https://kalshi.com/markets/kxrt
+```
