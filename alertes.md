@@ -1434,3 +1434,47 @@
    53 % → 99 % en 24 h · volume 24 h 5,776 $
    https://kalshi.com/markets/kxopenshare
 ```
+
+## Scan du 14/12/2026 01:56
+
+```
+[100] 🚀 Envolée de cote · Kalshi · 14/12 01:56
+   Will Donald Trump and Gadi Eisenkot meet before Jan 1, 2027? — Before Jan 1, 2027
+   15 % → 94 % en 24 h · volume 24 h 26,367 $
+   https://kalshi.com/markets/kxtrumpeisenkotmeet
+
+[100] 🚀 Envolée de cote · Kalshi · 14/12 01:56
+   Will Donald Trump meet in person Gadi Eisenkot before Jan 1, 2027?
+   15 % → 95 % en 24 h · volume 24 h 22,179 $
+   https://kalshi.com/markets/kxtrumpmeeting
+
+[ 79] 🚀 Envolée de cote · Kalshi · 14/12 01:56
+   The Angry Birds Movie 3 Rotten Tomatoes score? — Above 50
+   64 % → 19 % en 24 h · volume 24 h 9,389 $
+   https://kalshi.com/markets/kxrt
+
+[ 52] 🚀 Envolée de cote · Kalshi · 14/12 01:56
+   DeepSeek market share this week? — Above 31.5%
+   55 % → 99 % en 24 h · volume 24 h 34,790 $
+   https://kalshi.com/markets/kxdeepshare
+
+[ 51] 🚀 Envolée de cote · Kalshi · 14/12 01:56
+   OpenAI market share this week? — Above 20.2%
+   56 % → 99 % en 24 h · volume 24 h 9,543 $
+   https://kalshi.com/markets/kxopenshare
+
+[ 49] 🚀 Envolée de cote · Kalshi · 14/12 01:56
+   Will the margin of victory for Blake Miguez in the 2026 LA-06 House runoff be at least 12%? — Blake Miguez, ≥12%
+   58 % → 99 % en 24 h · volume 24 h 43,841 $
+   https://kalshi.com/markets/kxhouserunoffmovd
+
+[ 39] 🚀 Envolée de cote · Kalshi · 14/12 01:56
+   Will timber volume harvested from Board of Forestry Lands in 2027 be above 160 million board feet? — Above 160 million board feet
+   78 % → 45 % en 24 h · volume 24 h 6,157 $
+   https://kalshi.com/markets/kxorbofharvest
+
+[ 37] 🚀 Envolée de cote · Kalshi · 14/12 01:56
+   Will the margin of victory for Gabe Firment in the 2026 LA-05 House runoff be at least 15%? — Gabe Firment, ≥15%
+   68 % → 99 % en 24 h · volume 24 h 37,895 $
+   https://kalshi.com/markets/kxhouserunoffmovd
+```
