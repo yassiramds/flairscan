@@ -1520,3 +1520,12 @@
    55 % → 99 % en 24 h · volume 24 h 52,475 $
    https://kalshi.com/markets/kxlamansionvip
 ```
+
+## Scan du 14/12/2026 06:28
+
+```
+[ 53] 🚀 Envolée de cote · Kalshi · 14/12 06:28
+   Will Itatí López win La Mansión VIP 2?
+   37 % → 13 % en 24 h · volume 24 h 21,061 $
+   https://kalshi.com/markets/kxlamansionvip
+```
