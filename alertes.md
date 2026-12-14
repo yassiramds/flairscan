@@ -1478,3 +1478,13 @@
    68 % → 99 % en 24 h · volume 24 h 37,895 $
    https://kalshi.com/markets/kxhouserunoffmovd
 ```
+
+## Scan du 14/12/2026 02:27
+
+```
+[ 73] 🕵️ Wallet frais · Polymarket · 14/12 02:24
+   Will Gavin Newsom win the 2028 Democratic presidential nomination?
+   3,587 $ sur « Yes » à 13 % → gain potentiel 27,790 $ (2 ordre(s))
+   Portefeuille Magnacumlaude — créé il y a 17.3 j, 18 trades au total
+   https://polymarket.com/market/will-gavin-newsom-win-the-2028-democratic-presidential-nomination-568
+```
