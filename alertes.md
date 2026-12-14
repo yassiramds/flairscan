@@ -1576,3 +1576,22 @@
    57 % → 91 % en 24 h · volume 24 h 53,437 $
    https://polymarket.com/event/will-anthropics-valuation-hit-by-december-31
 ```
+
+## Scan du 14/12/2026 21:13
+
+```
+[100] 🚀 Envolée de cote · Kalshi · 14/12 21:13
+   Will Jensen Huang be reported to visit Mar-a-Lago before Jan 1, 2027?
+   5 % → 80 % en 24 h · volume 24 h 6,203 $
+   https://kalshi.com/markets/kxmaralago
+
+[ 92] 🚀 Envolée de cote · Kalshi · 14/12 21:13
+   Will Jensen Huang meet Trump in person before Jan 1, 2027? — Before Jan 1, 2027
+   8 % → 64 % en 24 h · volume 24 h 12,595 $
+   https://kalshi.com/markets/kxtrumphuangmeet
+
+[ 28] 🚀 Envolée de cote · Kalshi · 14/12 21:13
+   Anthropic Vercel share of AI Gateway requests across the top labs above 8.4% — Above 8.4%
+   75 % → 99 % en 24 h · volume 24 h 5,588 $
+   https://kalshi.com/markets/kxanthvreq
+```
