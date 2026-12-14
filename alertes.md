@@ -1497,3 +1497,12 @@
    73 % → 22 % en 24 h · volume 24 h 5,841 $
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 14/12/2026 04:58
+
+```
+[ 67] 🚀 Envolée de cote · Kalshi · 14/12 04:58
+   Will the total 2026 U.S. House turnout be at least 119.3 million? — At least 119.3M
+   14 % → 49 % en 24 h · volume 24 h 6,373 $
+   https://kalshi.com/markets/kxhouseturnoutd
+```
