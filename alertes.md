@@ -1529,3 +1529,27 @@
    37 % → 13 % en 24 h · volume 24 h 21,061 $
    https://kalshi.com/markets/kxlamansionvip
 ```
+
+## Scan du 14/12/2026 16:41
+
+```
+[ 53] 🚀 Envolée de cote · Kalshi · 14/12 16:40
+   Dune: Part Three Rotten Tomatoes score? — Above 80
+   11 % → 35 % en 24 h · volume 24 h 12,898 $
+   https://kalshi.com/markets/kxrt
+
+[ 30] 🚀 Envolée de cote · Kalshi · 14/12 16:40
+   Will the eternal sunshine tour live by Ariana Grande have above 20000 Album Equivalent Units during the December 11, 2026 - December 17, 2026 tracking week? — Above 20K
+   65 % → 90 % en 24 h · volume 24 h 12,642 $
+   https://kalshi.com/markets/kxalbumequiv
+
+[ 26] 🚀 Envolée de cote · Kalshi · 14/12 16:40
+   Dune: Part Three Rotten Tomatoes score? — Above 77
+   42 % → 64 % en 24 h · volume 24 h 22,219 $
+   https://kalshi.com/markets/kxrt
+
+[ 19] 🚀 Envolée de cote · Polymarket · 14/12 16:40
+   Will Elon Musk post 65-89 tweets from December 12 to December 14, 2026?
+   78 % → 94 % en 1 h · volume 24 h 41,214 $
+   https://polymarket.com/event/elon-musk-of-tweets-december-12-december-14-2026
+```
