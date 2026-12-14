@@ -1567,3 +1567,12 @@
    56 % → 93 % en 24 h · volume 24 h 45,182 $
    https://polymarket.com/event/russia-x-ukraine-prisoner-exchange-byptptpt
 ```
+
+## Scan du 14/12/2026 20:43
+
+```
+[ 40] 🚀 Envolée de cote · Polymarket · 14/12 20:43
+   Will Anthropic's valuation hit (HIGH) $1.75T by December 31?
+   57 % → 91 % en 24 h · volume 24 h 53,437 $
+   https://polymarket.com/event/will-anthropics-valuation-hit-by-december-31
+```
