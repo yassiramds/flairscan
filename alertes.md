@@ -1553,3 +1553,17 @@
    78 % → 94 % en 1 h · volume 24 h 41,214 $
    https://polymarket.com/event/elon-musk-of-tweets-december-12-december-14-2026
 ```
+
+## Scan du 14/12/2026 17:11
+
+```
+[ 57] 🚀 Envolée de cote · Polymarket · 14/12 17:11
+   Will Elon Musk post 90-114 tweets from December 12 to December 14, 2026?
+   30 % → 3 % en 24 h · volume 24 h 45,274 $
+   https://polymarket.com/event/elon-musk-of-tweets-december-12-december-14-2026
+
+[ 43] 🚀 Envolée de cote · Polymarket · 14/12 17:11
+   Russia x Ukraine prisoner exchange by December 15, 2026?
+   56 % → 93 % en 24 h · volume 24 h 45,182 $
+   https://polymarket.com/event/russia-x-ukraine-prisoner-exchange-byptptpt
+```
