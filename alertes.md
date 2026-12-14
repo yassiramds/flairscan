@@ -1506,3 +1506,17 @@
    14 % → 49 % en 24 h · volume 24 h 6,373 $
    https://kalshi.com/markets/kxhouseturnoutd
 ```
+
+## Scan du 14/12/2026 05:43
+
+```
+[ 60] 🎯 Flux Kalshi · Kalshi · 14/12 05:43
+   Will Itatí López win La Mansión VIP 2?
+   16,780 $ échangés en 24 h sur « YES — Itatí López » à 30 % — 81 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxlamansionvip
+
+[ 52] 🚀 Envolée de cote · Kalshi · 14/12 05:43
+   Will Tony Aguirre win La Mansión VIP 2?
+   55 % → 99 % en 24 h · volume 24 h 52,475 $
+   https://kalshi.com/markets/kxlamansionvip
+```
