@@ -1812,3 +1812,17 @@
    48 % → 75 % en 24 h · volume 24 h 83,242 $
    https://polymarket.com/event/ai-bubble-burst-by
 ```
+
+## Scan du 15/12/2026 15:58
+
+```
+[100] 🚀 Envolée de cote · Polymarket · 15/12 15:57
+   AI lab announces Beal conjecture solution in 2026?
+   4 % → 100 % en 24 h · volume 24 h 68,017 $
+   https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026
+
+[100] 🎯 Flux Kalshi · Kalshi · 15/12 15:57
+   Avengers: Doomsday Rotten Tomatoes score?
+   73,151 $ échangés en 24 h sur « YES — Above 90 » à 2 % — 40 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+```
