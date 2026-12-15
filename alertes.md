@@ -1826,3 +1826,17 @@
    73,151 $ échangés en 24 h sur « YES — Above 90 » à 2 % — 40 % de tout le volume historique du marché [Entertainment]
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 15/12/2026 17:29
+
+```
+[ 30] 🚀 Envolée de cote · Kalshi · 15/12 17:28
+   Avengers: Doomsday Rotten Tomatoes score? — Above 55
+   93 % → 68 % en 24 h · volume 24 h 78,131 $
+   https://kalshi.com/markets/kxrt
+
+[ 25] 🚀 Envolée de cote · Kalshi · 15/12 17:28
+   Will the House vote on the Protect College Sports Act? — Before Jan 1, 2027
+   60 % → 39 % en 24 h · volume 24 h 9,799 $
+   https://kalshi.com/markets/kxpcsahousevote
+```
