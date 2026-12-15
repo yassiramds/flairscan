@@ -1765,3 +1765,22 @@
    62 % → 88 % en 24 h · volume 24 h 35,339 $
    https://kalshi.com/markets/kxroleinproductiondoomsday
 ```
+
+## Scan du 15/12/2026 14:27
+
+```
+[ 49] 🚀 Envolée de cote · Kalshi · 15/12 14:27
+   Dune: Part Three Rotten Tomatoes score? — Above 80
+   31 % → 11 % en 24 h · volume 24 h 28,645 $
+   https://kalshi.com/markets/kxrt
+
+[ 38] 🚀 Envolée de cote · Kalshi · 15/12 14:27
+   Will Jeffries get at least 255 votes on the first Speaker ballot? — At least 255
+   60 % → 92 % en 24 h · volume 24 h 7,860 $
+   https://kalshi.com/markets/kxjeffriesvotes
+
+[ 31] 🚀 Envolée de cote · Kalshi · 15/12 14:27
+   Avengers: Doomsday Rotten Tomatoes score? — Above 60
+   90 % → 64 % en 24 h · volume 24 h 69,798 $
+   https://kalshi.com/markets/kxrt
+```
