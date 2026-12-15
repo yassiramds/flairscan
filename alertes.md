@@ -1858,3 +1858,17 @@
    52 % → 26 % en 1 h · volume 24 h 71,615 $
    https://polymarket.com/event/will-variational-launch-a-token-in-2025
 ```
+
+## Scan du 15/12/2026 18:59
+
+```
+[100] 🚀 Envolée de cote · Kalshi · 15/12 18:59
+   Will Mamdani sign above 0 executive orders between Dec 13, 2026 and Dec 19, 2026? — Above 0
+   13 % → 90 % en 24 h · volume 24 h 5,174 $
+   https://kalshi.com/markets/kxmamdanieo
+
+[ 50] 🚀 Envolée de cote · Kalshi · 15/12 18:59
+   Will Mark Ruffalo perform as Hulk in Avengers: Doomsday? — Mark Ruffalo as Hulk?
+   93 % → 51 % en 24 h · volume 24 h 30,958 $
+   https://kalshi.com/markets/kxroleinproductiondoomsday
+```
