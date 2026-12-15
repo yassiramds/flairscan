@@ -1840,3 +1840,12 @@
    60 % → 39 % en 24 h · volume 24 h 9,799 $
    https://kalshi.com/markets/kxpcsahousevote
 ```
+
+## Scan du 15/12/2026 17:44
+
+```
+[ 43] 🚀 Envolée de cote · Polymarket · 15/12 17:44
+   Will Elon Musk post 300-319 tweets from December 8 to December 15, 2026?
+   26 % → 10 % en 1 h · volume 24 h 79,791 $
+   https://polymarket.com/event/elon-musk-of-tweets-december-8-december-15-2026
+```
