@@ -1803,3 +1803,12 @@
    56 % → 35 % en 24 h · volume 24 h 53,904 $
    https://kalshi.com/markets/kxroleinproductiondoomsday
 ```
+
+## Scan du 15/12/2026 15:42
+
+```
+[ 32] 🚀 Envolée de cote · Polymarket · 15/12 15:42
+   AI bubble burst in 2026?
+   48 % → 75 % en 24 h · volume 24 h 83,242 $
+   https://polymarket.com/event/ai-bubble-burst-by
+```
