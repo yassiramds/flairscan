@@ -1784,3 +1784,22 @@
    90 % → 64 % en 24 h · volume 24 h 69,798 $
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 15/12/2026 15:12
+
+```
+[ 57] 🚀 Envolée de cote · Polymarket · 15/12 15:12
+   Will Avengers: Doomsday be the top grossing movie of 2026?
+   44 % → 17 % en 24 h · volume 24 h 426,301 $
+   https://polymarket.com/event/highest-grossing-movie-in-2026
+
+[ 34] 🚀 Envolée de cote · Polymarket · 15/12 15:12
+   Will Spider-Man: Brand New Day be the top grossing movie of 2026?
+   55 % → 83 % en 24 h · volume 24 h 294,581 $
+   https://polymarket.com/event/highest-grossing-movie-in-2026
+
+[ 25] 🚀 Envolée de cote · Kalshi · 15/12 15:12
+   Will Tom Holland perform as Spider-Man in Avengers: Doomsday? — Tom Holland as Spider-Man?
+   56 % → 35 % en 24 h · volume 24 h 53,904 $
+   https://kalshi.com/markets/kxroleinproductiondoomsday
+```
