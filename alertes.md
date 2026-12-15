@@ -1849,3 +1849,12 @@
    26 % → 10 % en 1 h · volume 24 h 79,791 $
    https://polymarket.com/event/elon-musk-of-tweets-december-8-december-15-2026
 ```
+
+## Scan du 15/12/2026 17:59
+
+```
+[ 30] 🚀 Envolée de cote · Polymarket · 15/12 17:59
+   Will Variational launch a token by December 31, 2026?
+   52 % → 26 % en 1 h · volume 24 h 71,615 $
+   https://polymarket.com/event/will-variational-launch-a-token-in-2025
+```
