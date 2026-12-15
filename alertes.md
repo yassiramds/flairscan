@@ -1604,3 +1604,164 @@
    63 % → 35 % en 24 h · volume 24 h 9,365 $
    https://kalshi.com/markets/kxroleinproductiondoomsday
 ```
+
+## Scan du 15/12/2026 13:42
+
+```
+[100] 🕵️ Wallet frais · Polymarket · 15/12 10:26
+   Will there be no change in Fed interest rates after the January 2027 meeting?
+   49,442 $ sur « Yes » à 20 % → gain potentiel 249,474 $ (2 ordre(s))
+   Portefeuille scrappyturtle3395 — créé il y a 6.1 j, 5 trades au total
+   https://polymarket.com/market/will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505
+
+[100] 🚀 Envolée de cote · Kalshi · 15/12 13:41
+   Will Alexandria Ocasio-Cortez be the top ActBlue fundraiser on Dec 18 at 10:00 AM ET?
+   75 % → 7 % en 24 h · volume 24 h 14,972 $
+   https://kalshi.com/markets/kxactbluetop
+
+[100] 🎯 Flux Kalshi · Kalshi · 15/12 13:41
+   Avengers: Doomsday Rotten Tomatoes score?
+   115,389 $ échangés en 24 h sur « YES — Above 87 » à 2 % — 74 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+
+[ 89] 🚀 Envolée de cote · Kalshi · 15/12 13:41
+   Will Avengers: Doomsday have the highest Rotten Tomatoes score among Dune: Part Three and Avengers: Doomsday on Dec 21, 2026 at 10:00 AM ET?
+   68 % → 14 % en 24 h · volume 24 h 11,619 $
+   https://kalshi.com/markets/kxrtcompare
+
+[ 83] 🚀 Envolée de cote · Kalshi · 15/12 13:41
+   Will Gwyneth Paltrow perform as Pepper Potts in Avengers: Doomsday? — Gwyneth Paltrow as Pepper Potts?
+   56 % → 7 % en 24 h · volume 24 h 17,813 $
+   https://kalshi.com/markets/kxroleinproductiondoomsday
+
+[ 82] 🕵️ Wallet frais · Polymarket · 15/12 03:08
+   Will Pete Buttigieg win the 2028 US Presidential Election?
+   5,556 $ sur « Yes » à 8 % → gain potentiel 66,427 $ (2 ordre(s))
+   Portefeuille nishinori — créé il y a 42.4 j, 4 trades au total
+   https://polymarket.com/market/will-pete-buttigieg-win-the-2028-us-presidential-election
+
+[ 77] 🚀 Envolée de cote · Kalshi · 15/12 13:41
+   Will Halle Berry perform as Storm in Avengers: Doomsday? — Halle Berry as Storm?
+   51 % → 7 % en 24 h · volume 24 h 30,647 $
+   https://kalshi.com/markets/kxroleinproductiondoomsday
+
+[ 76] 🚀 Envolée de cote · Kalshi · 15/12 13:41
+   Avengers: Doomsday Rotten Tomatoes score? — Above 80
+   52 % → 9 % en 24 h · volume 24 h 136,769 $
+   https://kalshi.com/markets/kxrt
+
+[ 73] 🚀 Envolée de cote · Kalshi · 15/12 13:41
+   Avengers: Doomsday Rotten Tomatoes score? — Above 77
+   59 % → 19 % en 24 h · volume 24 h 72,905 $
+   https://kalshi.com/markets/kxrt
+
+[ 69] 🚀 Envolée de cote · Kalshi · 15/12 13:41
+   Will Xochitl Gomez perform as America Chavez in Avengers: Doomsday? — Xochitl Gomez as America Chavez?
+   44 % → 7 % en 24 h · volume 24 h 10,609 $
+   https://kalshi.com/markets/kxroleinproductiondoomsday
+
+[ 69] 🚀 Envolée de cote · Kalshi · 15/12 13:41
+   Avengers: Doomsday Rotten Tomatoes score? — Above 82
+   44 % → 7 % en 24 h · volume 24 h 159,006 $
+   https://kalshi.com/markets/kxrt
+
+[ 67] 🚀 Envolée de cote · Polymarket · 15/12 13:41
+   Will Anthropic announce a Millennium Prize solution by December 31, 2026?
+   24 % → 80 % en 24 h · volume 24 h 61,764 $
+   https://polymarket.com/event/anthropic-announces-a-millennium-prize-solution-byptptpt
+
+[ 61] 🚀 Envolée de cote · Kalshi · 15/12 13:41
+   Will Dune: Part Three have the highest Rotten Tomatoes score among Dune: Part Three and Avengers: Doomsday on Dec 21, 2026 at 10:00 AM ET?
+   39 % → 90 % en 24 h · volume 24 h 6,424 $
+   https://kalshi.com/markets/kxrtcompare
+
+[ 59] 🚀 Envolée de cote · Kalshi · 15/12 13:41
+   Will the upper bound of the target range for the federal funds rate in effect at 11:59 PM ET on December 31, 2028 be above 4.50%? — Above 4.50%
+   33 % → 4 % en 24 h · volume 24 h 9,691 $
+   https://kalshi.com/markets/kxfedfundsyear
+
+[ 58] 🚀 Envolée de cote · Kalshi · 15/12 13:41
+   Will the upper bound of the target range for the federal funds rate in effect at 11:59 PM ET on December 31, 2028 be above 3.50%? — Above 3.50%
+   71 % → 22 % en 24 h · volume 24 h 5,934 $
+   https://kalshi.com/markets/kxfedfundsyear
+
+[ 57] 🚀 Envolée de cote · Polymarket · 15/12 13:41
+   Iran full airspace closure by December 15, 2026?
+   27 % → 1 % en 24 h · volume 24 h 222,604 $
+   https://polymarket.com/event/iran-full-airspace-closure-byptptpt-20260625195253028
+
+[ 57] 🚀 Envolée de cote · Kalshi · 15/12 13:41
+   Avengers: Doomsday Rotten Tomatoes score? — Above 85
+   30 % → 3 % en 24 h · volume 24 h 181,585 $
+   https://kalshi.com/markets/kxrt
+
+[ 56] 🚀 Envolée de cote · Kalshi · 15/12 13:41
+   Will the upper bound of the target range for the federal funds rate in effect at 11:59 PM ET on December 31, 2028 be above 5.25%? — Above 5.25%
+   28 % → 2 % en 24 h · volume 24 h 7,374 $
+   https://kalshi.com/markets/kxfedfundsyear
+
+[ 56] 🚀 Envolée de cote · Kalshi · 15/12 13:41
+   Will Anthropic announce a Millennium Prize solution before Jan 1, 2027? — Before Jan 1, 2027
+   21 % → 68 % en 24 h · volume 24 h 8,273 $
+   https://kalshi.com/markets/kxanthropicmillennium
+
+[ 55] 🚀 Envolée de cote · Kalshi · 15/12 13:41
+   Will the upper bound of the target range for the federal funds rate in effect at 11:59 PM ET on December 31, 2029 be above 1.25%? — Above 1.25%
+   88 % → 42 % en 24 h · volume 24 h 7,378 $
+   https://kalshi.com/markets/kxfedfundsyear
+
+[ 55] 🚀 Envolée de cote · Kalshi · 15/12 13:41
+   Will the upper bound of the target range for the federal funds rate in effect at 11:59 PM ET on December 31, 2028 be above 5.75%? — Above 5.75%
+   27 % → 2 % en 24 h · volume 24 h 8,131 $
+   https://kalshi.com/markets/kxfedfundsyear
+
+[ 53] 🚀 Envolée de cote · Kalshi · 15/12 13:41
+   Will the upper bound of the target range for the federal funds rate in effect at 11:59 PM ET on December 31, 2029 be above 4.00%? — Above 4.00%
+   42 % → 18 % en 24 h · volume 24 h 9,085 $
+   https://kalshi.com/markets/kxfedfundsyear
+
+[ 51] 🚀 Envolée de cote · Kalshi · 15/12 13:41
+   Avengers: Doomsday Rotten Tomatoes score? — Above 72
+   75 % → 32 % en 24 h · volume 24 h 72,866 $
+   https://kalshi.com/markets/kxrt
+
+[ 50] 🚀 Envolée de cote · Kalshi · 15/12 13:41
+   Avengers: Doomsday Rotten Tomatoes score? — Above 75
+   67 % → 25 % en 24 h · volume 24 h 64,397 $
+   https://kalshi.com/markets/kxrt
+
+[ 46] 🚀 Envolée de cote · Polymarket · 15/12 13:41
+   Will Elon Musk post 280-299 tweets from December 8 to December 15, 2026?
+   27 % → 66 % en 24 h · volume 24 h 71,289 $
+   https://polymarket.com/event/elon-musk-of-tweets-december-8-december-15-2026
+
+[ 46] 🚀 Envolée de cote · Kalshi · 15/12 13:41
+   Robert Downey Jr. back as Iron Man by 2027? — By Jan 1, 2027
+   37 % → 76 % en 24 h · volume 24 h 14,064 $
+   https://kalshi.com/markets/kxironman
+
+[ 45] 🚀 Envolée de cote · Kalshi · 15/12 13:41
+   Avengers: Doomsday Rotten Tomatoes score? — Above 70
+   78 % → 40 % en 24 h · volume 24 h 111,426 $
+   https://kalshi.com/markets/kxrt
+
+[ 42] 🚀 Envolée de cote · Kalshi · 15/12 13:41
+   Will Gina Hinojosa be the top ActBlue fundraiser on Dec 18 at 10:00 AM ET?
+   23 % → 58 % en 24 h · volume 24 h 10,531 $
+   https://kalshi.com/markets/kxactbluetop
+
+[ 35] 🎯 Flux Kalshi · Kalshi · 15/12 13:41
+   Pendulum Rotten Tomatoes score?
+   5,057 $ échangés en 24 h sur « YES — Above 65 » à 34 % — 64 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+
+[ 34] 🚀 Envolée de cote · Kalshi · 15/12 13:41
+   Avengers: Doomsday Rotten Tomatoes score? — Above 65
+   85 % → 56 % en 24 h · volume 24 h 84,437 $
+   https://kalshi.com/markets/kxrt
+
+[ 31] 🚀 Envolée de cote · Kalshi · 15/12 13:41
+   Will Brie Larson perform as Captain Marvel in Avengers: Doomsday? — Brie Larson as Captain Marvel?
+   62 % → 88 % en 24 h · volume 24 h 35,339 $
+   https://kalshi.com/markets/kxroleinproductiondoomsday
+```
