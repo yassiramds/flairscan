@@ -2123,3 +2123,17 @@
    75 % → 56 % en 1 h · volume 24 h 44,766 $
    https://polymarket.com/event/which-characters-will-appear-in-avengers-doomsday
 ```
+
+## Scan du 16/12/2026 09:50
+
+```
+[ 52] 🚀 Envolée de cote · Kalshi · 16/12 09:50
+   Will Mark Ruffalo perform as Hulk in Avengers: Doomsday? — Mark Ruffalo as Hulk?
+   91 % → 47 % en 24 h · volume 24 h 50,488 $
+   https://kalshi.com/markets/kxroleinproductiondoomsday
+
+[ 33] 🚀 Envolée de cote · Kalshi · 16/12 09:50
+   Will Teyonah Parris perform as Monica Rambeau in Avengers: Doomsday? — Teyonah Parris as Monica Rambeau?
+   69 % → 41 % en 24 h · volume 24 h 39,376 $
+   https://kalshi.com/markets/kxroleinproductiondoomsday
+```
