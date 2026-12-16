@@ -2265,3 +2265,22 @@
    80 % → 6 % en 1 h · volume 24 h 64,236 $
    https://polymarket.com/event/who-will-leave-trump-administration-before-2027
 ```
+
+## Scan du 16/12/2026 22:45
+
+```
+[100] 🚀 Envolée de cote · Kalshi · 16/12 22:45
+   Avengers: Doomsday Rotten Tomatoes score? — Above 47
+   83 % → 13 % en 24 h · volume 24 h 190,263 $
+   https://kalshi.com/markets/kxrt
+
+[ 69] 🎯 Flux Kalshi · Kalshi · 16/12 22:45
+   Will legislation principally aimed at establishing a federal framework for college sports, including through NIL preemption, antitrust treatment of association rules, athlete-compensation standards, student-athlete protections, or employment-status rules become law before Jan 1, 2027?
+   39,067 $ échangés en 24 h sur « YES — Protect College Sports Act » à 33 % — 42 % de tout le volume historique du marché [Politics]
+   https://kalshi.com/markets/kxbills
+
+[ 28] 🚀 Envolée de cote · Kalshi · 16/12 22:45
+   Avengers: Doomsday Rotten Tomatoes score? — Above 42
+   93 % → 69 % en 24 h · volume 24 h 82,976 $
+   https://kalshi.com/markets/kxrt
+```
