@@ -2146,3 +2146,12 @@
    5,303 $ échangés en 24 h sur « YES — Above 78 » à 29 % — 81 % de tout le volume historique du marché [Entertainment]
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 16/12/2026 11:21
+
+```
+[ 50] 🚀 Envolée de cote · Kalshi · 16/12 11:20
+   Will Anthropic announce a Millennium Prize solution before Jan 1, 2027? — Before Jan 1, 2027
+   27 % → 6 % en 24 h · volume 24 h 26,048 $
+   https://kalshi.com/markets/kxanthropicmillennium
+```
