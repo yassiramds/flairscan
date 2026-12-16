@@ -2284,3 +2284,27 @@
    93 % → 69 % en 24 h · volume 24 h 82,976 $
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 16/12/2026 23:30
+
+```
+[100] 🎯 Flux Kalshi · Kalshi · 16/12 23:30
+   Avengers: Doomsday Rotten Tomatoes score?
+   182,299 $ échangés en 24 h sur « YES — Above 65 » à 1 % — 68 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+
+[ 68] 🎯 Flux Kalshi · Kalshi · 16/12 23:30
+   Dune: Part Three Rotten Tomatoes score?
+   5,559 $ échangés en 24 h sur « YES — Above 79 » à 9 % — 80 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+
+[ 63] 🚀 Envolée de cote · Kalshi · 16/12 23:30
+   Will the President's approval rating be between 37.4 and 37.6 according to RealClearPolitics? — 37.4 to 37.6
+   18 % → 50 % en 24 h · volume 24 h 5,112 $
+   https://kalshi.com/markets/kxaprpotus
+
+[ 56] 🚀 Envolée de cote · Kalshi · 16/12 23:30
+   Will Donald Trump's VoteHub approval polling average be above 36.9% at 10:00 AM ET on Dec 18, 2026? — Above 36.9%
+   5 % → 31 % en 24 h · volume 24 h 5,998 $
+   https://kalshi.com/markets/kxtrumpvh
+```
