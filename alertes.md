@@ -2308,3 +2308,22 @@
    5 % → 31 % en 24 h · volume 24 h 5,998 $
    https://kalshi.com/markets/kxtrumpvh
 ```
+
+## Scan du 17/12/2026 00:16
+
+```
+[100] 🎯 Flux Kalshi · Kalshi · 17/12 00:15
+   Avengers: Doomsday Rotten Tomatoes score?
+   102,472 $ échangés en 24 h sur « YES — Above 55 » à 1 % — 66 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+
+[100] 🎯 Flux Kalshi · Kalshi · 17/12 00:15
+   Avengers: Doomsday Rotten Tomatoes score?
+   133,927 $ échangés en 24 h sur « YES — Above 60 » à 1 % — 79 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+
+[100] 🎯 Flux Kalshi · Kalshi · 17/12 00:15
+   Avengers: Doomsday Rotten Tomatoes score?
+   36,327 $ échangés en 24 h sur « YES — Above 62 » à 1 % — 83 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+```
