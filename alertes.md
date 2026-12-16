@@ -2114,3 +2114,12 @@
    58 % → 10 % en 24 h · volume 24 h 42,183 $
    https://polymarket.com/event/which-characters-will-appear-in-avengers-doomsday
 ```
+
+## Scan du 16/12/2026 09:20
+
+```
+[ 22] 🚀 Envolée de cote · Polymarket · 16/12 09:20
+   Brie Larson as Captain Marvel?
+   75 % → 56 % en 1 h · volume 24 h 44,766 $
+   https://polymarket.com/event/which-characters-will-appear-in-avengers-doomsday
+```
