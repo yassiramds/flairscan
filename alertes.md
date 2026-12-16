@@ -2169,3 +2169,67 @@
    56 % → 72 % en 1 h · volume 24 h 54,683 $
    https://polymarket.com/event/elon-musk-of-tweets-december-14-december-16-2026
 ```
+
+## Scan du 16/12/2026 18:58
+
+```
+[100] 🚀 Envolée de cote · Kalshi · 16/12 18:58
+   Will any of Google, Meta, Amazon, Tesla, or X accept crypto for any of their core services in 2026? — In 2026
+   6 % → 83 % en 24 h · volume 24 h 7,650 $
+   https://kalshi.com/markets/kxcryptopay
+
+[100] 🚀 Envolée de cote · Kalshi · 16/12 18:58
+   Avengers: Doomsday Rotten Tomatoes score? — Above 52
+   74 % → 3 % en 24 h · volume 24 h 198,488 $
+   https://kalshi.com/markets/kxrt
+
+[100] 🎯 Flux Kalshi · Kalshi · 16/12 18:58
+   Avengers: Doomsday Rotten Tomatoes score?
+   92,858 $ échangés en 24 h sur « YES — Above 72 » à 1 % — 73 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+
+[ 93] 🚀 Envolée de cote · Kalshi · 16/12 18:58
+   Avengers: Doomsday Rotten Tomatoes score? — Above 57
+   59 % → 2 % en 24 h · volume 24 h 243,305 $
+   https://kalshi.com/markets/kxrt
+
+[ 77] 🚀 Envolée de cote · Kalshi · 16/12 18:58
+   Avengers: Doomsday Rotten Tomatoes score? — Above 62
+   45 % → 1 % en 24 h · volume 24 h 252,425 $
+   https://kalshi.com/markets/kxrt
+
+[ 73] 🚀 Envolée de cote · Kalshi · 16/12 18:58
+   DeepSeek market share this week (OpenRouter) — Above 35.2%
+   33 % → 94 % en 24 h · volume 24 h 7,779 $
+   https://kalshi.com/markets/kxdeepshare
+
+[ 71] 🚀 Envolée de cote · Polymarket · 16/12 18:58
+   Will Elon Musk post 90-114 tweets from December 14 to December 16, 2026?
+   40 % → 100 % en 24 h · volume 24 h 108,175 $
+   https://polymarket.com/event/elon-musk-of-tweets-december-14-december-16-2026
+
+[ 53] 🚀 Envolée de cote · Kalshi · 16/12 18:58
+   Will the total 2026 U.S. House turnout be at least 119.3 million? — At least 119.3M
+   39 % → 15 % en 24 h · volume 24 h 16,123 $
+   https://kalshi.com/markets/kxhouseturnoutd
+
+[ 52] 🚀 Envolée de cote · Kalshi · 16/12 18:58
+   Avengers: Doomsday Rotten Tomatoes score? — Above 67
+   24 % → 1 % en 24 h · volume 24 h 217,729 $
+   https://kalshi.com/markets/kxrt
+
+[ 49] 🚀 Envolée de cote · Kalshi · 16/12 18:58
+   Will Benedict Cumberbatch perform as Doctor Strange in Avengers: Doomsday? — Benedict Cumberbatch as Doctor Strange?
+   92 % → 51 % en 24 h · volume 24 h 56,610 $
+   https://kalshi.com/markets/kxroleinproductiondoomsday
+
+[ 25] 🚀 Envolée de cote · Kalshi · 16/12 18:58
+   Dune: Part Three Rotten Tomatoes score? — Above 78
+   50 % → 29 % en 24 h · volume 24 h 9,926 $
+   https://kalshi.com/markets/kxrt
+
+[ 24] 🚀 Envolée de cote · Kalshi · 16/12 18:58
+   Will Benedict Wong perform as Wong in Avengers: Doomsday? — Benedict Wong as Wong?
+   90 % → 70 % en 24 h · volume 24 h 46,427 $
+   https://kalshi.com/markets/kxroleinproductiondoomsday
+```
