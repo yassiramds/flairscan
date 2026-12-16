@@ -1872,3 +1872,174 @@
    93 % → 51 % en 24 h · volume 24 h 30,958 $
    https://kalshi.com/markets/kxroleinproductiondoomsday
 ```
+
+## Scan du 16/12/2026 07:34
+
+```
+[100] 🚀 Envolée de cote · Polymarket · 16/12 07:34
+   Will Google have the best AI model at the end of December 2026?
+   88 % → 14 % en 24 h · volume 24 h 150,224 $
+   https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026
+
+[100] 🚀 Envolée de cote · Kalshi · 16/12 07:34
+   Will OpenAI have a top-ranked AI model before 2027?
+   6 % → 98 % en 24 h · volume 24 h 40,869 $
+   https://kalshi.com/markets/kxtopai
+
+[100] 🚀 Envolée de cote · Kalshi · 16/12 07:34
+   Will OpenAI have a higher Arena Score than Meta at the end of 2026?
+   14 % → 98 % en 24 h · volume 24 h 7,534 $
+   https://kalshi.com/markets/kxllmh2h
+
+[100] 🚀 Envolée de cote · Kalshi · 16/12 07:34
+   Best AI on Dec 31, 2026? — Gemini
+   88 % → 15 % en 24 h · volume 24 h 382,236 $
+   https://kalshi.com/markets/kxllm1
+
+[100] 🚀 Envolée de cote · Kalshi · 16/12 07:34
+   Avengers: Doomsday Rotten Tomatoes score? — Above 55
+   80 % → 5 % en 24 h · volume 24 h 333,404 $
+   https://kalshi.com/markets/kxrt
+
+[100] 🚀 Envolée de cote · Kalshi · 16/12 07:34
+   Avengers: Doomsday Rotten Tomatoes score? — Above 60
+   65 % → 2 % en 24 h · volume 24 h 459,443 $
+   https://kalshi.com/markets/kxrt
+
+[100] 🎯 Flux Kalshi · Kalshi · 16/12 07:34
+   Avengers: Doomsday Rotten Tomatoes score?
+   129,951 $ échangés en 24 h sur « YES — Above 75 » à 1 % — 74 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+
+[100] 🎯 Flux Kalshi · Kalshi · 16/12 07:34
+   Avengers: Doomsday Rotten Tomatoes score?
+   79,895 $ échangés en 24 h sur « YES — Above 77 » à 1 % — 71 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+
+[100] 🎯 Flux Kalshi · Kalshi · 16/12 07:34
+   Avengers: Doomsday Rotten Tomatoes score?
+   81,777 $ échangés en 24 h sur « YES — Above 80 » à 1 % — 58 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+
+[100] 🎯 Flux Kalshi · Kalshi · 16/12 07:34
+   Avengers: Doomsday Rotten Tomatoes score?
+   49,458 $ échangés en 24 h sur « YES — Above 82 » à 1 % — 73 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+
+[100] 🎯 Flux Kalshi · Kalshi · 16/12 07:34
+   Avengers: Doomsday Rotten Tomatoes score?
+   37,095 $ échangés en 24 h sur « YES — Above 85 » à 1 % — 68 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+
+[100] 🚀 Envolée de cote · Kalshi · 16/12 07:34
+   Best AI this week — Gemini
+   97 % → 8 % en 24 h · volume 24 h 19,886 $
+   https://kalshi.com/markets/kxllm1
+
+[100] 🚀 Envolée de cote · Kalshi · 16/12 07:34
+   Best AI this week — ChatGPT
+   4 % → 94 % en 24 h · volume 24 h 23,936 $
+   https://kalshi.com/markets/kxllm1
+
+[ 97] 🚀 Envolée de cote · Polymarket · 16/12 07:34
+   Will OpenAI have the best AI model at the end of December 2026?
+   3 % → 63 % en 24 h · volume 24 h 198,102 $
+   https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026
+
+[ 96] 🎯 Flux Kalshi · Kalshi · 16/12 07:34
+   Avengers: Doomsday Rotten Tomatoes score?
+   20,902 $ échangés en 24 h sur « YES — Above 87 » à 1 % — 73 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+
+[ 92] 🚀 Envolée de cote · Polymarket · 16/12 07:34
+   Will Anthropic announce a Millennium Prize solution by December 31, 2026?
+   23 % → 100 % en 24 h · volume 24 h 361,972 $
+   https://polymarket.com/event/anthropic-announces-a-millennium-prize-solution-byptptpt
+
+[ 82] 🚀 Envolée de cote · Kalshi · 16/12 07:34
+   Best AI on Dec 31, 2026? — ChatGPT
+   4 % → 52 % en 24 h · volume 24 h 312,835 $
+   https://kalshi.com/markets/kxllm1
+
+[ 79] 🚀 Envolée de cote · Kalshi · 16/12 07:34
+   Avengers: Doomsday Rotten Tomatoes score? — Above 50
+   90 % → 24 % en 24 h · volume 24 h 346,991 $
+   https://kalshi.com/markets/kxrt
+
+[ 76] 🚀 Envolée de cote · Polymarket · 16/12 07:34
+   Will 4 Jensen Huang affairs be reported by December 31?
+   94 % → 30 % en 24 h · volume 24 h 231,979 $
+   https://polymarket.com/event/how-many-jensen-huang-affairs-will-be-reported-by-december-31
+
+[ 74] 🕵️ Wallet frais · Polymarket · 16/12 02:08
+   Jensen Huang divorce by March 31, 2027?
+   4,115 $ sur « Yes » à 13 % → gain potentiel 32,487 $ (1 ordre(s))
+   Portefeuille grumpymacaw9062 — créé il y a 34.9 j, 12 trades au total
+   https://polymarket.com/market/jensen-huang-divorce-by-march-31-2027
+
+[ 74] 💰 Gros pari improbable · Polymarket · 16/12 00:27
+   Will David Lisnard win the 2027 French presidential election?
+   56,016 $ sur « Yes » à 32 % → gain potentiel 176,933 $ (1 ordre(s))
+   Portefeuille BreakTheBank — créé il y a 327.3 j, 2109 trades au total
+   https://polymarket.com/market/will-david-lisnard-win-the-2027-french-presidential-election
+
+[ 74] 🎯 Flux Kalshi · Kalshi · 16/12 07:34
+   Avengers: Doomsday Rotten Tomatoes score?
+   8,038 $ échangés en 24 h sur « YES — Above 90 » à 1 % — 46 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+
+[ 68] 🚀 Envolée de cote · Kalshi · 16/12 07:34
+   Avengers: Doomsday Rotten Tomatoes score? — Above 65
+   38 % → 2 % en 24 h · volume 24 h 261,518 $
+   https://kalshi.com/markets/kxrt
+
+[ 61] 🚀 Envolée de cote · Kalshi · 16/12 07:34
+   Avengers: Doomsday Rotten Tomatoes score? — Above 70
+   31 % → 1 % en 24 h · volume 24 h 555,144 $
+   https://kalshi.com/markets/kxrt
+
+[ 55] 🚀 Envolée de cote · Kalshi · 16/12 07:34
+   Will Avengers: Doomsday have the highest Rotten Tomatoes score among Dune: Part Three and Avengers: Doomsday on Dec 21, 2026 at 10:00 AM ET?
+   26 % → 1 % en 24 h · volume 24 h 21,825 $
+   https://kalshi.com/markets/kxrtcompare
+
+[ 51] 🚀 Envolée de cote · Kalshi · 16/12 07:34
+   Will Xochitl Gomez perform as America Chavez in Avengers: Doomsday? — Xochitl Gomez as America Chavez?
+   35 % → 13 % en 24 h · volume 24 h 22,397 $
+   https://kalshi.com/markets/kxroleinproductiondoomsday
+
+[ 50] 🚀 Envolée de cote · Kalshi · 16/12 07:34
+   Will Andrew Garfield perform as Spider-Man in Avengers: Doomsday? — Andrew Garfield as Spider-Man?
+   25 % → 4 % en 24 h · volume 24 h 7,372 $
+   https://kalshi.com/markets/kxroleinproductiondoomsday
+
+[ 50] 🚀 Envolée de cote · Kalshi · 16/12 07:34
+   Will Halle Berry perform as Storm in Avengers: Doomsday? — Halle Berry as Storm?
+   23 % → 2 % en 24 h · volume 24 h 20,477 $
+   https://kalshi.com/markets/kxroleinproductiondoomsday
+
+[ 50] 🚀 Envolée de cote · Kalshi · 16/12 07:34
+   Will legislation principally aimed at establishing a federal framework for college sports, including through NIL preemption, antitrust treatment of association rules, athlete-compensation standards, student-athlete protections, or employment-status rules become law before Jan 1, 2027? — Protect College Sports Act
+   16 % → 37 % en 24 h · volume 24 h 21,759 $
+   https://kalshi.com/markets/kxbills
+
+[ 46] 🚀 Envolée de cote · Kalshi · 16/12 07:34
+   Will Tom Holland perform as Spider-Man in Avengers: Doomsday? — Tom Holland as Spider-Man?
+   60 % → 21 % en 24 h · volume 24 h 134,754 $
+   https://kalshi.com/markets/kxroleinproductiondoomsday
+
+[ 42] 🚀 Envolée de cote · Kalshi · 16/12 07:34
+   Will Jeffries get at least 255 votes on the first Speaker ballot? — At least 255
+   59 % → 94 % en 24 h · volume 24 h 8,130 $
+   https://kalshi.com/markets/kxjeffriesvotes
+
+[ 39] 🚀 Envolée de cote · Polymarket · 16/12 07:34
+   U.S. anti-cartel operation outside of the U.S. by December 15, 2026?
+   67 % → 100 % en 24 h · volume 24 h 111,460 $
+   https://polymarket.com/event/uptspt-anti-cartel-operation-on-foreign-soil-byptptpt-20261202
+
+[ 31] 🚀 Envolée de cote · Kalshi · 16/12 07:34
+   Avengers: Doomsday Rotten Tomatoes score? — Above 45
+   91 % → 65 % en 24 h · volume 24 h 260,327 $
+   https://kalshi.com/markets/kxrt
+```
