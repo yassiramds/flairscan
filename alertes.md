@@ -2096,3 +2096,12 @@
    76 % → 99 % en 24 h · volume 24 h 25,503 $
    https://kalshi.com/markets/kxrtcompare
 ```
+
+## Scan du 16/12/2026 08:35
+
+```
+[ 23] 🚀 Envolée de cote · Polymarket · 16/12 08:35
+   Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m?
+   60 % → 40 % en 1 h · volume 24 h 44,518 $
+   https://polymarket.com/event/avengers-doomsday-opening-weekend-box-office
+```
