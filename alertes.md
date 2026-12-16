@@ -2052,3 +2052,47 @@
    17 % → 45 % en 24 h · volume 24 h 49,594 $
    https://polymarket.com/event/avengers-doomsday-opening-weekend-box-office-higher-brackets
 ```
+
+## Scan du 16/12/2026 08:19
+
+```
+[ 81] 🚀 Envolée de cote · Kalshi · 16/12 08:19
+   Will Jon Favreau perform as Happy Hogan in Avengers: Doomsday? — Jon Favreau as Happy Hogan?
+   51 % → 4 % en 24 h · volume 24 h 6,835 $
+   https://kalshi.com/markets/kxroleinproductiondoomsday
+
+[ 74] 🎯 Flux Kalshi · Kalshi · 16/12 08:19
+   Will Avengers: Doomsday have the highest Rotten Tomatoes score among Dune: Part Three and Avengers: Doomsday on Dec 21, 2026 at 10:00 AM ET?
+   6,682 $ échangés en 24 h sur « YES — Avengers: Doomsday » à 1 % — 53 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrtcompare
+
+[ 58] 🎯 Flux Kalshi · Kalshi · 16/12 08:19
+   Will Xochitl Gomez perform as America Chavez in Avengers: Doomsday?
+   14,582 $ échangés en 24 h sur « YES — Xochitl Gomez as America Chavez? » à 23 % — 43 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxroleinproductiondoomsday
+
+[ 58] 🚀 Envolée de cote · Kalshi · 16/12 08:19
+   Avengers: Doomsday Rotten Tomatoes score? — Above 72
+   29 % → 1 % en 24 h · volume 24 h 220,268 $
+   https://kalshi.com/markets/kxrt
+
+[ 36] 🎯 Flux Kalshi · Kalshi · 16/12 08:19
+   Will My Muse win Best Traditional R&B Performance at the Grammys?
+   5,247 $ échangés en 24 h sur « YES — My Muse » à 35 % — 73 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxgrammy
+
+[ 30] 🚀 Envolée de cote · Polymarket · 16/12 08:19
+   Will Variational launch a token by December 31, 2026?
+   69 % → 44 % en 24 h · volume 24 h 110,496 $
+   https://polymarket.com/event/will-variational-launch-a-token-in-2025
+
+[ 28] 🚀 Envolée de cote · Kalshi · 16/12 08:19
+   Will Brie Larson perform as Captain Marvel in Avengers: Doomsday? — Brie Larson as Captain Marvel?
+   48 % → 72 % en 24 h · volume 24 h 91,191 $
+   https://kalshi.com/markets/kxroleinproductiondoomsday
+
+[ 27] 🚀 Envolée de cote · Kalshi · 16/12 08:19
+   Will Dune: Part Three have the highest Rotten Tomatoes score among Dune: Part Three and Avengers: Doomsday on Dec 21, 2026 at 10:00 AM ET?
+   76 % → 99 % en 24 h · volume 24 h 25,503 $
+   https://kalshi.com/markets/kxrtcompare
+```
