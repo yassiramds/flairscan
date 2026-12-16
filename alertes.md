@@ -2137,3 +2137,12 @@
    69 % → 41 % en 24 h · volume 24 h 39,376 $
    https://kalshi.com/markets/kxroleinproductiondoomsday
 ```
+
+## Scan du 16/12/2026 10:35
+
+```
+[ 44] 🎯 Flux Kalshi · Kalshi · 16/12 10:35
+   Dune: Part Three Rotten Tomatoes score?
+   5,303 $ échangés en 24 h sur « YES — Above 78 » à 29 % — 81 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+```
