@@ -2256,3 +2256,12 @@
    64 % → 37 % en 24 h · volume 24 h 7,247 $
    https://kalshi.com/markets/kxtrumpapprovalbelow
 ```
+
+## Scan du 16/12/2026 21:14
+
+```
+[100] 🚀 Envolée de cote · Polymarket · 16/12 21:14
+   Will David Sacks leave the Trump administration before 2027?
+   80 % → 6 % en 1 h · volume 24 h 64,236 $
+   https://polymarket.com/event/who-will-leave-trump-administration-before-2027
+```
