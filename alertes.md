@@ -2233,3 +2233,17 @@
    90 % → 70 % en 24 h · volume 24 h 46,427 $
    https://kalshi.com/markets/kxroleinproductiondoomsday
 ```
+
+## Scan du 16/12/2026 19:43
+
+```
+[100] 🎯 Flux Kalshi · Kalshi · 16/12 19:43
+   Avengers: Doomsday Rotten Tomatoes score?
+   386,019 $ échangés en 24 h sur « YES — Above 70 » à 1 % — 83 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+
+[ 26] 🚀 Envolée de cote · Kalshi · 16/12 19:43
+   Will Howard Lutnick be out as Commerce Secretary before Mar 1, 2027? — Before Mar 1, 2027
+   47 % → 69 % en 24 h · volume 24 h 39,931 $
+   https://kalshi.com/markets/kxlutnickout
+```
