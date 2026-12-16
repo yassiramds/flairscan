@@ -2105,3 +2105,12 @@
    60 % → 40 % en 1 h · volume 24 h 44,518 $
    https://polymarket.com/event/avengers-doomsday-opening-weekend-box-office
 ```
+
+## Scan du 16/12/2026 08:50
+
+```
+[ 82] 🚀 Envolée de cote · Polymarket · 16/12 08:50
+   Tom Holland as Spider-Man?
+   58 % → 10 % en 24 h · volume 24 h 42,183 $
+   https://polymarket.com/event/which-characters-will-appear-in-avengers-doomsday
+```
