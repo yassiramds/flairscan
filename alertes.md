@@ -2247,3 +2247,12 @@
    47 % → 69 % en 24 h · volume 24 h 39,931 $
    https://kalshi.com/markets/kxlutnickout
 ```
+
+## Scan du 16/12/2026 20:29
+
+```
+[ 32] 🚀 Envolée de cote · Kalshi · 16/12 20:29
+   Will Donald Trump's approval rating be below 36% during Dec 2025 to Dec 2026 according to VoteHub? — Below 36%
+   64 % → 37 % en 24 h · volume 24 h 7,247 $
+   https://kalshi.com/markets/kxtrumpapprovalbelow
+```
