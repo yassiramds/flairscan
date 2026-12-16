@@ -2155,3 +2155,17 @@
    27 % → 6 % en 24 h · volume 24 h 26,048 $
    https://kalshi.com/markets/kxanthropicmillennium
 ```
+
+## Scan du 16/12/2026 12:06
+
+```
+[ 50] 🚀 Envolée de cote · Kalshi · 16/12 12:06
+   Avengers: Doomsday Rotten Tomatoes score? — Above 75
+   22 % → 1 % en 24 h · volume 24 h 160,222 $
+   https://kalshi.com/markets/kxrt
+
+[ 19] 🚀 Envolée de cote · Polymarket · 16/12 12:06
+   Will Elon Musk post 65-89 tweets from December 14 to December 16, 2026?
+   56 % → 72 % en 1 h · volume 24 h 54,683 $
+   https://polymarket.com/event/elon-musk-of-tweets-december-14-december-16-2026
+```
