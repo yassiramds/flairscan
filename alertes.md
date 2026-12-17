@@ -2526,3 +2526,22 @@
    88 % → 64 % en 1 h · volume 24 h 57,086 $
    https://polymarket.com/event/who-will-die-in-avengers-doomsday-20260701214257877
 ```
+
+## Scan du 17/12/2026 04:56
+
+```
+[100] 🚀 Envolée de cote · Kalshi · 17/12 04:55
+   Will the first FISA Section 702 reauthorization enacted after Issuance extends the authority by at least 30 days become law before Jan 1, 2027? — At least 30 days
+   3 % → 84 % en 24 h · volume 24 h 5,076 $
+   https://kalshi.com/markets/kxfisalength
+
+[ 55] 🎯 Flux Kalshi · Kalshi · 17/12 04:55
+   Will Trump veto the Epstein Files Transparency Act II?
+   22,572 $ échangés en 24 h sur « YES — Yes » à 35 % — 51 % de tout le volume historique du marché [Politics]
+   https://kalshi.com/markets/kxefta2veto
+
+[ 39] 🚀 Envolée de cote · Kalshi · 17/12 04:55
+   Will legislation that mandates expanded adoption of ADS-B “Out” aircraft tracking technology become law before Jan 1, 2027? — ROTOR Act
+   66 % → 99 % en 24 h · volume 24 h 5,059 $
+   https://kalshi.com/markets/kxbills
+```
