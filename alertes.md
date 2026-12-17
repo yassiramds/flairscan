@@ -2662,3 +2662,12 @@
    7,751 $ échangés en 24 h sur « YES — Above 36.9% » à 27 % — 49 % de tout le volume historique du marché [Politics]
    https://kalshi.com/markets/kxtrumpvh
 ```
+
+## Scan du 17/12/2026 17:41
+
+```
+[ 75] 🚀 Envolée de cote · Polymarket · 17/12 17:41
+   Will David Sacks leave the Trump administration before 2027?
+   46 % → 4 % en 24 h · volume 24 h 87,356 $
+   https://polymarket.com/event/who-will-leave-trump-administration-before-2027
+```
