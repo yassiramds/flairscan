@@ -2699,3 +2699,17 @@
    90 % → 54 % en 24 h · volume 24 h 55,833 $
    https://polymarket.com/event/which-movie-has-biggest-opening-weekend-in-2026
 ```
+
+## Scan du 17/12/2026 18:43
+
+```
+[100] 🎯 Flux Kalshi · Kalshi · 17/12 18:42
+   Avengers: Doomsday Rotten Tomatoes score?
+   62,710 $ échangés en 24 h sur « YES — Above 47 » à 6 % — 71 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+
+[ 86] 🚀 Envolée de cote · Kalshi · 17/12 18:42
+   Will Congress override Trump's veto before Jul 1, 2027? — Before Jul 1, 2027
+   27 % → 99 % en 24 h · volume 24 h 5,956 $
+   https://kalshi.com/markets/kxvetooverride
+```
