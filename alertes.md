@@ -2588,3 +2588,12 @@
    68 % → 90 % en 24 h · volume 24 h 23,315 $
    https://kalshi.com/markets/kxbills
 ```
+
+## Scan du 17/12/2026 07:09
+
+```
+[ 30] 🚀 Envolée de cote · Polymarket · 17/12 07:09
+   Will the Philippine Senate convict Sara Duterte? 
+   50 % → 75 % en 24 h · volume 24 h 54,459 $
+   https://polymarket.com/event/will-the-philippine-senate-convict-sara-duterte
+```
