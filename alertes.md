@@ -2713,3 +2713,12 @@
    27 % → 99 % en 24 h · volume 24 h 5,956 $
    https://kalshi.com/markets/kxvetooverride
 ```
+
+## Scan du 17/12/2026 19:28
+
+```
+[100] 🚀 Envolée de cote · Kalshi · 17/12 19:28
+   Avengers: Doomsday Rotten Tomatoes score? — Above 37
+   6 % → 95 % en 24 h · volume 24 h 51,407 $
+   https://kalshi.com/markets/kxrt
+```
