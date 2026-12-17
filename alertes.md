@@ -2722,3 +2722,17 @@
    6 % → 95 % en 24 h · volume 24 h 51,407 $
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 17/12/2026 21:00
+
+```
+[ 83] 🚀 Envolée de cote · Polymarket · 17/12 20:59
+   Will Spider-Man: Brand New Day have the best domestic opening weekend in 2026?
+   13 % → 61 % en 24 h · volume 24 h 61,194 $
+   https://polymarket.com/event/which-movie-has-biggest-opening-weekend-in-2026
+
+[ 64] 🚀 Envolée de cote · Kalshi · 17/12 20:59
+   Will Olivia Colman be on the list of nominees for Outstanding Performance by a Female Actor in a Leading Role at the 33rd Annual Actor Awards?
+   23 % → 77 % en 24 h · volume 24 h 5,391 $
+   https://kalshi.com/markets/kxsagnom
+```
