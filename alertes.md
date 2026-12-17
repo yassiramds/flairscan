@@ -2564,3 +2564,27 @@
    38 % → 99 % en 1 h · volume 24 h 59,472 $
    https://polymarket.com/event/trump-vetoes-epstein-files-transparency-act-ii-by
 ```
+
+## Scan du 17/12/2026 06:27
+
+```
+[100] 🚀 Envolée de cote · Kalshi · 17/12 06:26
+   Will Trump veto at least 1 bill before Jan 1, 2027? — At least 1
+   16 % → 99 % en 24 h · volume 24 h 10,919 $
+   https://kalshi.com/markets/kxvetocount
+
+[ 59] 🚀 Envolée de cote · Kalshi · 17/12 06:26
+   Will Congress ever override Trump's veto? — Before Jan 20, 2029
+   47 % → 97 % en 24 h · volume 24 h 10,006 $
+   https://kalshi.com/markets/kxvetooverride
+
+[ 32] 🚀 Envolée de cote · Kalshi · 17/12 06:26
+   Will legislation principally aimed at establishing a federal framework for college sports, including through NIL preemption, antitrust treatment of association rules, athlete-compensation standards, student-athlete protections, or employment-status rules become law before Jan 1, 2027? — Protect College Sports Act
+   32 % → 59 % en 24 h · volume 24 h 72,332 $
+   https://kalshi.com/markets/kxbills
+
+[ 26] 🚀 Envolée de cote · Kalshi · 17/12 06:26
+   Will the Epstein Files Transparency Act II become law before Jan 1, 2027?
+   68 % → 90 % en 24 h · volume 24 h 23,315 $
+   https://kalshi.com/markets/kxbills
+```
