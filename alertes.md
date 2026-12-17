@@ -2639,3 +2639,17 @@
    51 % → 92 % en 24 h · volume 24 h 14,757 $
    https://kalshi.com/markets/kxhkridelottery
 ```
+
+## Scan du 17/12/2026 14:09
+
+```
+[100] 🚀 Envolée de cote · Polymarket · 17/12 14:08
+   Bank of England increases interest rates by 25 bps after December 2026 meeting?
+   79 % → 0 % en 24 h · volume 24 h 113,529 $
+   https://polymarket.com/event/bank-of-england-decision-in-december-2026
+
+[ 94] 🚀 Envolée de cote · Polymarket · 17/12 14:08
+   No change in Bank of England’s interest rates after December 2026 meeting?
+   21 % → 100 % en 24 h · volume 24 h 75,437 $
+   https://polymarket.com/event/bank-of-england-decision-in-december-2026
+```
