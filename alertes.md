@@ -2736,3 +2736,17 @@
    23 % → 77 % en 24 h · volume 24 h 5,391 $
    https://kalshi.com/markets/kxsagnom
 ```
+
+## Scan du 17/12/2026 21:45
+
+```
+[ 74] 🚀 Envolée de cote · Kalshi · 17/12 21:45
+   Avengers: Doomsday Rotten Tomatoes score? — Above 43
+   47 % → 6 % en 24 h · volume 24 h 61,156 $
+   https://kalshi.com/markets/kxrt
+
+[ 51] 🚀 Envolée de cote · Kalshi · 17/12 21:45
+   Will Trump publicly criticize Kevin Warsh before Jan 1, 2027? — Before Jan 1, 2027
+   21 % → 64 % en 24 h · volume 24 h 14,669 $
+   https://kalshi.com/markets/kxdjtattackwarsh
+```
