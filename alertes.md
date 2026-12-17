@@ -2545,3 +2545,22 @@
    66 % → 99 % en 24 h · volume 24 h 5,059 $
    https://kalshi.com/markets/kxbills
 ```
+
+## Scan du 17/12/2026 05:41
+
+```
+[100] 🚀 Envolée de cote · Kalshi · 17/12 05:41
+   Will Congress override Trump's veto before Jan 1, 2027? — Before Jan 1, 2027
+   1 % → 69 % en 24 h · volume 24 h 5,120 $
+   https://kalshi.com/markets/kxvetooverride
+
+[100] 🚀 Envolée de cote · Kalshi · 17/12 05:41
+   Will Trump veto the Epstein Files Transparency Act II? — Yes
+   19 % → 99 % en 24 h · volume 24 h 105,196 $
+   https://kalshi.com/markets/kxefta2veto
+
+[ 73] 🚀 Envolée de cote · Polymarket · 17/12 05:41
+   Trump vetoes Epstein Files Transparency Act II by December 31, 2026?
+   38 % → 99 % en 1 h · volume 24 h 59,472 $
+   https://polymarket.com/event/trump-vetoes-epstein-files-transparency-act-ii-by
+```
