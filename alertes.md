@@ -2456,3 +2456,22 @@
    82 % → 59 % en 24 h · volume 24 h 111,627 $
    https://kalshi.com/markets/kxroleinproductiondoomsday
 ```
+
+## Scan du 17/12/2026 01:53
+
+```
+[ 64] 🚀 Envolée de cote · Kalshi · 17/12 01:52
+   Dune: Part Three Rotten Tomatoes score? — Above 78
+   52 % → 19 % en 24 h · volume 24 h 18,751 $
+   https://kalshi.com/markets/kxrt
+
+[ 55] 🚀 Envolée de cote · Kalshi · 17/12 01:52
+   Will Xochitl Gomez perform as America Chavez in Avengers: Doomsday? — Xochitl Gomez as America Chavez?
+   30 % → 5 % en 24 h · volume 24 h 15,093 $
+   https://kalshi.com/markets/kxroleinproductiondoomsday
+
+[ 30] 🚀 Envolée de cote · Kalshi · 17/12 01:52
+   Dune: Part Three Rotten Tomatoes score? — Above 77
+   60 % → 35 % en 24 h · volume 24 h 33,388 $
+   https://kalshi.com/markets/kxrt
+```
