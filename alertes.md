@@ -2778,3 +2778,12 @@
    Portefeuille 867079709 — créé il y a 287.4 j, 16 trades au total
    https://polymarket.com/market/will-marco-rubio-win-the-2028-us-presidential-election
 ```
+
+## Scan du 17/12/2026 23:46
+
+```
+[ 67] 🚀 Envolée de cote · Polymarket · 17/12 23:46
+   Will "Avengers: Doomsday" Opening Weekend Box Office be between 340m and 360m?
+   5 % → 40 % en 24 h · volume 24 h 59,719 $
+   https://polymarket.com/event/avengers-doomsday-opening-weekend-box-office
+```
