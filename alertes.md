@@ -2653,3 +2653,12 @@
    21 % → 100 % en 24 h · volume 24 h 75,437 $
    https://polymarket.com/event/bank-of-england-decision-in-december-2026
 ```
+
+## Scan du 17/12/2026 14:54
+
+```
+[ 45] 🎯 Flux Kalshi · Kalshi · 17/12 14:54
+   Will Donald Trump's VoteHub approval polling average be above 36.9% at 10:00 AM ET on Dec 18, 2026?
+   7,751 $ échangés en 24 h sur « YES — Above 36.9% » à 27 % — 49 % de tout le volume historique du marché [Politics]
+   https://kalshi.com/markets/kxtrumpvh
+```
