@@ -2671,3 +2671,22 @@
    46 % → 4 % en 24 h · volume 24 h 87,356 $
    https://polymarket.com/event/who-will-leave-trump-administration-before-2027
 ```
+
+## Scan du 17/12/2026 17:57
+
+```
+[100] 🎯 Flux Kalshi · Kalshi · 17/12 17:56
+   Avengers: Doomsday Rotten Tomatoes score?
+   108,371 $ échangés en 24 h sur « YES — Above 50 » à 3 % — 57 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+
+[ 34] 🚀 Envolée de cote · Kalshi · 17/12 17:56
+   Will Benedict Cumberbatch perform as Doctor Strange in Avengers: Doomsday? — Benedict Cumberbatch as Doctor Strange?
+   55 % → 84 % en 24 h · volume 24 h 90,869 $
+   https://kalshi.com/markets/kxroleinproductiondoomsday
+
+[ 26] 🚀 Envolée de cote · Kalshi · 17/12 17:56
+   Will Benedict Wong perform as Wong in Avengers: Doomsday? — Benedict Wong as Wong?
+   61 % → 83 % en 24 h · volume 24 h 52,446 $
+   https://kalshi.com/markets/kxroleinproductiondoomsday
+```
