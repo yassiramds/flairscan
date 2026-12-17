@@ -2787,3 +2787,12 @@
    5 % → 40 % en 24 h · volume 24 h 59,719 $
    https://polymarket.com/event/avengers-doomsday-opening-weekend-box-office
 ```
+
+## Scan du 18/12/2026 00:47
+
+```
+[ 61] 🚀 Envolée de cote · Kalshi · 18/12 00:47
+   What will Micron Technology, Inc. say during their next post earnings analyst call? — Buyback / Buy Back
+   48 % → 99 % en 24 h · volume 24 h 7,551 $
+   https://kalshi.com/markets/kxearningsmentionmu
+```
