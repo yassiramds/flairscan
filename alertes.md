@@ -2630,3 +2630,12 @@
    13,913 $ échangés en 24 h sur « YES — Above 79 » à 8 % — 82 % de tout le volume historique du marché [Entertainment]
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 17/12/2026 08:55
+
+```
+[ 49] 🚀 Envolée de cote · Kalshi · 17/12 08:55
+   Will it be reported by the Hong Kong Transport Department that Hong Kong has held a lottery to select applicants for ride-hailing vehicle permits before Jul 1, 2027? — Before Jul 1, 2027
+   51 % → 92 % en 24 h · volume 24 h 14,757 $
+   https://kalshi.com/markets/kxhkridelottery
+```
