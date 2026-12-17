@@ -2768,3 +2768,13 @@
    75 % → 15 % en 24 h · volume 24 h 56,509 $
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 17/12/2026 23:31
+
+```
+[ 77] 🕵️ Wallet frais · Polymarket · 17/12 23:17
+   Will Marco Rubio win the 2028 US Presidential Election?
+   4,251 $ sur « Yes » à 11 % → gain potentiel 38,784 $ (1 ordre(s))
+   Portefeuille 867079709 — créé il y a 287.4 j, 16 trades au total
+   https://polymarket.com/market/will-marco-rubio-win-the-2028-us-presidential-election
+```
