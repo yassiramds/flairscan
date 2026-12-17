@@ -2517,3 +2517,12 @@
    18 % → 39 % en 24 h · volume 24 h 79,910 $
    https://kalshi.com/markets/kxroleinproductiondoomsday
 ```
+
+## Scan du 17/12/2026 04:25
+
+```
+[ 28] 🚀 Envolée de cote · Polymarket · 17/12 04:25
+   Will Loki die in Avengers: Doomsday?
+   88 % → 64 % en 1 h · volume 24 h 57,086 $
+   https://polymarket.com/event/who-will-die-in-avengers-doomsday-20260701214257877
+```
