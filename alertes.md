@@ -2503,3 +2503,17 @@
    97 % → 69 % en 24 h · volume 24 h 155,474 $
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 17/12/2026 04:10
+
+```
+[ 62] 🎯 Flux Kalshi · Kalshi · 17/12 04:09
+   Will chip export restrictions become U.S. law before Jan 1, 2027?
+   5,027 $ échangés en 24 h sur « YES — Before Jan 1, 2027 » à 6 % — 42 % de tout le volume historique du marché [Politics]
+   https://kalshi.com/markets/kxchipexportlaw
+
+[ 50] 🚀 Envolée de cote · Kalshi · 17/12 04:09
+   Will Tom Holland perform as Spider-Man in Avengers: Doomsday? — Tom Holland as Spider-Man?
+   18 % → 39 % en 24 h · volume 24 h 79,910 $
+   https://kalshi.com/markets/kxroleinproductiondoomsday
+```
