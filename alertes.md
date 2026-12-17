@@ -2690,3 +2690,12 @@
    61 % → 83 % en 24 h · volume 24 h 52,446 $
    https://kalshi.com/markets/kxroleinproductiondoomsday
 ```
+
+## Scan du 17/12/2026 18:27
+
+```
+[ 42] 🚀 Envolée de cote · Polymarket · 17/12 18:27
+   Will Avengers: Doomsday have the best domestic opening weekend in 2026?
+   90 % → 54 % en 24 h · volume 24 h 55,833 $
+   https://polymarket.com/event/which-movie-has-biggest-opening-weekend-in-2026
+```
