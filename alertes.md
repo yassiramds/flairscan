@@ -2475,3 +2475,12 @@
    60 % → 35 % en 24 h · volume 24 h 33,388 $
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 17/12/2026 02:39
+
+```
+[ 28] 🚀 Envolée de cote · Kalshi · 17/12 02:38
+   Will the Democratic party hold more than 259 House seats in the 120th Congress? — Above 259
+   96 % → 72 % en 24 h · volume 24 h 10,969 $
+   https://kalshi.com/markets/kxdhouseseatsdir
+```
