@@ -2597,3 +2597,27 @@
    50 % → 75 % en 24 h · volume 24 h 54,459 $
    https://polymarket.com/event/will-the-philippine-senate-convict-sara-duterte
 ```
+
+## Scan du 17/12/2026 07:24
+
+```
+[ 45] 🚀 Envolée de cote · Kalshi · 17/12 07:24
+   Google market share this week (OpenRouter) — Above 11.6%
+   60 % → 98 % en 24 h · volume 24 h 5,500 $
+   https://kalshi.com/markets/kxgoogshare
+
+[ 39] 🚀 Envolée de cote · Kalshi · 17/12 07:24
+   Will the President sign at least 1 Executive Order between Dec 13, 2026 and Dec 19, 2026? — At least 1
+   60 % → 93 % en 24 h · volume 24 h 5,204 $
+   https://kalshi.com/markets/kxeoweek
+
+[ 38] 🚀 Envolée de cote · Kalshi · 17/12 07:24
+   Will the number of civilian nominees confirmed by the Senate be at least 125 after Issuance and before the 119th Congress ends on Jan 3, 2027? — At least 125
+   57 % → 89 % en 24 h · volume 24 h 5,014 $
+   https://kalshi.com/markets/kxlameduckconf
+
+[ 26] 🚀 Envolée de cote · Kalshi · 17/12 07:24
+   Who will perform at the 2027 Pro Football Championship Halftime Show scheduled for Sunday, February 14, 2027? — Beyoncé
+   68 % → 90 % en 24 h · volume 24 h 12,807 $
+   https://kalshi.com/markets/kxperformsuperbowl
+```
