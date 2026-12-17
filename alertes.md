@@ -2484,3 +2484,22 @@
    96 % → 72 % en 24 h · volume 24 h 10,969 $
    https://kalshi.com/markets/kxdhouseseatsdir
 ```
+
+## Scan du 17/12/2026 03:24
+
+```
+[100] 🎯 Flux Kalshi · Kalshi · 17/12 03:24
+   Avengers: Doomsday Rotten Tomatoes score?
+   59,427 $ échangés en 24 h sur « YES — Above 52 » à 2 % — 70 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+
+[ 92] 🚀 Envolée de cote · Kalshi · 17/12 03:24
+   Will legislation that reauthorizes FISA Section 702 authority become law before Jan 1, 2027? — Before Jan 1, 2027
+   6 % → 62 % en 24 h · volume 24 h 11,485 $
+   https://kalshi.com/markets/kxfisaextend
+
+[ 33] 🚀 Envolée de cote · Kalshi · 17/12 03:24
+   Avengers: Doomsday Rotten Tomatoes score? — Above 40
+   97 % → 69 % en 24 h · volume 24 h 155,474 $
+   https://kalshi.com/markets/kxrt
+```
