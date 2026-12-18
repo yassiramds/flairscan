@@ -3142,3 +3142,17 @@
    74 % → 51 % en 24 h · volume 24 h 5,609 $
    https://kalshi.com/markets/kx2028rrun
 ```
+
+## Scan du 18/12/2026 19:03
+
+```
+[ 36] 🚀 Envolée de cote · Kalshi · 18/12 19:02
+   Google market share this week (OpenRouter) — Above 11.6%
+   60 % → 90 % en 24 h · volume 24 h 5,050 $
+   https://kalshi.com/markets/kxgoogshare
+
+[ 31] 🚀 Envolée de cote · Kalshi · 18/12 19:02
+   Avengers: Doomsday Rotten Tomatoes score? — Above 39
+   86 % → 60 % en 24 h · volume 24 h 67,935 $
+   https://kalshi.com/markets/kxrt
+```
