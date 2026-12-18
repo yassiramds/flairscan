@@ -3008,3 +3008,12 @@
    41 % → 57 % en 1 h · volume 24 h 67,480 $
    https://polymarket.com/event/avengers-doomsday-opening-weekend-box-office
 ```
+
+## Scan du 18/12/2026 06:05
+
+```
+[ 33] 🚀 Envolée de cote · Kalshi · 18/12 06:05
+   Will legislation principally aimed at establishing a federal framework for college sports, including through NIL preemption, antitrust treatment of association rules, athlete-compensation standards, student-athlete protections, or employment-status rules become law before Jan 1, 2027? — Protect College Sports Act
+   71 % → 43 % en 24 h · volume 24 h 26,108 $
+   https://kalshi.com/markets/kxbills
+```
