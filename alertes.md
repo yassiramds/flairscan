@@ -2980,3 +2980,22 @@
    28 % → 5 % en 24 h · volume 24 h 17,668 $
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 18/12/2026 05:20
+
+```
+[ 74] 🎯 Flux Kalshi · Kalshi · 18/12 05:19
+   Dune: Part Three Rotten Tomatoes score?
+   7,107 $ échangés en 24 h sur « YES — Above 79 » à 2 % — 57 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+
+[ 56] 🚀 Envolée de cote · Kalshi · 18/12 05:19
+   Will legislation that requires location-verification security mechanisms on certain advanced chips before export become law before Jan 1, 2027? — Export-control chip security
+   3 % → 29 % en 24 h · volume 24 h 6,923 $
+   https://kalshi.com/markets/kxbills
+
+[ 24] 🚀 Envolée de cote · Kalshi · 18/12 05:19
+   How many launches will SpaceX have in 2026? — Above 142
+   64 % → 44 % en 24 h · volume 24 h 5,137 $
+   https://kalshi.com/markets/kxspacexcount
+```
