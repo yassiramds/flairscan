@@ -3062,3 +3062,18 @@
    11,784 $ échangés en 24 h sur « YES — Above 46 » à 3 % — 81 % de tout le volume historique du marché [Entertainment]
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 18/12/2026 09:52
+
+```
+[ 80] 🕵️ Wallet frais · Polymarket · 18/12 09:38
+   Will the Fed increase interest rates by 25 bps after the January 2027 meeting?
+   11,092 $ sur « No » à 18 % → gain potentiel 60,000 $ (1 ordre(s))
+   Portefeuille loveallpeople — créé il y a 358.5 j, 24 trades au total
+   https://polymarket.com/market/will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506
+
+[ 42] 🚀 Envolée de cote · Kalshi · 18/12 09:52
+   Will Gina Hinojosa be the top ActBlue fundraiser on Dec 18 at 10:00 AM ET?
+   64 % → 99 % en 24 h · volume 24 h 9,548 $
+   https://kalshi.com/markets/kxactbluetop
+```
