@@ -2834,3 +2834,107 @@
    8 % → 33 % en 24 h · volume 24 h 62,420 $
    https://polymarket.com/event/avengers-doomsday-opening-weekend-box-office
 ```
+
+## Scan du 18/12/2026 01:33
+
+```
+[100] 🚀 Envolée de cote · Kalshi · 18/12 01:32
+   Will Trump veto at least 1 bill before Jan 1, 2027? — At least 1
+   12 % → 99 % en 24 h · volume 24 h 10,209 $
+   https://kalshi.com/markets/kxvetocount
+
+[100] 🚀 Envolée de cote · Kalshi · 18/12 01:32
+   Will the first FISA Section 702 reauthorization enacted after Issuance extends the authority by at least 30 days become law before Jan 1, 2027? — At least 30 days
+   7 % → 78 % en 24 h · volume 24 h 6,081 $
+   https://kalshi.com/markets/kxfisalength
+
+[100] 🎯 Flux Kalshi · Kalshi · 18/12 01:32
+   Avengers: Doomsday Rotten Tomatoes score?
+   31,808 $ échangés en 24 h sur « YES — Above 47 » à 2 % — 61 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+
+[100] 🎯 Flux Kalshi · Kalshi · 18/12 01:32
+   Avengers: Doomsday Rotten Tomatoes score?
+   31,573 $ échangés en 24 h sur « YES — Above 50 » à 1 % — 45 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+
+[100] 🚀 Envolée de cote · Kalshi · 18/12 01:32
+   Will legislation that reauthorizes FISA Section 702 authority become law before Jan 1, 2027? — Before Jan 1, 2027
+   7 % → 84 % en 24 h · volume 24 h 25,865 $
+   https://kalshi.com/markets/kxfisaextend
+
+[ 97] 🚀 Envolée de cote · Kalshi · 18/12 01:32
+   Avengers: Doomsday Rotten Tomatoes score? — Above 41
+   72 % → 12 % en 24 h · volume 24 h 75,958 $
+   https://kalshi.com/markets/kxrt
+
+[ 92] 🎯 Flux Kalshi · Kalshi · 18/12 01:32
+   Avengers: Doomsday Rotten Tomatoes score?
+   20,479 $ échangés en 24 h sur « YES — Above 55 » à 1 % — 54 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+
+[ 83] 🚀 Envolée de cote · Kalshi · 18/12 01:32
+   Avengers: Doomsday Rotten Tomatoes score? — Above 42
+   59 % → 10 % en 24 h · volume 24 h 109,376 $
+   https://kalshi.com/markets/kxrt
+
+[ 79] 🚀 Envolée de cote · Kalshi · 18/12 01:32
+   Will Donald Trump's VoteHub approval polling average be above 36.9% at 10:00 AM ET on Dec 18, 2026? — Above 36.9%
+   91 % → 25 % en 24 h · volume 24 h 9,648 $
+   https://kalshi.com/markets/kxtrumpvh
+
+[ 78] 🎯 Flux Kalshi · Kalshi · 18/12 01:32
+   Avengers: Doomsday Rotten Tomatoes score?
+   10,490 $ échangés en 24 h sur « YES — Above 52 » à 1 % — 46 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+
+[ 74] 🚀 Envolée de cote · Kalshi · 18/12 01:32
+   Avengers: Doomsday Rotten Tomatoes score? — Above 43
+   46 % → 5 % en 24 h · volume 24 h 77,590 $
+   https://kalshi.com/markets/kxrt
+
+[ 73] 🎯 Flux Kalshi · Kalshi · 18/12 01:32
+   Will the Federal Reserve Cut rates by 25bps at their January 2027 meeting?
+   6,780 $ échangés en 24 h sur « YES — Cut 25bps » à 2 % — 56 % de tout le volume historique du marché [Economics]
+   https://kalshi.com/markets/kxfeddecision
+
+[ 68] 🎯 Flux Kalshi · Kalshi · 18/12 01:32
+   Dune: Part Three Rotten Tomatoes score?
+   8,041 $ échangés en 24 h sur « YES — Above 78 » à 8 % — 52 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+
+[ 63] 🚀 Envolée de cote · Kalshi · 18/12 01:32
+   Will Olivia Colman be on the list of nominees for Outstanding Performance by a Female Actor in a Leading Role at the 33rd Annual Actor Awards?
+   23 % → 76 % en 24 h · volume 24 h 5,322 $
+   https://kalshi.com/markets/kxsagnom
+
+[ 54] 🚀 Envolée de cote · Kalshi · 18/12 01:32
+   What will Micron Technology, Inc. say during their next post earnings analyst call? — Buyback / Buy Back
+   47 % → 92 % en 24 h · volume 24 h 7,375 $
+   https://kalshi.com/markets/kxearningsmentionmu
+
+[ 54] 🚀 Envolée de cote · Kalshi · 18/12 01:32
+   Avengers: Doomsday Rotten Tomatoes score? — Above 40
+   80 % → 35 % en 24 h · volume 24 h 138,219 $
+   https://kalshi.com/markets/kxrt
+
+[ 38] 🚀 Envolée de cote · Kalshi · 18/12 01:32
+   Will Brie Larson perform as Captain Marvel in Avengers: Doomsday? — Brie Larson as Captain Marvel?
+   40 % → 72 % en 24 h · volume 24 h 190,213 $
+   https://kalshi.com/markets/kxroleinproductiondoomsday
+
+[ 37] 🚀 Envolée de cote · Kalshi · 18/12 01:32
+   Will Teyonah Parris perform as Monica Rambeau in Avengers: Doomsday? — Teyonah Parris as Monica Rambeau?
+   39 % → 70 % en 24 h · volume 24 h 103,613 $
+   https://kalshi.com/markets/kxroleinproductiondoomsday
+
+[ 36] 🚀 Envolée de cote · Kalshi · 18/12 01:32
+   Will Tom Holland perform as Spider-Man in Avengers: Doomsday? — Tom Holland as Spider-Man?
+   26 % → 56 % en 24 h · volume 24 h 148,377 $
+   https://kalshi.com/markets/kxroleinproductiondoomsday
+
+[ 30] 🚀 Envolée de cote · Kalshi · 18/12 01:32
+   Will Mark Ruffalo perform as Hulk in Avengers: Doomsday? — Mark Ruffalo as Hulk?
+   56 % → 81 % en 24 h · volume 24 h 339,218 $
+   https://kalshi.com/markets/kxroleinproductiondoomsday
+```
