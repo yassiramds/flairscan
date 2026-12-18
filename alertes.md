@@ -3186,3 +3186,17 @@
    67 % → 100 % en 1 h · volume 24 h 73,592 $
    https://polymarket.com/event/which-characters-will-appear-in-avengers-doomsday
 ```
+
+## Scan du 18/12/2026 20:18
+
+```
+[ 27] 🚀 Envolée de cote · Polymarket · 18/12 20:18
+   Teyonah Parris as Monica Rambeau?
+   53 % → 30 % en 1 h · volume 24 h 69,160 $
+   https://polymarket.com/event/which-characters-will-appear-in-avengers-doomsday
+
+[ 18] 🚀 Envolée de cote · Polymarket · 18/12 20:18
+   Brie Larson as Captain Marvel?
+   55 % → 70 % en 1 h · volume 24 h 66,992 $
+   https://polymarket.com/event/which-characters-will-appear-in-avengers-doomsday
+```
