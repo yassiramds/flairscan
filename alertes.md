@@ -3100,3 +3100,17 @@
    6,075 $ échangés en 24 h sur « YES — Yes » à 32 % — 41 % de tout le volume historique du marché [Politics]
    https://kalshi.com/markets/kxnycdeliveryact
 ```
+
+## Scan du 18/12/2026 15:56
+
+```
+[ 97] 🎯 Flux Kalshi · Kalshi · 18/12 15:56
+   Avengers: Doomsday Rotten Tomatoes score?
+   19,277 $ échangés en 24 h sur « YES — Above 49 » à 1 % — 83 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+
+[ 49] 🚀 Envolée de cote · Kalshi · 18/12 15:56
+   Avengers: Doomsday Rotten Tomatoes score? — Above 44
+   25 % → 5 % en 24 h · volume 24 h 54,034 $
+   https://kalshi.com/markets/kxrt
+```
