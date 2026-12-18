@@ -2952,3 +2952,12 @@
    9,012 $ échangés en 24 h sur « YES — Before Jan 1, 2027 » à 26 % — 41 % de tout le volume historique du marché [Politics]
    https://kalshi.com/markets/kxchipexportlaw
 ```
+
+## Scan du 18/12/2026 03:49
+
+```
+[ 25] 🚀 Envolée de cote · Kalshi · 18/12 03:49
+   Robert Downey Jr. back as Iron Man by 2027? — By Jan 1, 2027
+   72 % → 93 % en 24 h · volume 24 h 30,592 $
+   https://kalshi.com/markets/kxironman
+```
