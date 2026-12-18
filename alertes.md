@@ -3247,3 +3247,12 @@
    70 % → 100 % en 1 h · volume 24 h 83,393 $
    https://polymarket.com/event/will-anthropics-valuation-hit-by-december-31
 ```
+
+## Scan du 18/12/2026 22:51
+
+```
+[ 28] 🚀 Envolée de cote · Kalshi · 18/12 22:51
+   Anthropic market share this week (OpenRouter) — Above 6.1%
+   58 % → 82 % en 24 h · volume 24 h 5,461 $
+   https://kalshi.com/markets/kxanthshare
+```
