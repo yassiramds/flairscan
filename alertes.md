@@ -2961,3 +2961,22 @@
    72 % → 93 % en 24 h · volume 24 h 30,592 $
    https://kalshi.com/markets/kxironman
 ```
+
+## Scan du 18/12/2026 04:34
+
+```
+[100] 🎯 Flux Kalshi · Kalshi · 18/12 04:34
+   Avengers: Doomsday Rotten Tomatoes score?
+   45,706 $ échangés en 24 h sur « YES — Above 42 » à 13 % — 60 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+
+[ 53] 🚀 Envolée de cote · Kalshi · 18/12 04:34
+   Will chip export restrictions become U.S. law before Jan 1, 2027? — Before Jan 1, 2027
+   6 % → 30 % en 24 h · volume 24 h 9,671 $
+   https://kalshi.com/markets/kxchipexportlaw
+
+[ 52] 🚀 Envolée de cote · Kalshi · 18/12 04:34
+   Dune: Part Three Rotten Tomatoes score? — Above 78
+   28 % → 5 % en 24 h · volume 24 h 17,668 $
+   https://kalshi.com/markets/kxrt
+```
