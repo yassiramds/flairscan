@@ -3017,3 +3017,12 @@
    71 % → 43 % en 24 h · volume 24 h 26,108 $
    https://kalshi.com/markets/kxbills
 ```
+
+## Scan du 18/12/2026 06:35
+
+```
+[ 30] 🚀 Envolée de cote · Polymarket · 18/12 06:35
+   Will Elon Musk post 300-319 tweets from December 11 to December 18, 2026?
+   58 % → 34 % en 1 h · volume 24 h 43,308 $
+   https://polymarket.com/event/elon-musk-of-tweets-december-11-december-18-2026
+```
