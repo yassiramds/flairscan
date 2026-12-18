@@ -3114,3 +3114,17 @@
    25 % → 5 % en 24 h · volume 24 h 54,034 $
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 18/12/2026 16:42
+
+```
+[ 46] 🚀 Envolée de cote · Kalshi · 18/12 16:41
+   Will the President's approval rating be between 37.4 and 37.6 according to RealClearPolitics? — 37.4 to 37.6
+   59 % → 98 % en 24 h · volume 24 h 6,051 $
+   https://kalshi.com/markets/kxaprpotus
+
+[ 24] 🚀 Envolée de cote · Kalshi · 18/12 16:41
+   Will there be more than 10000 measles cases in 2026? — Above 10000
+   73 % → 93 % en 24 h · volume 24 h 10,848 $
+   https://kalshi.com/markets/kxmeasles
+```
