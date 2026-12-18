@@ -2825,3 +2825,12 @@
    82 % → 55 % en 24 h · volume 24 h 132,285 $
    https://polymarket.com/event/who-will-die-in-avengers-doomsday-20260701214257877
 ```
+
+## Scan du 18/12/2026 01:17
+
+```
+[ 55] 🚀 Envolée de cote · Polymarket · 18/12 01:17
+   Will "Avengers: Doomsday" Opening Weekend Box Office be between 340m and 360m?
+   8 % → 33 % en 24 h · volume 24 h 62,420 $
+   https://polymarket.com/event/avengers-doomsday-opening-weekend-box-office
+```
