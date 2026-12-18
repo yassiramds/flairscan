@@ -3091,3 +3091,12 @@
    50 % → 27 % en 24 h · volume 24 h 6,059 $
    https://kalshi.com/markets/kxnycdeliveryact
 ```
+
+## Scan du 18/12/2026 12:09
+
+```
+[ 35] 🎯 Flux Kalshi · Kalshi · 18/12 12:09
+   Will the Delivery Protection Act become law in New York City before Jan 1, 2027?
+   6,075 $ échangés en 24 h sur « YES — Yes » à 32 % — 41 % de tout le volume historique du marché [Politics]
+   https://kalshi.com/markets/kxnycdeliveryact
+```
