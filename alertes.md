@@ -2796,3 +2796,32 @@
    48 % → 99 % en 24 h · volume 24 h 7,551 $
    https://kalshi.com/markets/kxearningsmentionmu
 ```
+
+## Scan du 18/12/2026 01:02
+
+```
+[ 85] 🚀 Envolée de cote · Polymarket · 18/12 01:02
+   Will Spider-Man: Brand New Day have the best domestic opening weekend in 2026?
+   12 % → 63 % en 24 h · volume 24 h 68,645 $
+   https://polymarket.com/event/which-movie-has-biggest-opening-weekend-in-2026
+
+[ 72] 🚀 Envolée de cote · Polymarket · 18/12 01:02
+   Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m?
+   46 % → 6 % en 24 h · volume 24 h 112,941 $
+   https://polymarket.com/event/avengers-doomsday-opening-weekend-box-office
+
+[ 59] 🚀 Envolée de cote · Polymarket · 18/12 01:02
+   Will Avengers: Doomsday have the best domestic opening weekend in 2026?
+   87 % → 37 % en 24 h · volume 24 h 82,001 $
+   https://polymarket.com/event/which-movie-has-biggest-opening-weekend-in-2026
+
+[ 49] 🚀 Envolée de cote · Polymarket · 18/12 01:02
+   Will "Avengers: Doomsday" Opening Weekend Box Office be less than 400m?
+   54 % → 95 % en 24 h · volume 24 h 110,678 $
+   https://polymarket.com/event/avengers-doomsday-opening-weekend-box-office-higher-brackets
+
+[ 33] 🚀 Envolée de cote · Polymarket · 18/12 01:02
+   Will Loki die in Avengers: Doomsday?
+   82 % → 55 % en 24 h · volume 24 h 132,285 $
+   https://polymarket.com/event/who-will-die-in-avengers-doomsday-20260701214257877
+```
