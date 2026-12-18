@@ -3238,3 +3238,12 @@
    36 % → 58 % en 24 h · volume 24 h 9,490 $
    https://kalshi.com/markets/kxepsteinlist
 ```
+
+## Scan du 18/12/2026 22:05
+
+```
+[ 35] 🚀 Envolée de cote · Polymarket · 18/12 22:05
+   Will Anthropic's valuation hit (HIGH) $2.0T by December 31?
+   70 % → 100 % en 1 h · volume 24 h 83,393 $
+   https://polymarket.com/event/will-anthropics-valuation-hit-by-december-31
+```
