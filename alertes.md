@@ -3128,3 +3128,17 @@
    73 % → 93 % en 24 h · volume 24 h 10,848 $
    https://kalshi.com/markets/kxmeasles
 ```
+
+## Scan du 18/12/2026 18:17
+
+```
+[ 93] 🚀 Envolée de cote · Kalshi · 18/12 18:17
+   Will Waymo operate ride-hailing in Las Vegas, NV before Jan 1, 2027?
+   17 % → 74 % en 24 h · volume 24 h 11,783 $
+   https://kalshi.com/markets/kxwaymocity
+
+[ 27] 🚀 Envolée de cote · Kalshi · 18/12 18:17
+   Who will run for the Republican presidential nomination in 2028? — Marco Rubio
+   74 % → 51 % en 24 h · volume 24 h 5,609 $
+   https://kalshi.com/markets/kx2028rrun
+```
