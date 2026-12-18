@@ -2938,3 +2938,17 @@
    56 % → 81 % en 24 h · volume 24 h 339,218 $
    https://kalshi.com/markets/kxroleinproductiondoomsday
 ```
+
+## Scan du 18/12/2026 03:03
+
+```
+[ 51] 🚀 Envolée de cote · Kalshi · 18/12 03:03
+   Dune: Part Three Rotten Tomatoes score? — Above 77
+   40 % → 18 % en 24 h · volume 24 h 31,145 $
+   https://kalshi.com/markets/kxrt
+
+[ 46] 🎯 Flux Kalshi · Kalshi · 18/12 03:03
+   Will chip export restrictions become U.S. law before Jan 1, 2027?
+   9,012 $ échangés en 24 h sur « YES — Before Jan 1, 2027 » à 26 % — 41 % de tout le volume historique du marché [Politics]
+   https://kalshi.com/markets/kxchipexportlaw
+```
