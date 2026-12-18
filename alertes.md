@@ -3077,3 +3077,17 @@
    64 % → 99 % en 24 h · volume 24 h 9,548 $
    https://kalshi.com/markets/kxactbluetop
 ```
+
+## Scan du 18/12/2026 11:23
+
+```
+[ 58] 🚀 Envolée de cote · Kalshi · 18/12 11:23
+   Will Evangeline Lilly perform as the Wasp in Avengers: Doomsday? — Evangeline Lilly as the Wasp?
+   29 % → 1 % en 24 h · volume 24 h 5,514 $
+   https://kalshi.com/markets/kxroleinproductiondoomsday
+
+[ 27] 🚀 Envolée de cote · Kalshi · 18/12 11:23
+   Will the Delivery Protection Act become law in New York City before Jan 1, 2027? — Yes
+   50 % → 27 % en 24 h · volume 24 h 6,059 $
+   https://kalshi.com/markets/kxnycdeliveryact
+```
