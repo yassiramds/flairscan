@@ -3224,3 +3224,17 @@
    47 % → 94 % en 24 h · volume 24 h 5,070 $
    https://kalshi.com/markets/kxcpi
 ```
+
+## Scan du 18/12/2026 21:20
+
+```
+[ 60] 🚀 Envolée de cote · Kalshi · 18/12 21:19
+   Will Trump publicly criticize Kevin Warsh before Jan 1, 2027? — Before Jan 1, 2027
+   73 % → 23 % en 24 h · volume 24 h 21,895 $
+   https://kalshi.com/markets/kxdjtattackwarsh
+
+[ 26] 🚀 Envolée de cote · Kalshi · 18/12 21:19
+   Who will be named in Epstein documents released in 2026? — Kamala Harris
+   36 % → 58 % en 24 h · volume 24 h 9,490 $
+   https://kalshi.com/markets/kxepsteinlist
+```
