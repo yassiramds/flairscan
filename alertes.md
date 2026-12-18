@@ -3256,3 +3256,12 @@
    58 % → 82 % en 24 h · volume 24 h 5,461 $
    https://kalshi.com/markets/kxanthshare
 ```
+
+## Scan du 18/12/2026 23:36
+
+```
+[ 32] 🚀 Envolée de cote · Polymarket · 18/12 23:36
+   Robert Downey Jr. as Iron Man?
+   73 % → 100 % en 24 h · volume 24 h 59,094 $
+   https://polymarket.com/event/which-characters-will-appear-in-avengers-doomsday
+```
