@@ -3044,3 +3044,12 @@
    42 % → 60 % en 1 h · volume 24 h 42,665 $
    https://polymarket.com/event/elon-musk-of-tweets-december-11-december-18-2026
 ```
+
+## Scan du 18/12/2026 07:36
+
+```
+[ 99] 🎯 Flux Kalshi · Kalshi · 18/12 07:36
+   Avengers: Doomsday Rotten Tomatoes score?
+   27,818 $ échangés en 24 h sur « YES — Above 44 » à 6 % — 83 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+```
