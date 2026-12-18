@@ -3165,3 +3165,24 @@
    72 % → 94 % en 24 h · volume 24 h 49,987 $
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 18/12/2026 20:03
+
+```
+[ 78] 🕵️ Wallet frais · Polymarket · 18/12 20:03
+   Russia x Ukraine ceasefire by December 31, 2026?
+   4,632 $ sur « Yes » à 10 % → gain potentiel 43,983 $ (1 ordre(s))
+   Portefeuille w3pm — créé il y a 29.8 j, 23 trades au total
+   https://polymarket.com/market/russia-x-ukraine-ceasefire-by-december-31-2026
+
+[ 65] 🕵️ Wallet frais · Polymarket · 18/12 20:03
+   Russia x Ukraine ceasefire by March 31, 2027?
+   5,000 $ sur « Yes » à 22 % → gain potentiel 22,435 $ (1 ordre(s))
+   Portefeuille w3pm — créé il y a 29.8 j, 23 trades au total
+   https://polymarket.com/market/russia-x-ukraine-ceasefire-by-march-31-2027
+
+[ 39] 🚀 Envolée de cote · Polymarket · 18/12 20:03
+   Mark Ruffalo as Hulk?
+   67 % → 100 % en 1 h · volume 24 h 73,592 $
+   https://polymarket.com/event/which-characters-will-appear-in-avengers-doomsday
+```
