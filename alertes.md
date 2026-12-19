@@ -3457,3 +3457,17 @@
    19 % → 39 % en 24 h · volume 24 h 27,234 $
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 19/12/2026 04:14
+
+```
+[ 51] 🎯 Flux Kalshi · Kalshi · 19/12 04:14
+   Will WOR$T GIRL IN AMERICA win Best Dance/Electronic Album at the Grammys?
+   8,969 $ échangés en 24 h sur « YES — WOR$T GIRL IN AMERICA » à 28 % — 78 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxgrammy
+
+[ 28] 🚀 Envolée de cote · Kalshi · 19/12 04:14
+   Dune: Part Three Rotten Tomatoes score? — Above 75
+   72 % → 96 % en 24 h · volume 24 h 60,430 $
+   https://kalshi.com/markets/kxrt
+```
