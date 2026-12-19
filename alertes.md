@@ -3565,3 +3565,12 @@
    54 % → 17 % en 24 h · volume 24 h 9,291 $
    https://kalshi.com/markets/kxwaymocity
 ```
+
+## Scan du 19/12/2026 18:40
+
+```
+[ 49] 🚀 Envolée de cote · Kalshi · 19/12 18:40
+   Dune: Part Three Rotten Tomatoes score? — Above 78
+   23 % → 3 % en 24 h · volume 24 h 15,642 $
+   https://kalshi.com/markets/kxrt
+```
