@@ -3518,3 +3518,12 @@
    40 % → 14 % en 24 h · volume 24 h 61,956 $
    https://polymarket.com/event/elon-musk-of-tweets-december-17-december-19-2026
 ```
+
+## Scan du 19/12/2026 11:05
+
+```
+[ 25] 🚀 Envolée de cote · Kalshi · 19/12 11:05
+   Will WOR$T GIRL IN AMERICA win Best Dance/Electronic Album at the Grammys?
+   24 % → 45 % en 24 h · volume 24 h 16,321 $
+   https://kalshi.com/markets/kxgrammy
+```
