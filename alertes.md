@@ -3471,3 +3471,27 @@
    72 % → 96 % en 24 h · volume 24 h 60,430 $
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 19/12/2026 05:00
+
+```
+[ 49] 🚀 Envolée de cote · Kalshi · 19/12 04:59
+   Avengers: Doomsday Rotten Tomatoes score? — Above 42
+   22 % → 2 % en 24 h · volume 24 h 44,931 $
+   https://kalshi.com/markets/kxrt
+
+[ 39] 🎯 Flux Kalshi · Kalshi · 19/12 04:59
+   Will Frank Ocean release a new album in 2026?
+   6,187 $ échangés en 24 h sur « YES — 2026 » à 28 % — 41 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxalbumreleasedatefrank
+
+[ 27] 🚀 Envolée de cote · Kalshi · 19/12 04:59
+   Will California’s total number of new privately owned housing units authorized by building permits in 2026 be above 110,000? — Above 110,000
+   74 % → 51 % en 24 h · volume 24 h 5,079 $
+   https://kalshi.com/markets/kxcabuildpermits
+
+[ 25] 🚀 Envolée de cote · Kalshi · 19/12 04:59
+   Robert Downey Jr. back as Iron Man by 2027? — By Jan 1, 2027
+   95 % → 74 % en 24 h · volume 24 h 22,932 $
+   https://kalshi.com/markets/kxironman
+```
