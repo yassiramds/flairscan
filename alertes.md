@@ -3509,3 +3509,12 @@
    70 % → 91 % en 24 h · volume 24 h 23,484 $
    https://kalshi.com/markets/kxmeasles
 ```
+
+## Scan du 19/12/2026 08:17
+
+```
+[ 56] 🚀 Envolée de cote · Polymarket · 19/12 08:17
+   Will Elon Musk post 90-114 tweets from December 17 to December 19, 2026?
+   40 % → 14 % en 24 h · volume 24 h 61,956 $
+   https://polymarket.com/event/elon-musk-of-tweets-december-17-december-19-2026
+```
