@@ -3401,3 +3401,27 @@
    72 % → 100 % en 24 h · volume 24 h 336,444 $
    https://polymarket.com/event/which-characters-will-appear-in-avengers-doomsday
 ```
+
+## Scan du 19/12/2026 01:57
+
+```
+[ 75] 🎯 Flux Kalshi · Kalshi · 19/12 01:57
+   Will Xochitl Gomez perform as America Chavez in Avengers: Doomsday?
+   12,428 $ échangés en 24 h sur « YES — Xochitl Gomez as America Chavez? » à 5 % — 41 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxroleinproductiondoomsday
+
+[ 72] 🎯 Flux Kalshi · Kalshi · 19/12 01:57
+   Avengers: Doomsday Rotten Tomatoes score?
+   5,051 $ échangés en 24 h sur « YES — Above 49 » à 1 % — 61 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+
+[ 62] 🚀 Envolée de cote · Kalshi · 19/12 01:57
+   Will Tom Holland perform as Spider-Man in Avengers: Doomsday? — Tom Holland as Spider-Man?
+   49 % → 18 % en 24 h · volume 24 h 274,680 $
+   https://kalshi.com/markets/kxroleinproductiondoomsday
+
+[ 35] 🚀 Envolée de cote · Kalshi · 19/12 01:57
+   Avengers: Doomsday Rotten Tomatoes score? — Above 38
+   70 % → 40 % en 24 h · volume 24 h 70,444 $
+   https://kalshi.com/markets/kxrt
+```
