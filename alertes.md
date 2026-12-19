@@ -3583,3 +3583,12 @@
    37 % → 62 % en 24 h · volume 24 h 387,689 $
    https://kalshi.com/markets/kxroleinproductiondoomsday
 ```
+
+## Scan du 19/12/2026 23:13
+
+```
+[ 38] 🚀 Envolée de cote · Kalshi · 19/12 23:13
+   Will Grand Theft Auto VI: Original Score by Justice & Grand Theft Auto VI have above 40000 Album Equivalent Units during the December 11, 2026 - December 17, 2026 tracking week? — Above 40K
+   61 % → 93 % en 24 h · volume 24 h 14,357 $
+   https://kalshi.com/markets/kxalbumequiv
+```
