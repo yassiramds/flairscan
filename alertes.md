@@ -3274,3 +3274,107 @@
    61,276 $ échangés en 24 h sur « YES — Above 39 » à 33 % — 69 % de tout le volume historique du marché [Entertainment]
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 19/12/2026 01:12
+
+```
+[100] 🎯 Flux Kalshi · Kalshi · 19/12 01:12
+   Avengers: Doomsday Rotten Tomatoes score?
+   36,381 $ échangés en 24 h sur « YES — Above 41 » à 2 % — 72 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+
+[ 88] 🎯 Flux Kalshi · Kalshi · 19/12 01:12
+   Avengers: Doomsday Rotten Tomatoes score?
+   19,241 $ échangés en 24 h sur « YES — Above 42 » à 2 % — 47 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+
+[ 81] 🎯 Flux Kalshi · Kalshi · 19/12 01:12
+   Avengers: Doomsday Rotten Tomatoes score?
+   10,971 $ échangés en 24 h sur « YES — Above 43 » à 1 % — 57 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+
+[ 74] 🎯 Flux Kalshi · Kalshi · 19/12 01:12
+   Avengers: Doomsday Rotten Tomatoes score?
+   6,637 $ échangés en 24 h sur « YES — Above 46 » à 1 % — 58 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+
+[ 72] 🎯 Flux Kalshi · Kalshi · 19/12 01:12
+   Avengers: Doomsday Rotten Tomatoes score?
+   6,535 $ échangés en 24 h sur « YES — Above 44 » à 1 % — 49 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+
+[ 61] 🚀 Envolée de cote · Kalshi · 19/12 01:12
+   Will Frank Ocean release a new album in 2026?
+   19 % → 49 % en 24 h · volume 24 h 8,262 $
+   https://kalshi.com/markets/kxalbumreleasedatefrank
+
+[ 57] 🚀 Envolée de cote · Polymarket · 19/12 01:12
+   Will Loki die in Avengers: Doomsday?
+   52 % → 100 % en 24 h · volume 24 h 286,282 $
+   https://polymarket.com/event/who-will-die-in-avengers-doomsday-20260701214257877
+
+[ 57] 🚀 Envolée de cote · Polymarket · 19/12 01:12
+   Will Anthropic's valuation hit (HIGH) $2.0T by December 31?
+   52 % → 100 % en 24 h · volume 24 h 147,400 $
+   https://polymarket.com/event/will-anthropics-valuation-hit-by-december-31
+
+[ 55] 🚀 Envolée de cote · Kalshi · 19/12 01:12
+   Avengers: Doomsday Rotten Tomatoes score? — Above 40
+   30 % → 5 % en 24 h · volume 24 h 72,449 $
+   https://kalshi.com/markets/kxrt
+
+[ 49] 🚀 Envolée de cote · Kalshi · 19/12 01:12
+   Google market share this week (OpenRouter) — Above 11.6%
+   57 % → 98 % en 24 h · volume 24 h 8,201 $
+   https://kalshi.com/markets/kxgoogshare
+
+[ 44] 🚀 Envolée de cote · Kalshi · 19/12 01:12
+   Will Mark Ruffalo perform as Hulk in Avengers: Doomsday? — Mark Ruffalo as Hulk?
+   69 % → 32 % en 24 h · volume 24 h 481,874 $
+   https://kalshi.com/markets/kxroleinproductiondoomsday
+
+[ 43] 🚀 Envolée de cote · Polymarket · 19/12 01:12
+   Teyonah Parris as Monica Rambeau?
+   72 % → 36 % en 24 h · volume 24 h 127,406 $
+   https://polymarket.com/event/which-characters-will-appear-in-avengers-doomsday
+
+[ 39] 🚀 Envolée de cote · Kalshi · 19/12 01:12
+   How many launches will SpaceX have in 2026? — Above 142
+   42 % → 75 % en 24 h · volume 24 h 20,652 $
+   https://kalshi.com/markets/kxspacexcount
+
+[ 38] 🚀 Envolée de cote · Kalshi · 19/12 01:12
+   Avengers: Doomsday Rotten Tomatoes score? — Above 39
+   54 % → 22 % en 24 h · volume 24 h 81,103 $
+   https://kalshi.com/markets/kxrt
+
+[ 32] 🚀 Envolée de cote · Polymarket · 19/12 01:12
+   Robert Downey Jr. as Iron Man?
+   73 % → 100 % en 24 h · volume 24 h 60,843 $
+   https://polymarket.com/event/which-characters-will-appear-in-avengers-doomsday
+
+[ 32] 🚀 Envolée de cote · Kalshi · 19/12 01:12
+   Will legislation principally aimed at establishing a federal framework for college sports, including through NIL preemption, antitrust treatment of association rules, athlete-compensation standards, student-athlete protections, or employment-status rules become law before Jan 1, 2027? — Protect College Sports Act
+   43 % → 70 % en 24 h · volume 24 h 25,181 $
+   https://kalshi.com/markets/kxbills
+
+[ 30] 🚀 Envolée de cote · Kalshi · 19/12 01:12
+   Will Frank Ocean release a new album in 2026?
+   21 % → 46 % en 24 h · volume 24 h 5,202 $
+   https://kalshi.com/markets/kxalbumrelease
+
+[ 27] 🚀 Envolée de cote · Kalshi · 19/12 01:12
+   Anthropic market share this week (OpenRouter) — Above 6.1%
+   62 % → 85 % en 24 h · volume 24 h 5,898 $
+   https://kalshi.com/markets/kxanthshare
+
+[ 26] 🚀 Envolée de cote · Kalshi · 19/12 01:12
+   Who will be named in Epstein documents released in 2026? — Kamala Harris
+   36 % → 58 % en 24 h · volume 24 h 9,083 $
+   https://kalshi.com/markets/kxepsteinlist
+
+[ 18] 🚀 Envolée de cote · Polymarket · 19/12 01:12
+   Will "Avengers: Doomsday" Opening Weekend Box Office be between 360m and 400m?
+   48 % → 64 % en 1 h · volume 24 h 61,594 $
+   https://polymarket.com/event/avengers-doomsday-opening-weekend-box-office
+```
