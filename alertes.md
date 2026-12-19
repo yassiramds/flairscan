@@ -3574,3 +3574,12 @@
    23 % → 3 % en 24 h · volume 24 h 15,642 $
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 19/12/2026 20:11
+
+```
+[ 30] 🚀 Envolée de cote · Kalshi · 19/12 20:10
+   Will Teyonah Parris perform as Monica Rambeau in Avengers: Doomsday? — Teyonah Parris as Monica Rambeau?
+   37 % → 62 % en 24 h · volume 24 h 387,689 $
+   https://kalshi.com/markets/kxroleinproductiondoomsday
+```
