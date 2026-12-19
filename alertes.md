@@ -3392,3 +3392,12 @@
    58 % → 32 % en 24 h · volume 24 h 80,571 $
    https://polymarket.com/event/which-movie-has-biggest-opening-weekend-in-2026
 ```
+
+## Scan du 19/12/2026 01:42
+
+```
+[ 33] 🚀 Envolée de cote · Polymarket · 19/12 01:42
+   Mark Ruffalo as Hulk?
+   72 % → 100 % en 24 h · volume 24 h 336,444 $
+   https://polymarket.com/event/which-characters-will-appear-in-avengers-doomsday
+```
