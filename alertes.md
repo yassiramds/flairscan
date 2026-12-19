@@ -3551,3 +3551,17 @@
    Portefeuille 0x43CF92170D13a974A10E99 — créé il y a 206.0 j, 4 trades au total
    https://polymarket.com/market/will-xi-jinping-be-the-next-general-secretary-of-the-chinese-communist-party
 ```
+
+## Scan du 19/12/2026 17:54
+
+```
+[ 71] 🚀 Envolée de cote · Polymarket · 19/12 17:54
+   Will Elon Musk post 115-139 tweets from December 17 to December 19, 2026?
+   40 % → 100 % en 1 h · volume 24 h 70,641 $
+   https://polymarket.com/event/elon-musk-of-tweets-december-17-december-19-2026
+
+[ 69] 🚀 Envolée de cote · Kalshi · 19/12 17:54
+   Will Waymo operate ride-hailing in Las Vegas, NV before Jan 1, 2027?
+   54 % → 17 % en 24 h · volume 24 h 9,291 $
+   https://kalshi.com/markets/kxwaymocity
+```
