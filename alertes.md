@@ -3527,3 +3527,17 @@
    24 % → 45 % en 24 h · volume 24 h 16,321 $
    https://kalshi.com/markets/kxgrammy
 ```
+
+## Scan du 19/12/2026 11:51
+
+```
+[100] 🚀 Envolée de cote · Kalshi · 19/12 11:50
+   Anthropic market share this week (OpenRouter) — Above 6.4%
+   14 % → 79 % en 24 h · volume 24 h 6,660 $
+   https://kalshi.com/markets/kxanthshare
+
+[ 53] 🚀 Envolée de cote · Kalshi · 19/12 11:50
+   Will legislation that requires location-verification security mechanisms on certain advanced chips before export become law before Jan 1, 2027? — Export-control chip security
+   27 % → 4 % en 24 h · volume 24 h 5,660 $
+   https://kalshi.com/markets/kxbills
+```
