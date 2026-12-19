@@ -3495,3 +3495,17 @@
    95 % → 74 % en 24 h · volume 24 h 22,932 $
    https://kalshi.com/markets/kxironman
 ```
+
+## Scan du 19/12/2026 05:45
+
+```
+[ 26] 🚀 Envolée de cote · Kalshi · 19/12 05:45
+   Will the eternal sunshine tour live by Ariana Grande have above 20000 Album Equivalent Units during the December 11, 2026 - December 17, 2026 tracking week? — Above 20K
+   92 % → 70 % en 24 h · volume 24 h 5,961 $
+   https://kalshi.com/markets/kxalbumequiv
+
+[ 25] 🚀 Envolée de cote · Kalshi · 19/12 05:45
+   Will there be more than 10000 measles cases in 2026? — Above 10000
+   70 % → 91 % en 24 h · volume 24 h 23,484 $
+   https://kalshi.com/markets/kxmeasles
+```
