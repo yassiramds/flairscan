@@ -3443,3 +3443,17 @@
    28 % → 2 % en 24 h · volume 24 h 78,468 $
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 19/12/2026 03:28
+
+```
+[ 53] 🚀 Envolée de cote · Kalshi · 19/12 03:28
+   Who will be named in Epstein documents released in 2026? — Stephen Hawking
+   38 % → 14 % en 24 h · volume 24 h 5,882 $
+   https://kalshi.com/markets/kxepsteinlist
+
+[ 49] 🚀 Envolée de cote · Kalshi · 19/12 03:28
+   Dune: Part Three Rotten Tomatoes score? — Above 77
+   19 % → 39 % en 24 h · volume 24 h 27,234 $
+   https://kalshi.com/markets/kxrt
+```
