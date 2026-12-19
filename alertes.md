@@ -3425,3 +3425,12 @@
    70 % → 40 % en 24 h · volume 24 h 70,444 $
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 19/12/2026 02:12
+
+```
+[ 35] 🚀 Envolée de cote · Polymarket · 19/12 02:12
+   Brie Larson as Captain Marvel?
+   55 % → 84 % en 24 h · volume 24 h 126,237 $
+   https://polymarket.com/event/which-characters-will-appear-in-avengers-doomsday
+```
