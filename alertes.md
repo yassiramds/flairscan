@@ -3378,3 +3378,17 @@
    48 % → 64 % en 1 h · volume 24 h 61,594 $
    https://polymarket.com/event/avengers-doomsday-opening-weekend-box-office
 ```
+
+## Scan du 19/12/2026 01:27
+
+```
+[ 33] 🚀 Envolée de cote · Polymarket · 19/12 01:27
+   Will Avengers: Doomsday have the best domestic opening weekend in 2026?
+   40 % → 67 % en 24 h · volume 24 h 72,752 $
+   https://polymarket.com/event/which-movie-has-biggest-opening-weekend-in-2026
+
+[ 31] 🚀 Envolée de cote · Polymarket · 19/12 01:27
+   Will Spider-Man: Brand New Day have the best domestic opening weekend in 2026?
+   58 % → 32 % en 24 h · volume 24 h 80,571 $
+   https://polymarket.com/event/which-movie-has-biggest-opening-weekend-in-2026
+```
