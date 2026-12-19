@@ -3541,3 +3541,13 @@
    27 % → 4 % en 24 h · volume 24 h 5,660 $
    https://kalshi.com/markets/kxbills
 ```
+
+## Scan du 19/12/2026 15:54
+
+```
+[ 73] 🕵️ Wallet frais · Polymarket · 19/12 15:40
+   Will Xi Jinping be the next General Secretary of the Chinese Communist Party?
+   4,700 $ sur « No » à 15 % → gain potentiel 30,603 $ (2 ordre(s))
+   Portefeuille 0x43CF92170D13a974A10E99 — créé il y a 206.0 j, 4 trades au total
+   https://polymarket.com/market/will-xi-jinping-be-the-next-general-secretary-of-the-chinese-communist-party
+```
