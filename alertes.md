@@ -3434,3 +3434,12 @@
    55 % → 84 % en 24 h · volume 24 h 126,237 $
    https://polymarket.com/event/which-characters-will-appear-in-avengers-doomsday
 ```
+
+## Scan du 19/12/2026 02:43
+
+```
+[ 56] 🚀 Envolée de cote · Kalshi · 19/12 02:42
+   Avengers: Doomsday Rotten Tomatoes score? — Above 41
+   28 % → 2 % en 24 h · volume 24 h 78,468 $
+   https://kalshi.com/markets/kxrt
+```
