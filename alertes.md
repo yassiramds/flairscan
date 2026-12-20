@@ -3710,3 +3710,27 @@
    33 % → 18 % en 1 h · volume 24 h 79,697 $
    https://polymarket.com/event/avengers-doomsday-opening-weekend-box-office
 ```
+
+## Scan du 20/12/2026 04:32
+
+```
+[ 70] 🚀 Envolée de cote · Polymarket · 20/12 04:31
+   Teyonah Parris as Monica Rambeau?
+   41 % → 100 % en 1 h · volume 24 h 52,381 $
+   https://polymarket.com/event/which-characters-will-appear-in-avengers-doomsday
+
+[ 50] 🚀 Envolée de cote · Kalshi · 20/12 04:31
+   Avengers: Doomsday Rotten Tomatoes score? — Above 40
+   5 % → 26 % en 24 h · volume 24 h 39,919 $
+   https://kalshi.com/markets/kxrt
+
+[ 32] 🚀 Envolée de cote · Polymarket · 20/12 04:31
+   Will "Avengers: Doomsday" Opening Weekend Box Office be between 360m and 400m?
+   64 % → 91 % en 1 h · volume 24 h 84,155 $
+   https://polymarket.com/event/avengers-doomsday-opening-weekend-box-office
+
+[ 26] 🚀 Envolée de cote · Kalshi · 20/12 04:31
+   Will Donald Trump make below 60 Truth Social posts the week of Dec 13, 2026? — <60
+   74 % → 96 % en 24 h · volume 24 h 6,233 $
+   https://kalshi.com/markets/kxtruthsocial
+```
