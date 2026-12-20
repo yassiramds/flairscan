@@ -3931,3 +3931,12 @@
    85 % → 62 % en 24 h · volume 24 h 13,695 $
    https://kalshi.com/markets/kxcahsr
 ```
+
+## Scan du 21/12/2026 00:58
+
+```
+[ 47] 🚀 Envolée de cote · Polymarket · 21/12 00:58
+   Will Russia announce a new forced mobilization by December 31, 2026?
+   21 % → 2 % en 1 h · volume 24 h 420,503 $
+   https://polymarket.com/event/will-russia-announce-a-new-forced-mobilization-byptptpt
+```
