@@ -3860,3 +3860,18 @@
    18 % → 42 % en 24 h · volume 24 h 11,547 $
    https://kalshi.com/markets/kxchipexportlaw
 ```
+
+## Scan du 20/12/2026 17:23
+
+```
+[ 71] 🚀 Envolée de cote · Kalshi · 20/12 17:23
+   Will legislation that subjects covered AI-chip exports to mandatory congressional review with a statutory blocking period become law before Jan 1, 2027? — AI-chip export licensing
+   4 % → 43 % en 24 h · volume 24 h 5,317 $
+   https://kalshi.com/markets/kxbills
+
+[ 65] 🕵️ Wallet frais · Polymarket · 20/12 17:18
+   Will Satoshi move any Bitcoin by December 31, 2027?
+   3,032 $ sur « Yes » à 18 % → gain potentiel 16,843 $ (1 ordre(s))
+   Portefeuille Favorto — créé il y a 401.9 j, 9 trades au total
+   https://polymarket.com/market/will-satoshi-move-any-bitcoin-by-december-31-2027
+```
