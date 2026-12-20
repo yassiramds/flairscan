@@ -3682,3 +3682,22 @@
    6 % → 98 % en 24 h · volume 24 h 8,180 $
    https://kalshi.com/markets/kxbirchswinn
 ```
+
+## Scan du 20/12/2026 04:01
+
+```
+[ 52] 🚀 Envolée de cote · Polymarket · 20/12 04:01
+   Will Spider-Man: Brand New Day have the best domestic opening weekend in 2026?
+   39 % → 16 % en 1 h · volume 24 h 77,578 $
+   https://polymarket.com/event/which-movie-has-biggest-opening-weekend-in-2026
+
+[ 28] 🚀 Envolée de cote · Polymarket · 20/12 04:01
+   Will Avengers: Doomsday have the best domestic opening weekend in 2026?
+   61 % → 84 % en 1 h · volume 24 h 161,032 $
+   https://polymarket.com/event/which-movie-has-biggest-opening-weekend-in-2026
+
+[ 18] 🚀 Envolée de cote · Polymarket · 20/12 04:01
+   Brie Larson as Captain Marvel?
+   84 % → 100 % en 1 h · volume 24 h 70,305 $
+   https://polymarket.com/event/which-characters-will-appear-in-avengers-doomsday
+```
