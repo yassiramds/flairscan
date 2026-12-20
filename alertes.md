@@ -3734,3 +3734,27 @@
    74 % → 96 % en 24 h · volume 24 h 6,233 $
    https://kalshi.com/markets/kxtruthsocial
 ```
+
+## Scan du 20/12/2026 05:17
+
+```
+[ 50] 🚀 Envolée de cote · Kalshi · 20/12 05:17
+   Will legislation designated as, or substantively serving as, the National Defense Authorization Act for Fiscal Year 2027 by authorizing national defense programs or defense policy for that fiscal year become law before Jan 1, 2027? — Before Jan 1, 2027
+   12 % → 33 % en 24 h · volume 24 h 7,139 $
+   https://kalshi.com/markets/kxndaa
+
+[ 44] 🚀 Envolée de cote · Kalshi · 20/12 05:17
+   Robert Downey Jr. back as Iron Man by 2027? — By Jan 1, 2027
+   76 % → 39 % en 24 h · volume 24 h 15,676 $
+   https://kalshi.com/markets/kxironman
+
+[ 40] 🚀 Envolée de cote · Kalshi · 20/12 05:17
+   Will Olivia Dunne and Paul Skenes be engaged in 2026? — Before 2027
+   30 % → 64 % en 24 h · volume 24 h 5,472 $
+   https://kalshi.com/markets/kxengagementdunske
+
+[ 25] 🚀 Envolée de cote · Kalshi · 20/12 05:17
+   Will Mark Ruffalo perform as Hulk in Avengers: Doomsday? — Mark Ruffalo as Hulk?
+   48 % → 27 % en 24 h · volume 24 h 53,447 $
+   https://kalshi.com/markets/kxroleinproductiondoomsday
+```
