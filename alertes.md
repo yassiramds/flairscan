@@ -3907,3 +3907,18 @@
    5,028 $ échangés en 24 h sur « YES — Above 75 » à 31 % — 83 % de tout le volume historique du marché [Entertainment]
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 20/12/2026 21:55
+
+```
+[ 81] 🚀 Envolée de cote · Kalshi · 20/12 21:55
+   Will SpaceX launch another Starship before Dec 21, 2026? — Before Dec 21, 2026
+   48 % → 1 % en 24 h · volume 24 h 8,318 $
+   https://kalshi.com/markets/kxspacexstarship
+
+[ 70] 🕵️ Wallet frais · Polymarket · 20/12 21:44
+   Will Satoshi move any Bitcoin by June 30, 2027?
+   3,680 $ sur « Yes » à 16 % → gain potentiel 23,132 $ (1 ordre(s))
+   Portefeuille Favorto — créé il y a 402.1 j, 9 trades au total
+   https://polymarket.com/market/will-satoshi-move-any-bitcoin-by-june-30-2027
+```
