@@ -3898,3 +3898,12 @@
    153,371 $ échangés en 24 h sur « YES — Protect College Sports Act » à 25 % — 47 % de tout le volume historique du marché [Politics]
    https://kalshi.com/markets/kxbills
 ```
+
+## Scan du 20/12/2026 21:10
+
+```
+[ 42] 🎯 Flux Kalshi · Kalshi · 20/12 21:10
+   The Comeback King Rotten Tomatoes score?
+   5,028 $ échangés en 24 h sur « YES — Above 75 » à 31 % — 83 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+```
