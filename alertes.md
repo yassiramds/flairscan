@@ -3659,3 +3659,17 @@
    7 % → 99 % en 1 h · volume 24 h 77,375 $
    https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026
 ```
+
+## Scan du 20/12/2026 03:01
+
+```
+[100] 🚀 Envolée de cote · Kalshi · 20/12 03:00
+   Will any AI lab solve a Millennium Prize Problem before 2027? — Before 2027
+   10 % → 96 % en 24 h · volume 24 h 10,645 $
+   https://kalshi.com/markets/kxaimillennium
+
+[ 55] 🚀 Envolée de cote · Kalshi · 20/12 03:00
+   Mr. Irrelevant Rotten Tomatoes score? — Above 75
+   27 % → 73 % en 24 h · volume 24 h 9,612 $
+   https://kalshi.com/markets/kxrt
+```
