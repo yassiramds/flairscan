@@ -3819,3 +3819,12 @@
    8 % → 89 % en 24 h · volume 24 h 5,406 $
    https://kalshi.com/markets/kxbills
 ```
+
+## Scan du 20/12/2026 11:20
+
+```
+[ 52] 🚀 Envolée de cote · Kalshi · 20/12 11:20
+   Will legislation that requires location-verification security mechanisms on certain advanced chips before export become law before Jan 1, 2027? — Export-control chip security
+   4 % → 26 % en 24 h · volume 24 h 6,078 $
+   https://kalshi.com/markets/kxbills
+```
