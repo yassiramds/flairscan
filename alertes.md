@@ -3592,3 +3592,42 @@
    61 % → 93 % en 24 h · volume 24 h 14,357 $
    https://kalshi.com/markets/kxalbumequiv
 ```
+
+## Scan du 20/12/2026 01:30
+
+```
+[ 78] 🎯 Flux Kalshi · Kalshi · 20/12 01:29
+   Avengers: Doomsday Rotten Tomatoes score?
+   14,050 $ échangés en 24 h sur « YES — Above 41 » à 5 % — 42 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+
+[ 58] 🚀 Envolée de cote · Kalshi · 20/12 01:29
+   Will the total 2026 U.S. House turnout be at least 119.3 million? — At least 119.3M
+   10 % → 38 % en 24 h · volume 24 h 8,743 $
+   https://kalshi.com/markets/kxhouseturnoutd
+
+[ 56] 🚀 Envolée de cote · Kalshi · 20/12 01:29
+   Avengers: Doomsday Rotten Tomatoes score? — Above 39
+   23 % → 70 % en 24 h · volume 24 h 126,990 $
+   https://kalshi.com/markets/kxrt
+
+[ 51] 🚀 Envolée de cote · Kalshi · 20/12 01:29
+   Avengers: Doomsday Rotten Tomatoes score? — Above 38
+   55 % → 98 % en 24 h · volume 24 h 126,699 $
+   https://kalshi.com/markets/kxrt
+
+[ 45] 🚀 Envolée de cote · Kalshi · 20/12 01:29
+   Will WOR$T GIRL IN AMERICA win Best Dance/Electronic Album at the Grammys?
+   24 % → 62 % en 24 h · volume 24 h 22,874 $
+   https://kalshi.com/markets/kxgrammy
+
+[ 31] 🚀 Envolée de cote · Kalshi · 20/12 01:29
+   Will OpenAI have a top-ranked AI model before 2027?
+   97 % → 71 % en 24 h · volume 24 h 93,027 $
+   https://kalshi.com/markets/kxtopai
+
+[ 24] 🚀 Envolée de cote · Kalshi · 20/12 01:29
+   Will Frank Ocean release a new album in 2026?
+   49 % → 29 % en 24 h · volume 24 h 6,768 $
+   https://kalshi.com/markets/kxalbumreleasedatefrank
+```
