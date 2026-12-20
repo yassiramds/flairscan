@@ -3828,3 +3828,12 @@
    4 % → 26 % en 24 h · volume 24 h 6,078 $
    https://kalshi.com/markets/kxbills
 ```
+
+## Scan du 20/12/2026 12:06
+
+```
+[ 84] 🚀 Envolée de cote · Kalshi · 20/12 12:06
+   Anthropic market share this week (OpenRouter) — Above 6.4%
+   92 % → 22 % en 24 h · volume 24 h 7,382 $
+   https://kalshi.com/markets/kxanthshare
+```
