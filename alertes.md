@@ -3650,3 +3650,12 @@
    64 % → 90 % en 24 h · volume 24 h 5,807 $
    https://kalshi.com/markets/kxgoogshare
 ```
+
+## Scan du 20/12/2026 02:30
+
+```
+[100] 🚀 Envolée de cote · Polymarket · 20/12 02:30
+   AI lab announces Birch and Swinnerton-Dyer solution in 2026?
+   7 % → 99 % en 1 h · volume 24 h 77,375 $
+   https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026
+```
