@@ -3889,3 +3889,12 @@
    57 % → 91 % en 24 h · volume 24 h 6,970 $
    https://kalshi.com/markets/kxjeffriesdefect
 ```
+
+## Scan du 20/12/2026 18:54
+
+```
+[100] 🎯 Flux Kalshi · Kalshi · 20/12 18:54
+   Will legislation principally aimed at establishing a federal framework for college sports, including through NIL preemption, antitrust treatment of association rules, athlete-compensation standards, student-athlete protections, or employment-status rules become law before Jan 1, 2027?
+   153,371 $ échangés en 24 h sur « YES — Protect College Sports Act » à 25 % — 47 % de tout le volume historique du marché [Politics]
+   https://kalshi.com/markets/kxbills
+```
