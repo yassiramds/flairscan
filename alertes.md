@@ -3767,3 +3767,17 @@
    37 % → 90 % en 24 h · volume 24 h 8,134 $
    https://kalshi.com/markets/kxopenshare
 ```
+
+## Scan du 20/12/2026 07:34
+
+```
+[ 72] 🎯 Flux Kalshi · Kalshi · 20/12 07:34
+   Dune: Part Three Rotten Tomatoes score?
+   7,699 $ échangés en 24 h sur « YES — Above 78 » à 2 % — 41 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+
+[ 31] 🚀 Envolée de cote · Kalshi · 20/12 07:34
+   Will legislation principally aimed at establishing a federal framework for college sports, including through NIL preemption, antitrust treatment of association rules, athlete-compensation standards, student-athlete protections, or employment-status rules become law before Jan 1, 2027? — Protect College Sports Act
+   58 % → 84 % en 24 h · volume 24 h 120,832 $
+   https://kalshi.com/markets/kxbills
+```
