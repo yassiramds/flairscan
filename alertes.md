@@ -3922,3 +3922,12 @@
    Portefeuille Favorto — créé il y a 402.1 j, 9 trades au total
    https://polymarket.com/market/will-satoshi-move-any-bitcoin-by-june-30-2027
 ```
+
+## Scan du 20/12/2026 23:27
+
+```
+[ 27] 🚀 Envolée de cote · Kalshi · 20/12 23:26
+   Will the California High-Speed Rail Authority announce that permanent mainline track installation on the Central Valley high-speed rail guideway has physically begun (rail laid on the running alignment, not materials staging, railhead or yard trackwork, or a declared "track-laying phase") before Apr 1, 2027? — Before Apr 1, 2027
+   85 % → 62 % en 24 h · volume 24 h 13,695 $
+   https://kalshi.com/markets/kxcahsr
+```
