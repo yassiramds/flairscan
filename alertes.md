@@ -3790,3 +3790,13 @@
    57 % → 28 % en 24 h · volume 24 h 39,013 $
    https://polymarket.com/event/which-movie-has-biggest-opening-week-in-2026
 ```
+
+## Scan du 20/12/2026 08:04
+
+```
+[ 50] 🕵️ Wallet frais · Polymarket · 20/12 07:58
+   Will David Lisnard win the 2027 French presidential election?
+   3,160 $ sur « Yes » à 32 % → gain potentiel 10,000 $ (1 ordre(s))
+   Portefeuille tipsyquokka1664 — créé il y a 10.6 j, 2 trades au total
+   https://polymarket.com/market/will-david-lisnard-win-the-2027-french-presidential-election
+```
