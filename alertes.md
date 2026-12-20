@@ -3846,3 +3846,17 @@
    6,866 $ échangés en 24 h sur « YES — Above 11000 » à 30 % — 72 % de tout le volume historique du marché [Science and Technology]
    https://kalshi.com/markets/kxmeasles
 ```
+
+## Scan du 20/12/2026 15:52
+
+```
+[ 92] 🚀 Envolée de cote · Kalshi · 20/12 15:52
+   The Comeback King Rotten Tomatoes score? — Above 55
+   17 % → 73 % en 24 h · volume 24 h 20,906 $
+   https://kalshi.com/markets/kxrt
+
+[ 53] 🚀 Envolée de cote · Kalshi · 20/12 15:52
+   Will chip export restrictions become U.S. law before Jan 1, 2027? — Before Jan 1, 2027
+   18 % → 42 % en 24 h · volume 24 h 11,547 $
+   https://kalshi.com/markets/kxchipexportlaw
+```
