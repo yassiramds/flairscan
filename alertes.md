@@ -3701,3 +3701,12 @@
    84 % → 100 % en 1 h · volume 24 h 70,305 $
    https://polymarket.com/event/which-characters-will-appear-in-avengers-doomsday
 ```
+
+## Scan du 20/12/2026 04:16
+
+```
+[ 43] 🚀 Envolée de cote · Polymarket · 20/12 04:16
+   Will "Avengers: Doomsday" Opening Weekend Box Office be between 340m and 360m?
+   33 % → 18 % en 1 h · volume 24 h 79,697 $
+   https://polymarket.com/event/avengers-doomsday-opening-weekend-box-office
+```
