@@ -3837,3 +3837,12 @@
    92 % → 22 % en 24 h · volume 24 h 7,382 $
    https://kalshi.com/markets/kxanthshare
 ```
+
+## Scan du 20/12/2026 14:22
+
+```
+[ 44] 🎯 Flux Kalshi · Kalshi · 20/12 14:21
+   Will there be more than 11000 measles cases in 2026?
+   6,866 $ échangés en 24 h sur « YES — Above 11000 » à 30 % — 72 % de tout le volume historique du marché [Science and Technology]
+   https://kalshi.com/markets/kxmeasles
+```
