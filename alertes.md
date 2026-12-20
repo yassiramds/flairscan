@@ -3631,3 +3631,22 @@
    49 % → 29 % en 24 h · volume 24 h 6,768 $
    https://kalshi.com/markets/kxalbumreleasedatefrank
 ```
+
+## Scan du 20/12/2026 02:15
+
+```
+[ 73] 🎯 Flux Kalshi · Kalshi · 20/12 02:15
+   Avengers: Doomsday Rotten Tomatoes score?
+   7,087 $ échangés en 24 h sur « YES — Above 43 » à 1 % — 47 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+
+[ 52] 🚀 Envolée de cote · Kalshi · 20/12 02:15
+   Dune: Part Three Rotten Tomatoes score? — Above 77
+   39 % → 16 % en 24 h · volume 24 h 23,418 $
+   https://kalshi.com/markets/kxrt
+
+[ 31] 🚀 Envolée de cote · Kalshi · 20/12 02:15
+   Google market share this week (OpenRouter) — Above 12.2%
+   64 % → 90 % en 24 h · volume 24 h 5,807 $
+   https://kalshi.com/markets/kxgoogshare
+```
