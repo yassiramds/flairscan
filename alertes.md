@@ -3810,3 +3810,12 @@
    Portefeuille life0hacker — créé il y a 377.0 j, 2 trades au total
    https://polymarket.com/market/will-china-invade-taiwan-by-december-31-2027
 ```
+
+## Scan du 20/12/2026 09:50
+
+```
+[100] 🚀 Envolée de cote · Kalshi · 20/12 09:50
+   Will legislation principally aimed at expediting forest-management projects to reduce wildfire risk on federal land, including through streamlined environmental review, limits on litigation, or designated fireshed management areas become law before Jan 1, 2027? — Fix Our Forests Act
+   8 % → 89 % en 24 h · volume 24 h 5,406 $
+   https://kalshi.com/markets/kxbills
+```
