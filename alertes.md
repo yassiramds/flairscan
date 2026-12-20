@@ -3673,3 +3673,12 @@
    27 % → 73 % en 24 h · volume 24 h 9,612 $
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 20/12/2026 03:46
+
+```
+[100] 🚀 Envolée de cote · Kalshi · 20/12 03:46
+   Will Birch and Swinnerton-Dyer be resolved before 2027? — Before 2027
+   6 % → 98 % en 24 h · volume 24 h 8,180 $
+   https://kalshi.com/markets/kxbirchswinn
+```
