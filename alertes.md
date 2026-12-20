@@ -3781,3 +3781,12 @@
    58 % → 84 % en 24 h · volume 24 h 120,832 $
    https://kalshi.com/markets/kxbills
 ```
+
+## Scan du 20/12/2026 07:49
+
+```
+[ 35] 🚀 Envolée de cote · Polymarket · 20/12 07:49
+   Will Avengers: Doomsday have the best domestic opening week in 2026?
+   57 % → 28 % en 24 h · volume 24 h 39,013 $
+   https://polymarket.com/event/which-movie-has-biggest-opening-week-in-2026
+```
