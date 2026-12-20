@@ -3875,3 +3875,17 @@
    Portefeuille Favorto — créé il y a 401.9 j, 9 trades au total
    https://polymarket.com/market/will-satoshi-move-any-bitcoin-by-december-31-2027
 ```
+
+## Scan du 20/12/2026 18:08
+
+```
+[ 50] 🚀 Envolée de cote · Kalshi · 20/12 18:08
+   Will there be more than 11000 measles cases in 2026? — Above 11000
+   38 % → 17 % en 24 h · volume 24 h 7,116 $
+   https://kalshi.com/markets/kxmeasles
+
+[ 40] 🚀 Envolée de cote · Kalshi · 20/12 18:08
+   Will at least 1 Democrat vote against Jeffries on the first Speaker ballot? — At least 1
+   57 % → 91 % en 24 h · volume 24 h 6,970 $
+   https://kalshi.com/markets/kxjeffriesdefect
+```
