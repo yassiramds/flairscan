@@ -4267,3 +4267,17 @@
    35 % → 54 % en 1 h · volume 24 h 98,883 $
    https://polymarket.com/event/will-variational-launch-a-token-in-2025
 ```
+
+## Scan du 21/12/2026 21:30
+
+```
+[ 51] 🚀 Envolée de cote · Kalshi · 21/12 21:30
+   Will Claude be the first to hit 1550 on Text Arena?
+   10 % → 32 % en 24 h · volume 24 h 5,390 $
+   https://kalshi.com/markets/kxmodelhigh
+
+[ 25] 🚀 Envolée de cote · Kalshi · 21/12 21:30
+   Werwulf Rotten Tomatoes score? — Above 65
+   79 % → 58 % en 24 h · volume 24 h 10,127 $
+   https://kalshi.com/markets/kxrt
+```
