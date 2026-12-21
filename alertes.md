@@ -4238,3 +4238,32 @@
    20 % → 40 % en 24 h · volume 24 h 43,736 $
    https://kalshi.com/markets/kxllm1
 ```
+
+## Scan du 21/12/2026 20:45
+
+```
+[ 50] 🚀 Envolée de cote · Polymarket · 21/12 20:44
+   Will Spider-Man die in Avengers: Doomsday?
+   22 % → 0 % en 1 h · volume 24 h 70,863 $
+   https://polymarket.com/event/who-will-die-in-avengers-doomsday-20260701214257877
+
+[ 49] 🚀 Envolée de cote · Kalshi · 21/12 20:44
+   Will Anthropic release Opus 5.6 before Dec 25, 2026? — Before Dec 25, 2026
+   58 % → 99 % en 24 h · volume 24 h 7,775 $
+   https://kalshi.com/markets/kxclaude
+
+[ 46] 🚀 Envolée de cote · Kalshi · 21/12 20:44
+   Which AI company will have the best coding model on Dec 31, 2026? — OpenAI
+   72 % → 33 % en 24 h · volume 24 h 7,285 $
+   https://kalshi.com/markets/kxcodingmodel
+
+[ 39] 🚀 Envolée de cote · Kalshi · 21/12 20:44
+   Which AI company will have the best coding model on Dec 31, 2026? — Anthropic
+   23 % → 56 % en 24 h · volume 24 h 12,674 $
+   https://kalshi.com/markets/kxcodingmodel
+
+[ 22] 🚀 Envolée de cote · Polymarket · 21/12 20:44
+   Will Variational launch a token by December 31, 2026?
+   35 % → 54 % en 1 h · volume 24 h 98,883 $
+   https://polymarket.com/event/will-variational-launch-a-token-in-2025
+```
