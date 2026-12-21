@@ -4118,3 +4118,17 @@
    48 % → 75 % en 24 h · volume 24 h 13,126 $
    https://kalshi.com/markets/kxengagementdunske
 ```
+
+## Scan du 21/12/2026 08:48
+
+```
+[ 58] 🚀 Envolée de cote · Polymarket · 21/12 08:48
+   Will the match end in a draw?
+   44 % → 16 % en 1 h · volume 24 h 51,731 $
+   https://polymarket.com/event/crint-aus-nzl-2026-12-16
+
+[ 43] 🚀 Envolée de cote · Polymarket · 21/12 08:48
+   Will Elon Musk post 40-64 tweets from December 19 to December 21, 2026?
+   22 % → 7 % en 1 h · volume 24 h 82,132 $
+   https://polymarket.com/event/elon-musk-of-tweets-december-19-december-21-2026
+```
