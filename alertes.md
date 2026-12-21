@@ -4299,3 +4299,17 @@
    49 % → 19 % en 24 h · volume 24 h 92,380 $
    https://polymarket.com/event/por-por-nac-2026-12-28-exact-score
 ```
+
+## Scan du 21/12/2026 23:01
+
+```
+[ 55] 🚀 Envolée de cote · Kalshi · 21/12 23:01
+   Narnia: The Magician's Nephew Rotten Tomatoes score? — Above 85
+   37 % → 12 % en 24 h · volume 24 h 8,321 $
+   https://kalshi.com/markets/kxrt
+
+[ 53] 🚀 Envolée de cote · Kalshi · 21/12 23:01
+   The Angry Birds Movie 3 Rotten Tomatoes score? — Above 45
+   30 % → 6 % en 24 h · volume 24 h 10,678 $
+   https://kalshi.com/markets/kxrt
+```
