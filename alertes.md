@@ -3940,3 +3940,27 @@
    21 % → 2 % en 1 h · volume 24 h 420,503 $
    https://polymarket.com/event/will-russia-announce-a-new-forced-mobilization-byptptpt
 ```
+
+## Scan du 21/12/2026 01:13
+
+```
+[ 79] 🚀 Envolée de cote · Polymarket · 21/12 01:13
+   Teyonah Parris as Monica Rambeau?
+   34 % → 100 % en 24 h · volume 24 h 245,963 $
+   https://polymarket.com/event/which-characters-will-appear-in-avengers-doomsday
+
+[ 56] 🚀 Envolée de cote · Polymarket · 21/12 01:13
+   Will Spider-Man: Brand New Day have the best domestic opening weekend in 2026?
+   33 % → 7 % en 24 h · volume 24 h 56,024 $
+   https://polymarket.com/event/which-movie-has-biggest-opening-weekend-in-2026
+
+[ 49] 🚀 Envolée de cote · Polymarket · 21/12 01:13
+   Will Russia announce a new forced mobilization by December 31, 2026?
+   22 % → 1 % en 1 h · volume 24 h 427,862 $
+   https://polymarket.com/event/will-russia-announce-a-new-forced-mobilization-byptptpt
+
+[ 30] 🚀 Envolée de cote · Polymarket · 21/12 01:13
+   Will Avengers: Doomsday have the best domestic opening weekend in 2026?
+   67 % → 92 % en 24 h · volume 24 h 116,550 $
+   https://polymarket.com/event/which-movie-has-biggest-opening-weekend-in-2026
+```
