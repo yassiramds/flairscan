@@ -4043,3 +4043,17 @@
    44 % → 66 % en 24 h · volume 24 h 24,733 $
    https://kalshi.com/markets/kxtopai
 ```
+
+## Scan du 21/12/2026 03:15
+
+```
+[ 77] 🚀 Envolée de cote · Kalshi · 21/12 03:15
+   Will the number of distinct days with a Getty Images editorial photo of Trump be exactly 5 between Dec 14, 2026 and Dec 20, 2026?
+   32 % → 97 % en 24 h · volume 24 h 5,744 $
+   https://kalshi.com/markets/kxtrumpphoto
+
+[ 56] 🚀 Envolée de cote · Kalshi · 21/12 03:15
+   Will legislation designated as, or substantively serving as, the National Defense Authorization Act for Fiscal Year 2027 by authorizing national defense programs or defense policy for that fiscal year become law before Jan 1, 2027? — Before Jan 1, 2027
+   28 % → 2 % en 24 h · volume 24 h 8,006 $
+   https://kalshi.com/markets/kxndaa
+```
