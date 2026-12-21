@@ -4104,3 +4104,17 @@
    Portefeuille eitanil — créé il y a 218.5 j, 8 trades au total
    https://polymarket.com/market/will-jon-ossoff-win-the-2028-us-presidential-election
 ```
+
+## Scan du 21/12/2026 08:33
+
+```
+[ 46] 🚀 Envolée de cote · Polymarket · 21/12 08:33
+   Will Elon Musk post 65-89 tweets from December 19 to December 21, 2026?
+   34 % → 73 % en 24 h · volume 24 h 34,937 $
+   https://polymarket.com/event/elon-musk-of-tweets-december-19-december-21-2026
+
+[ 32] 🚀 Envolée de cote · Kalshi · 21/12 08:33
+   Will Olivia Dunne and Paul Skenes be engaged in 2026? — Before 2027
+   48 % → 75 % en 24 h · volume 24 h 13,126 $
+   https://kalshi.com/markets/kxengagementdunske
+```
