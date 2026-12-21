@@ -4188,3 +4188,53 @@
    26 % → 6 % en 24 h · volume 24 h 14,863 $
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 21/12/2026 19:59
+
+```
+[100] 🚀 Envolée de cote · Kalshi · 21/12 19:59
+   Will Anthropic release Opus 5.6 before Dec 22, 2026? — Before Dec 22, 2026
+   15 % → 92 % en 24 h · volume 24 h 8,642 $
+   https://kalshi.com/markets/kxclaude
+
+[ 82] 🕵️ Wallet frais · Polymarket · 21/12 18:25
+   Will John McEntee win the 2028 Republican presidential nomination?
+   4,248 $ sur « Yes » à 6 % → gain potentiel 73,498 $ (2 ordre(s))
+   Portefeuille BasedHollander — créé il y a 866.4 j, 6 trades au total
+   https://polymarket.com/market/will-john-mcentee-win-the-2028-republican-presidential-nomination
+
+[ 81] 🚀 Envolée de cote · Polymarket · 21/12 19:59
+   Next Claude Opus (5.6+) released by December 21, 2026?
+   21 % → 88 % en 24 h · volume 24 h 56,501 $
+   https://polymarket.com/event/next-claude-opus-released-byptptpt-20260923144500000
+
+[ 75] 🎯 Flux Kalshi · Kalshi · 21/12 19:59
+   The Angry Birds Movie 3 Rotten Tomatoes score?
+   8,195 $ échangés en 24 h sur « YES — Above 60 » à 2 % — 54 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+
+[ 59] 🎯 Flux Kalshi · Kalshi · 21/12 19:59
+   Mr. Irrelevant Rotten Tomatoes score?
+   5,395 $ échangés en 24 h sur « YES — Above 85 » à 13 % — 61 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+
+[ 58] 🚀 Envolée de cote · Kalshi · 21/12 19:59
+   Will Anthropic release Sonnet 5.6 or higher before Jan 1, 2027? — Before Jan 1, 2027
+   46 % → 95 % en 24 h · volume 24 h 10,585 $
+   https://kalshi.com/markets/kxclaude
+
+[ 54] 🎯 Flux Kalshi · Kalshi · 21/12 19:59
+   Will legislation that subjects covered AI-chip exports to mandatory congressional review with a statutory blocking period become law before Jan 1, 2027?
+   20,739 $ échangés en 24 h sur « YES — AI-chip export licensing » à 33 % — 43 % de tout le volume historique du marché [Politics]
+   https://kalshi.com/markets/kxbills
+
+[ 42] 🚀 Envolée de cote · Kalshi · 21/12 19:59
+   Will Anthropic release Opus 5.6 before Jan 1, 2027? — Before Jan 1, 2027
+   62 % → 97 % en 24 h · volume 24 h 9,438 $
+   https://kalshi.com/markets/kxclaude
+
+[ 24] 🚀 Envolée de cote · Kalshi · 21/12 19:59
+   Best AI on Dec 31, 2026? — Claude
+   20 % → 40 % en 24 h · volume 24 h 43,736 $
+   https://kalshi.com/markets/kxllm1
+```
