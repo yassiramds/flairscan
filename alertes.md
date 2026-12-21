@@ -4281,3 +4281,12 @@
    79 % → 58 % en 24 h · volume 24 h 10,127 $
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 21/12/2026 22:16
+
+```
+[ 25] 🚀 Envolée de cote · Kalshi · 21/12 22:15
+   Will SpaceX launch another Starship before Dec 22, 2026? — Before Dec 22, 2026
+   78 % → 99 % en 24 h · volume 24 h 9,509 $
+   https://kalshi.com/markets/kxspacexstarship
+```
