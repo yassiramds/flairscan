@@ -4151,3 +4151,12 @@
    89 % → 37 % en 24 h · volume 24 h 18,597 $
    https://kalshi.com/markets/kx2028rrun
 ```
+
+## Scan du 21/12/2026 10:12
+
+```
+[ 25] 🚀 Envolée de cote · Polymarket · 21/12 10:12
+   Will the Fear & Greed Index be between 35 and 44 on December 18?
+   75 % → 96 % en 1 h · volume 24 h 39,459 $
+   https://polymarket.com/event/fear-greed-index-on-december-18-2026
+```
