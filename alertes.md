@@ -4290,3 +4290,12 @@
    78 % → 99 % en 24 h · volume 24 h 9,509 $
    https://kalshi.com/markets/kxspacexstarship
 ```
+
+## Scan du 21/12/2026 22:31
+
+```
+[ 61] 🚀 Envolée de cote · Polymarket · 21/12 22:31
+   Exact Score: Any Other Score?
+   49 % → 19 % en 24 h · volume 24 h 92,380 $
+   https://polymarket.com/event/por-por-nac-2026-12-28-exact-score
+```
