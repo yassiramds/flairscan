@@ -4057,3 +4057,17 @@
    28 % → 2 % en 24 h · volume 24 h 8,006 $
    https://kalshi.com/markets/kxndaa
 ```
+
+## Scan du 21/12/2026 04:46
+
+```
+[ 73] 🚀 Envolée de cote · Kalshi · 21/12 04:46
+   Will ChatGPT be the first to hit 1550 on Text Arena?
+   10 % → 50 % en 24 h · volume 24 h 5,639 $
+   https://kalshi.com/markets/kxmodelhigh
+
+[ 26] 🚀 Envolée de cote · Kalshi · 21/12 04:46
+   Avengers: Doomsday Rotten Tomatoes score? — Above 40
+   27 % → 49 % en 24 h · volume 24 h 92,179 $
+   https://kalshi.com/markets/kxrt
+```
