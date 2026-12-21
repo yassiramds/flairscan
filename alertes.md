@@ -4160,3 +4160,12 @@
    75 % → 96 % en 1 h · volume 24 h 39,459 $
    https://polymarket.com/event/fear-greed-index-on-december-18-2026
 ```
+
+## Scan du 21/12/2026 10:43
+
+```
+[ 69] 🎯 Flux Kalshi · Kalshi · 21/12 10:42
+   Dune: Part Three Rotten Tomatoes score?
+   5,324 $ échangés en 24 h sur « YES — Above 78 » à 1 % — 45 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+```
