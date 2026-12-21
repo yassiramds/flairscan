@@ -4094,3 +4094,13 @@
    6 % → 24 % en 1 h · volume 24 h 50,480 $
    https://polymarket.com/event/crint-aus-nzl-2026-12-16
 ```
+
+## Scan du 21/12/2026 07:32
+
+```
+[ 65] 🕵️ Wallet frais · Polymarket · 21/12 07:25
+   Will Jon Ossoff win the 2028 US Presidential Election?
+   3,000 $ sur « Yes » à 18 % → gain potentiel 16,235 $ (1 ordre(s))
+   Portefeuille eitanil — créé il y a 218.5 j, 8 trades au total
+   https://polymarket.com/market/will-jon-ossoff-win-the-2028-us-presidential-election
+```
