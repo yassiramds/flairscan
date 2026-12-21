@@ -4313,3 +4313,17 @@
    30 % → 6 % en 24 h · volume 24 h 10,678 $
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 21/12/2026 23:47
+
+```
+[ 37] 🚀 Envolée de cote · Polymarket · 21/12 23:46
+   Will Dejan Šoškić be the next Prime Minister of Serbia?
+   62 % → 93 % en 1 h · volume 24 h 76,685 $
+   https://polymarket.com/event/next-prime-minister-of-serbia-20260629223938642
+
+[ 32] 🚀 Envolée de cote · Kalshi · 21/12 23:46
+   Jumanji: Open World Rotten Tomatoes score? — Above 40
+   81 % → 54 % en 24 h · volume 24 h 9,479 $
+   https://kalshi.com/markets/kxrt
+```
