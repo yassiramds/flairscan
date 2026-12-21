@@ -3964,3 +3964,82 @@
    67 % → 92 % en 24 h · volume 24 h 116,550 $
    https://polymarket.com/event/which-movie-has-biggest-opening-weekend-in-2026
 ```
+
+## Scan du 21/12/2026 01:44
+
+```
+[100] 🚀 Envolée de cote · Kalshi · 21/12 01:44
+   Will Birch and Swinnerton-Dyer be resolved before 2027? — Before 2027
+   6 % → 98 % en 24 h · volume 24 h 20,639 $
+   https://kalshi.com/markets/kxbirchswinn
+
+[100] 🚀 Envolée de cote · Kalshi · 21/12 01:44
+   Will any AI lab solve a Millennium Prize Problem before 2027? — Before 2027
+   10 % → 92 % en 24 h · volume 24 h 52,257 $
+   https://kalshi.com/markets/kxaimillennium
+
+[ 91] 🚀 Envolée de cote · Kalshi · 21/12 01:44
+   The Comeback King Rotten Tomatoes score? — Above 55
+   18 % → 73 % en 24 h · volume 24 h 20,659 $
+   https://kalshi.com/markets/kxrt
+
+[ 65] 🚀 Envolée de cote · Kalshi · 21/12 01:44
+   Will chip export restrictions become U.S. law before Jan 1, 2027? — Before Jan 1, 2027
+   16 % → 50 % en 24 h · volume 24 h 14,776 $
+   https://kalshi.com/markets/kxchipexportlaw
+
+[ 64] 🚀 Envolée de cote · Kalshi · 21/12 01:44
+   Will legislation that requires location-verification security mechanisms on certain advanced chips before export become law before Jan 1, 2027? — Export-control chip security
+   10 % → 43 % en 24 h · volume 24 h 15,582 $
+   https://kalshi.com/markets/kxbills
+
+[ 57] 🚀 Envolée de cote · Kalshi · 21/12 01:44
+   Will legislation that subjects covered AI-chip exports to mandatory congressional review with a statutory blocking period become law before Jan 1, 2027? — AI-chip export licensing
+   5 % → 32 % en 24 h · volume 24 h 7,670 $
+   https://kalshi.com/markets/kxbills
+
+[ 51] 🚀 Envolée de cote · Kalshi · 21/12 01:44
+   Will SpaceX launch another Starship before Dec 21, 2026? — Before Dec 21, 2026
+   23 % → 1 % en 24 h · volume 24 h 6,229 $
+   https://kalshi.com/markets/kxspacexstarship
+
+[ 44] 🎯 Flux Kalshi · Kalshi · 21/12 01:44
+   Will there be more than 11000 measles cases in 2026?
+   6,584 $ échangés en 24 h sur « YES — Above 11000 » à 25 % — 42 % de tout le volume historique du marché [Science and Technology]
+   https://kalshi.com/markets/kxmeasles
+
+[ 43] 🚀 Envolée de cote · Kalshi · 21/12 01:44
+   OpenAI market share this week (OpenRouter) — Above 17.2%
+   63 % → 99 % en 24 h · volume 24 h 13,964 $
+   https://kalshi.com/markets/kxopenshare
+
+[ 42] 🎯 Flux Kalshi · Kalshi · 21/12 01:44
+   The Comeback King Rotten Tomatoes score?
+   5,028 $ échangés en 24 h sur « YES — Above 75 » à 31 % — 83 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+
+[ 39] 🚀 Envolée de cote · Kalshi · 21/12 01:44
+   Will at least 1 Democrat vote against Jeffries on the first Speaker ballot? — At least 1
+   57 % → 90 % en 24 h · volume 24 h 7,077 $
+   https://kalshi.com/markets/kxjeffriesdefect
+
+[ 38] 🚀 Envolée de cote · Kalshi · 21/12 01:44
+   Will legislation principally aimed at establishing a federal framework for college sports, including through NIL preemption, antitrust treatment of association rules, athlete-compensation standards, student-athlete protections, or employment-status rules become law before Jan 1, 2027? — Protect College Sports Act
+   60 % → 28 % en 24 h · volume 24 h 235,929 $
+   https://kalshi.com/markets/kxbills
+
+[ 35] 🚀 Envolée de cote · Kalshi · 21/12 01:44
+   Avengers: Doomsday Rotten Tomatoes score? — Above 39
+   66 % → 96 % en 24 h · volume 24 h 125,296 $
+   https://kalshi.com/markets/kxrt
+
+[ 31] 🚀 Envolée de cote · Kalshi · 21/12 01:44
+   Will the California High-Speed Rail Authority announce that permanent mainline track installation on the Central Valley high-speed rail guideway has physically begun (rail laid on the running alignment, not materials staging, railhead or yard trackwork, or a declared "track-laying phase") before Apr 1, 2027? — Before Apr 1, 2027
+   85 % → 59 % en 24 h · volume 24 h 14,192 $
+   https://kalshi.com/markets/kxcahsr
+
+[ 26] 🚀 Envolée de cote · Kalshi · 21/12 01:44
+   Will OpenAI have a top-ranked AI model before 2027?
+   44 % → 66 % en 24 h · volume 24 h 24,733 $
+   https://kalshi.com/markets/kxtopai
+```
