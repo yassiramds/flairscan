@@ -4132,3 +4132,22 @@
    22 % → 7 % en 1 h · volume 24 h 82,132 $
    https://polymarket.com/event/elon-musk-of-tweets-december-19-december-21-2026
 ```
+
+## Scan du 21/12/2026 09:57
+
+```
+[100] 🚀 Envolée de cote · Kalshi · 21/12 09:56
+   Will legislation principally aimed at expediting forest-management projects to reduce wildfire risk on federal land, including through streamlined environmental review, limits on litigation, or designated fireshed management areas become law before Jan 1, 2027? — Fix Our Forests Act
+   89 % → 1 % en 24 h · volume 24 h 11,640 $
+   https://kalshi.com/markets/kxbills
+
+[ 90] 🎯 Flux Kalshi · Kalshi · 21/12 09:56
+   Avengers: Doomsday Rotten Tomatoes score?
+   20,619 $ échangés en 24 h sur « YES — Above 41 » à 1 % — 41 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+
+[ 62] 🚀 Envolée de cote · Kalshi · 21/12 09:56
+   Who will run for the Republican presidential nomination in 2028? — John McEntee
+   89 % → 37 % en 24 h · volume 24 h 18,597 $
+   https://kalshi.com/markets/kx2028rrun
+```
