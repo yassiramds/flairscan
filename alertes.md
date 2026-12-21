@@ -4169,3 +4169,13 @@
    5,324 $ échangés en 24 h sur « YES — Above 78 » à 1 % — 45 % de tout le volume historique du marché [Entertainment]
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 21/12/2026 11:28
+
+```
+[ 54] 🕵️ Wallet frais · Polymarket · 21/12 11:14
+   Will Variational launch a token by December 31, 2026?
+   6,191 $ sur « Yes » à 34 % → gain potentiel 18,224 $ (1 ordre(s))
+   Portefeuille rowdyjaguar3699 — créé il y a 20.4 j, 12 trades au total
+   https://polymarket.com/market/will-variational-launch-a-token-by-december-31-2026-577-621
+```
