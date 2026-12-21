@@ -4179,3 +4179,12 @@
    Portefeuille rowdyjaguar3699 — créé il y a 20.4 j, 12 trades au total
    https://polymarket.com/market/will-variational-launch-a-token-by-december-31-2026-577-621
 ```
+
+## Scan du 21/12/2026 12:14
+
+```
+[ 49] 🚀 Envolée de cote · Kalshi · 21/12 12:13
+   Dune: Part Three Rotten Tomatoes score? — Above 77
+   26 % → 6 % en 24 h · volume 24 h 14,863 $
+   https://kalshi.com/markets/kxrt
+```
