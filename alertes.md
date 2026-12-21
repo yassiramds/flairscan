@@ -4080,3 +4080,17 @@
    14 % → 40 % en 1 h · volume 24 h 38,750 $
    https://polymarket.com/event/crint-aus-nzl-2026-12-16
 ```
+
+## Scan du 21/12/2026 07:17
+
+```
+[ 68] 🚀 Envolée de cote · Polymarket · 21/12 07:17
+   Will Elon Musk post 90-114 tweets from December 19 to December 21, 2026?
+   44 % → 8 % en 24 h · volume 24 h 34,448 $
+   https://polymarket.com/event/elon-musk-of-tweets-december-19-december-21-2026
+
+[ 47] 🚀 Envolée de cote · Polymarket · 21/12 07:17
+   Will New Zealand win?
+   6 % → 24 % en 1 h · volume 24 h 50,480 $
+   https://polymarket.com/event/crint-aus-nzl-2026-12-16
+```
