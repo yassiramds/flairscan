@@ -4071,3 +4071,12 @@
    27 % → 49 % en 24 h · volume 24 h 92,179 $
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 21/12/2026 06:17
+
+```
+[ 56] 🚀 Envolée de cote · Polymarket · 21/12 06:17
+   Will Australia win?
+   14 % → 40 % en 1 h · volume 24 h 38,750 $
+   https://polymarket.com/event/crint-aus-nzl-2026-12-16
+```
