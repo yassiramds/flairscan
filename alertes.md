@@ -4504,3 +4504,17 @@
    30 % → 60 % en 24 h · volume 24 h 50,669 $
    https://polymarket.com/event/elon-musk-of-tweets-december-15-december-22-2026
 ```
+
+## Scan du 22/12/2026 06:15
+
+```
+[ 32] 🚀 Envolée de cote · Kalshi · 22/12 06:14
+   Who will be named in Epstein documents released in 2026? — Alec Baldwin
+   34 % → 61 % en 24 h · volume 24 h 7,754 $
+   https://kalshi.com/markets/kxepsteinlist
+
+[ 28] 🚀 Envolée de cote · Kalshi · 22/12 06:14
+   Will Meta Platforms release Q4 FY2026 earnings the week ending Jan 29, 2027?
+   52 % → 76 % en 24 h · volume 24 h 6,065 $
+   https://kalshi.com/markets/kxmetaearn
+```
