@@ -4555,3 +4555,17 @@
    55 % → 34 % en 24 h · volume 24 h 8,875 $
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 22/12/2026 09:56
+
+```
+[ 46] 🎯 Flux Kalshi · Kalshi · 22/12 09:56
+   Will congressional chip export license review become law before Jan 1, 2027?
+   5,899 $ échangés en 24 h sur « YES — Before Jan 1, 2027 » à 23 % — 50 % de tout le volume historique du marché [Politics]
+   https://kalshi.com/markets/kxchipreviewlaw
+
+[ 37] 🚀 Envolée de cote · Kalshi · 22/12 09:56
+   Will Kelly Morrison be the Democratic nominee for the Senate in Minnesota?
+   50 % → 81 % en 24 h · volume 24 h 5,198 $
+   https://kalshi.com/markets/kxsenatenom
+```
