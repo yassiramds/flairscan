@@ -4670,3 +4670,17 @@
    62 % → 41 % en 24 h · volume 24 h 66,300 $
    https://kalshi.com/markets/kxroleinproductiondoomsday
 ```
+
+## Scan du 22/12/2026 19:35
+
+```
+[ 70] 🚀 Envolée de cote · Polymarket · 22/12 19:35
+   Will Elon Musk post 65-89 tweets from December 21 to December 23, 2026?
+   38 % → 0 % en 24 h · volume 24 h 47,155 $
+   https://polymarket.com/event/elon-musk-of-tweets-december-21-december-23-2026
+
+[ 56] 🚀 Envolée de cote · Polymarket · 22/12 19:35
+   Will Thinking Machines Lab be acquired or acquihired before 2028?
+   41 % → 14 % en 24 h · volume 24 h 247,865 $
+   https://polymarket.com/event/which-ai-labs-will-be-acquired-or-acquihired-before-2028
+```
