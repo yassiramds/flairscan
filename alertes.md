@@ -4601,3 +4601,42 @@
    58 % → 31 % en 24 h · volume 24 h 9,807 $
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 22/12/2026 17:49
+
+```
+[ 60] 🚀 Envolée de cote · Kalshi · 22/12 17:48
+   Will legislation that requires location-verification security mechanisms on certain advanced chips before export become law before Jan 1, 2027? — Export-control chip security
+   38 % → 9 % en 24 h · volume 24 h 10,428 $
+   https://kalshi.com/markets/kxbills
+
+[ 57] 🚀 Envolée de cote · Kalshi · 22/12 17:48
+   Mr. Irrelevant Rotten Tomatoes score? — Above 85
+   11 % → 38 % en 24 h · volume 24 h 9,666 $
+   https://kalshi.com/markets/kxrt
+
+[ 52] 🚀 Envolée de cote · Kalshi · 22/12 17:48
+   Will legislation that subjects covered AI-chip exports to mandatory congressional review with a statutory blocking period become law before Jan 1, 2027? — AI-chip export licensing
+   39 % → 16 % en 24 h · volume 24 h 16,780 $
+   https://kalshi.com/markets/kxbills
+
+[ 44] 🎯 Flux Kalshi · Kalshi · 22/12 17:48
+   Who will be named in Epstein documents released in 2026?
+   5,847 $ échangés en 24 h sur « YES — Alec Baldwin » à 24 % — 45 % de tout le volume historique du marché [Politics]
+   https://kalshi.com/markets/kxepsteinlist
+
+[ 34] 🚀 Envolée de cote · Kalshi · 22/12 17:48
+   Mr. Irrelevant Rotten Tomatoes score? — Above 80
+   43 % → 72 % en 24 h · volume 24 h 15,655 $
+   https://kalshi.com/markets/kxrt
+
+[ 30] 🚀 Envolée de cote · Kalshi · 22/12 17:48
+   Will legislation that mandates expanded adoption of ADS-B “Out” aircraft tracking technology become law before Jan 1, 2027? — ROTOR Act
+   86 % → 61 % en 24 h · volume 24 h 9,039 $
+   https://kalshi.com/markets/kxbills
+
+[ 26] 🚀 Envolée de cote · Kalshi · 22/12 17:48
+   Werwulf Rotten Tomatoes score? — Above 70
+   64 % → 42 % en 24 h · volume 24 h 11,601 $
+   https://kalshi.com/markets/kxrt
+```
