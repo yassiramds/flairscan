@@ -4480,3 +4480,12 @@
    34 % → 10 % en 24 h · volume 24 h 61,488 $
    https://polymarket.com/event/elon-musk-of-tweets-december-15-december-22-2026
 ```
+
+## Scan du 22/12/2026 05:29
+
+```
+[ 56] 🎯 Flux Kalshi · Kalshi · 22/12 05:29
+   Ice Age: Boiling Point Rotten Tomatoes score?
+   5,397 $ échangés en 24 h sur « YES — Above 45 » à 19 % — 82 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+```
