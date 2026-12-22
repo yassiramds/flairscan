@@ -4656,3 +4656,17 @@
    Portefeuille 0x249fb98f7073ffe0e8bace — créé il y a 1319.8 j, 0 trades au total
    https://polymarket.com/market/us-x-iran-effective-ceasefire-continues-through-december-31-20261130
 ```
+
+## Scan du 22/12/2026 19:20
+
+```
+[ 28] 🚀 Envolée de cote · Kalshi · 22/12 19:20
+   Mr. Irrelevant Rotten Tomatoes score? — Above 75
+   65 % → 89 % en 24 h · volume 24 h 14,486 $
+   https://kalshi.com/markets/kxrt
+
+[ 25] 🚀 Envolée de cote · Kalshi · 22/12 19:20
+   Will Teyonah Parris perform as Monica Rambeau in Avengers: Doomsday? — Teyonah Parris as Monica Rambeau?
+   62 % → 41 % en 24 h · volume 24 h 66,300 $
+   https://kalshi.com/markets/kxroleinproductiondoomsday
+```
