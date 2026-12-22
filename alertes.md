@@ -4433,3 +4433,17 @@
    Portefeuille 37x — créé il y a 357.4 j, 1 trades au total
    https://polymarket.com/market/will-jd-vance-win-the-2028-us-presidential-election
 ```
+
+## Scan du 22/12/2026 03:59
+
+```
+[ 59] 🎯 Flux Kalshi · Kalshi · 22/12 03:58
+   Who will run for the Democratic presidential nomination in 2028?
+   11,089 $ échangés en 24 h sur « YES — Abdul El-Sayed » à 18 % — 40 % de tout le volume historique du marché [Elections]
+   https://kalshi.com/markets/kx2028drun
+
+[ 33] 🚀 Envolée de cote · Kalshi · 22/12 03:58
+   Who will run for the Republican presidential nomination in 2028? — John McEntee
+   66 % → 94 % en 24 h · volume 24 h 18,859 $
+   https://kalshi.com/markets/kx2028rrun
+```
