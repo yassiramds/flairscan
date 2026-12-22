@@ -4341,3 +4341,52 @@
    51 % → 88 % en 24 h · volume 24 h 85,930 $
    https://polymarket.com/event/next-prime-minister-of-serbia-20260629223938642
 ```
+
+## Scan du 22/12/2026 01:18
+
+```
+[ 77] 🎯 Flux Kalshi · Kalshi · 22/12 01:17
+   The Angry Birds Movie 3 Rotten Tomatoes score?
+   8,574 $ échangés en 24 h sur « YES — Above 60 » à 1 % — 55 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+
+[ 69] 🚀 Envolée de cote · Kalshi · 22/12 01:17
+   Will Anthropic release Sonnet 5.6 or higher before Jan 1, 2027? — Before Jan 1, 2027
+   41 % → 99 % en 24 h · volume 24 h 11,363 $
+   https://kalshi.com/markets/kxclaude
+
+[ 57] 🎯 Flux Kalshi · Kalshi · 22/12 01:17
+   Mr. Irrelevant Rotten Tomatoes score?
+   7,063 $ échangés en 24 h sur « YES — Above 85 » à 18 % — 65 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+
+[ 57] 🚀 Envolée de cote · Kalshi · 22/12 01:17
+   The Angry Birds Movie 3 Rotten Tomatoes score? — Above 45
+   33 % → 6 % en 24 h · volume 24 h 16,394 $
+   https://kalshi.com/markets/kxrt
+
+[ 55] 🚀 Envolée de cote · Kalshi · 22/12 01:17
+   Narnia: The Magician's Nephew Rotten Tomatoes score? — Above 85
+   37 % → 12 % en 24 h · volume 24 h 8,321 $
+   https://kalshi.com/markets/kxrt
+
+[ 52] 🚀 Envolée de cote · Kalshi · 22/12 01:17
+   Which AI company will have the best coding model on Dec 31, 2026? — Anthropic
+   17 % → 40 % en 24 h · volume 24 h 14,244 $
+   https://kalshi.com/markets/kxcodingmodel
+
+[ 50] 🎯 Flux Kalshi · Kalshi · 22/12 01:17
+   Will legislation that subjects covered AI-chip exports to mandatory congressional review with a statutory blocking period become law before Jan 1, 2027?
+   17,920 $ échangés en 24 h sur « YES — AI-chip export licensing » à 33 % — 42 % de tout le volume historique du marché [Politics]
+   https://kalshi.com/markets/kxbills
+
+[ 31] 🚀 Envolée de cote · Kalshi · 22/12 01:17
+   Jumanji: Open World Rotten Tomatoes score? — Above 40
+   81 % → 55 % en 24 h · volume 24 h 9,529 $
+   https://kalshi.com/markets/kxrt
+
+[ 25] 🚀 Envolée de cote · Kalshi · 22/12 01:17
+   Who will run for the Republican presidential nomination in 2028? — Ron DeSantis
+   90 % → 69 % en 24 h · volume 24 h 8,148 $
+   https://kalshi.com/markets/kx2028rrun
+```
