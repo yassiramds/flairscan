@@ -4736,3 +4736,12 @@
    24 % → 2 % en 24 h · volume 24 h 6,289 $
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 22/12/2026 22:38
+
+```
+[ 71] 🚀 Envolée de cote · Polymarket · 22/12 22:38
+   Exact Score: Any Other Score?
+   49 % → 10 % en 24 h · volume 24 h 58,302 $
+   https://polymarket.com/event/por-ben-spo-2026-12-29-exact-score
+```
