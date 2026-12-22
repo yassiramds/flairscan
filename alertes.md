@@ -4640,3 +4640,19 @@
    64 % → 42 % en 24 h · volume 24 h 11,601 $
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 22/12/2026 19:05
+
+```
+[100] 🕵️ Wallet frais · Polymarket · 22/12 18:51
+   US x Iran effective ceasefire continues through December 25, 2026?
+   26,000 $ sur « No » à 13 % → gain potentiel 200,000 $ (1 ordre(s))
+   Portefeuille 0x249fb98f7073ffe0e8bace — créé il y a 1319.8 j, 0 trades au total
+   https://polymarket.com/market/us-x-iran-effective-ceasefire-continues-through-december-25-20261130
+
+[ 64] 🕵️ Wallet frais · Polymarket · 22/12 18:55
+   US x Iran effective ceasefire continues through December 31, 2026?
+   6,607 $ sur « No » à 26 % → gain potentiel 25,412 $ (1 ordre(s))
+   Portefeuille 0x249fb98f7073ffe0e8bace — créé il y a 1319.8 j, 0 trades au total
+   https://polymarket.com/market/us-x-iran-effective-ceasefire-continues-through-december-31-20261130
+```
