@@ -4698,3 +4698,18 @@
    54 % → 84 % en 24 h · volume 24 h 5,268 $
    https://kalshi.com/markets/kxearningsmentionpg
 ```
+
+## Scan du 22/12/2026 20:52
+
+```
+[ 73] 🕵️ Wallet frais · Polymarket · 22/12 20:44
+   Will there be no change in Fed interest rates after the January 2027 meeting?
+   4,945 $ sur « Yes » à 15 % → gain potentiel 32,964 $ (1 ordre(s))
+   Portefeuille Nhgjdh — créé il y a 45.2 j, 9 trades au total
+   https://polymarket.com/market/will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505
+
+[ 39] 🚀 Envolée de cote · Kalshi · 22/12 20:51
+   Will SpaceX chopsticks catch Flight 16 Starship upper stage before Jan 1, 2028? — Before Jan 1, 2028
+   66 % → 99 % en 24 h · volume 24 h 38,395 $
+   https://kalshi.com/markets/kxstarshipcatch
+```
