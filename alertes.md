@@ -4390,3 +4390,22 @@
    90 % → 69 % en 24 h · volume 24 h 8,148 $
    https://kalshi.com/markets/kx2028rrun
 ```
+
+## Scan du 22/12/2026 02:28
+
+```
+[ 52] 🚀 Envolée de cote · Kalshi · 22/12 02:27
+   Will Claude be the first to hit 1550 on Text Arena?
+   5 % → 28 % en 24 h · volume 24 h 5,812 $
+   https://kalshi.com/markets/kxmodelhigh
+
+[ 28] 🚀 Envolée de cote · Kalshi · 22/12 02:27
+   Will Olivia Dunne and Paul Skenes be engaged in 2026? — Before 2027
+   43 % → 67 % en 24 h · volume 24 h 29,555 $
+   https://kalshi.com/markets/kxengagementdunske
+
+[ 26] 🚀 Envolée de cote · Kalshi · 22/12 02:27
+   Robert Downey Jr. back as Iron Man by 2027? — By Jan 1, 2027
+   69 % → 47 % en 24 h · volume 24 h 6,139 $
+   https://kalshi.com/markets/kxironman
+```
