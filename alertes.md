@@ -4489,3 +4489,18 @@
    5,397 $ échangés en 24 h sur « YES — Above 45 » à 19 % — 82 % de tout le volume historique du marché [Entertainment]
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 22/12/2026 05:44
+
+```
+[ 74] 💰 Gros pari improbable · Polymarket · 22/12 05:33
+   Will there be no change in Fed interest rates after the January 2027 meeting?
+   30,000 $ sur « Yes » à 15 % → gain potentiel 200,000 $ (1 ordre(s))
+   Portefeuille tetrose — créé il y a 625.2 j, 737 trades au total
+   https://polymarket.com/market/will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505
+
+[ 35] 🚀 Envolée de cote · Polymarket · 22/12 05:44
+   Will Elon Musk post 320-339 tweets from December 15 to December 22, 2026?
+   30 % → 60 % en 24 h · volume 24 h 50,669 $
+   https://polymarket.com/event/elon-musk-of-tweets-december-15-december-22-2026
+```
