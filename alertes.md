@@ -4447,3 +4447,27 @@
    66 % → 94 % en 24 h · volume 24 h 18,859 $
    https://kalshi.com/markets/kx2028rrun
 ```
+
+## Scan du 22/12/2026 04:44
+
+```
+[ 81] 🚀 Envolée de cote · Kalshi · 22/12 04:44
+   Will Meta Platforms release Q4 FY2026 earnings the week ending Feb 5, 2027?
+   63 % → 16 % en 24 h · volume 24 h 5,478 $
+   https://kalshi.com/markets/kxmetaearn
+
+[ 31] 🚀 Envolée de cote · Kalshi · 22/12 04:44
+   Will ChatGPT be the first to hit 1550 on Text Arena?
+   50 % → 24 % en 24 h · volume 24 h 6,136 $
+   https://kalshi.com/markets/kxmodelhigh
+
+[ 25] 🚀 Envolée de cote · Kalshi · 22/12 04:44
+   Will chip export restrictions become U.S. law before Jan 1, 2027? — Before Jan 1, 2027
+   51 % → 30 % en 24 h · volume 24 h 16,336 $
+   https://kalshi.com/markets/kxchipexportlaw
+
+[ 25] 🚀 Envolée de cote · Kalshi · 22/12 04:44
+   Will congressional chip export license review become law before Jan 1, 2027? — Before Jan 1, 2027
+   45 % → 24 % en 24 h · volume 24 h 5,360 $
+   https://kalshi.com/markets/kxchipreviewlaw
+```
