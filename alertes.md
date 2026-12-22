@@ -4423,3 +4423,13 @@
    72 % → 51 % en 24 h · volume 24 h 30,261 $
    https://kalshi.com/markets/kxcodingmodel
 ```
+
+## Scan du 22/12/2026 03:43
+
+```
+[ 78] 🕵️ Wallet frais · Polymarket · 22/12 03:29
+   Will JD Vance win the 2028 US Presidential Election?
+   3,560 $ sur « Yes » à 8 % → gain potentiel 42,148 $ (1 ordre(s))
+   Portefeuille 37x — créé il y a 357.4 j, 1 trades au total
+   https://polymarket.com/market/will-jd-vance-win-the-2028-us-presidential-election
+```
