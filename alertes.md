@@ -4527,3 +4527,22 @@
    10 % → 36 % en 24 h · volume 24 h 48,557 $
    https://polymarket.com/event/elon-musk-of-tweets-december-15-december-22-2026
 ```
+
+## Scan du 22/12/2026 07:15
+
+```
+[ 35] 🚀 Envolée de cote · Polymarket · 22/12 07:15
+   Will Spider-Man: Brand New Day have the best domestic opening week in 2026?
+   68 % → 38 % en 24 h · volume 24 h 56,330 $
+   https://polymarket.com/event/which-movie-has-biggest-opening-week-in-2026
+
+[ 34] 🚀 Envolée de cote · Polymarket · 22/12 07:15
+   Will Avengers: Doomsday have the best domestic opening week in 2026?
+   33 % → 62 % en 24 h · volume 24 h 43,205 $
+   https://polymarket.com/event/which-movie-has-biggest-opening-week-in-2026
+
+[ 31] 🚀 Envolée de cote · Polymarket · 22/12 07:15
+   Will the Fear & Greed Index be between 35 and 44 on December 18?
+   74 % → 100 % en 24 h · volume 24 h 209,061 $
+   https://polymarket.com/event/fear-greed-index-on-december-18-2026
+```
