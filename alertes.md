@@ -4471,3 +4471,12 @@
    45 % → 24 % en 24 h · volume 24 h 5,360 $
    https://kalshi.com/markets/kxchipreviewlaw
 ```
+
+## Scan du 22/12/2026 05:14
+
+```
+[ 55] 🚀 Envolée de cote · Polymarket · 22/12 05:14
+   Will Elon Musk post 300-319 tweets from December 15 to December 22, 2026?
+   34 % → 10 % en 24 h · volume 24 h 61,488 $
+   https://polymarket.com/event/elon-musk-of-tweets-december-15-december-22-2026
+```
