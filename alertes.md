@@ -4546,3 +4546,12 @@
    74 % → 100 % en 24 h · volume 24 h 209,061 $
    https://polymarket.com/event/fear-greed-index-on-december-18-2026
 ```
+
+## Scan du 22/12/2026 07:46
+
+```
+[ 25] 🚀 Envolée de cote · Kalshi · 22/12 07:45
+   Werwulf Rotten Tomatoes score? — Above 72
+   55 % → 34 % en 24 h · volume 24 h 8,875 $
+   https://kalshi.com/markets/kxrt
+```
