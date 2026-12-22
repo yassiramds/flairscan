@@ -4754,3 +4754,17 @@
    68 % → 40 % en 24 h · volume 24 h 5,465 $
    https://kalshi.com/markets/kxepsteinlist
 ```
+
+## Scan du 23/12/2026 00:40
+
+```
+[ 33] 🚀 Envolée de cote · Polymarket · 23/12 00:40
+   Cloudflare warning revealed as an elliptic-curve weakness by March 31?
+   72 % → 100 % en 1 h · volume 24 h 102,283 $
+   https://polymarket.com/event/cloudflare-ceos-encryption-warning-what-was-found
+
+[ 25] 🚀 Envolée de cote · Kalshi · 23/12 00:40
+   Jumanji: Open World Rotten Tomatoes score? — Above 45
+   47 % → 68 % en 24 h · volume 24 h 20,362 $
+   https://kalshi.com/markets/kxrt
+```
