@@ -4583,3 +4583,12 @@
    40 % → 57 % en 1 h · volume 24 h 117,070 $
    https://polymarket.com/event/will-variational-launch-a-token-in-2025
 ```
+
+## Scan du 22/12/2026 12:58
+
+```
+[ 35] 🚀 Envolée de cote · Kalshi · 22/12 12:57
+   Will any AI lab solve a Millennium Prize Problem before 2027? — Before 2027
+   94 % → 64 % en 24 h · volume 24 h 70,034 $
+   https://kalshi.com/markets/kxaimillennium
+```
