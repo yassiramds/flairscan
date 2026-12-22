@@ -4409,3 +4409,17 @@
    69 % → 47 % en 24 h · volume 24 h 6,139 $
    https://kalshi.com/markets/kxironman
 ```
+
+## Scan du 22/12/2026 03:13
+
+```
+[ 59] 🚀 Envolée de cote · Polymarket · 22/12 03:13
+   Will the average Ornn B300 rental price in December 2026 be above $10.50?
+   48 % → 20 % en 24 h · volume 24 h 69,134 $
+   https://polymarket.com/event/b300-average-rental-price-in-december-2026
+
+[ 25] 🚀 Envolée de cote · Kalshi · 22/12 03:13
+   Which AI company will have the best coding model on Dec 31, 2026? — OpenAI
+   72 % → 51 % en 24 h · volume 24 h 30,261 $
+   https://kalshi.com/markets/kxcodingmodel
+```
