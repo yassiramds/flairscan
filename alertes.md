@@ -4684,3 +4684,17 @@
    41 % → 14 % en 24 h · volume 24 h 247,865 $
    https://polymarket.com/event/which-ai-labs-will-be-acquired-or-acquihired-before-2028
 ```
+
+## Scan du 22/12/2026 20:06
+
+```
+[ 57] 🚀 Envolée de cote · Kalshi · 22/12 20:06
+   Jumanji: Open World Rotten Tomatoes score? — Above 55
+   38 % → 11 % en 24 h · volume 24 h 5,850 $
+   https://kalshi.com/markets/kxrt
+
+[ 35] 🚀 Envolée de cote · Kalshi · 22/12 20:06
+   What will The Procter & Gamble Company say during their next earnings call? — Tariff
+   54 % → 84 % en 24 h · volume 24 h 5,268 $
+   https://kalshi.com/markets/kxearningsmentionpg
+```
