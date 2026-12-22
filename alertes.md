@@ -4327,3 +4327,17 @@
    81 % → 54 % en 24 h · volume 24 h 9,479 $
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 22/12/2026 01:02
+
+```
+[ 92] 🚀 Envolée de cote · Polymarket · 22/12 01:02
+   Will Spider-Man die in Avengers: Doomsday?
+   56 % → 0 % en 24 h · volume 24 h 93,952 $
+   https://polymarket.com/event/who-will-die-in-avengers-doomsday-20260701214257877
+
+[ 43] 🚀 Envolée de cote · Polymarket · 22/12 01:02
+   Will Dejan Šoškić be the next Prime Minister of Serbia?
+   51 % → 88 % en 24 h · volume 24 h 85,930 $
+   https://polymarket.com/event/next-prime-minister-of-serbia-20260629223938642
+```
