@@ -4745,3 +4745,12 @@
    49 % → 10 % en 24 h · volume 24 h 58,302 $
    https://polymarket.com/event/por-ben-spo-2026-12-29-exact-score
 ```
+
+## Scan du 22/12/2026 23:09
+
+```
+[ 33] 🚀 Envolée de cote · Kalshi · 22/12 23:08
+   Who will be named in Epstein documents released in 2026? — Rupert Murdoch
+   68 % → 40 % en 24 h · volume 24 h 5,465 $
+   https://kalshi.com/markets/kxepsteinlist
+```
