@@ -4722,3 +4722,17 @@
    1 % → 27 % en 24 h · volume 24 h 62,774 $
    https://polymarket.com/event/elon-musk-of-tweets-december-21-december-23-2026
 ```
+
+## Scan du 22/12/2026 22:23
+
+```
+[ 63] 🚀 Envolée de cote · Polymarket · 22/12 22:22
+   Will Elon Musk post 90-114 tweets from December 21 to December 23, 2026?
+   32 % → 0 % en 24 h · volume 24 h 59,184 $
+   https://polymarket.com/event/elon-musk-of-tweets-december-21-december-23-2026
+
+[ 51] 🚀 Envolée de cote · Kalshi · 22/12 22:22
+   Jumanji: Open World Rotten Tomatoes score? — Above 60
+   24 % → 2 % en 24 h · volume 24 h 6,289 $
+   https://kalshi.com/markets/kxrt
+```
