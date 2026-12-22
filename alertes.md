@@ -4569,3 +4569,17 @@
    50 % → 81 % en 24 h · volume 24 h 5,198 $
    https://kalshi.com/markets/kxsenatenom
 ```
+
+## Scan du 22/12/2026 11:27
+
+```
+[ 44] 🚀 Envolée de cote · Polymarket · 22/12 11:27
+   Exact Score: Any Other Score?
+   25 % → 9 % en 1 h · volume 24 h 52,792 $
+   https://polymarket.com/event/por-cas-fam-2026-12-29-exact-score
+
+[ 20] 🚀 Envolée de cote · Polymarket · 22/12 11:27
+   Will Variational launch a token by December 31, 2026?
+   40 % → 57 % en 1 h · volume 24 h 117,070 $
+   https://polymarket.com/event/will-variational-launch-a-token-in-2025
+```
