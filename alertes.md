@@ -4518,3 +4518,12 @@
    52 % → 76 % en 24 h · volume 24 h 6,065 $
    https://kalshi.com/markets/kxmetaearn
 ```
+
+## Scan du 22/12/2026 06:45
+
+```
+[ 56] 🚀 Envolée de cote · Polymarket · 22/12 06:45
+   Will Elon Musk post 340-359 tweets from December 15 to December 22, 2026?
+   10 % → 36 % en 24 h · volume 24 h 48,557 $
+   https://polymarket.com/event/elon-musk-of-tweets-december-15-december-22-2026
+```
