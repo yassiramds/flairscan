@@ -4787,3 +4787,62 @@
    28 % → 57 % en 24 h · volume 24 h 76,956 $
    https://polymarket.com/event/b300-average-rental-price-in-december-2026
 ```
+
+## Scan du 23/12/2026 01:26
+
+```
+[ 62] 🚀 Envolée de cote · Kalshi · 23/12 01:25
+   Mr. Irrelevant Rotten Tomatoes score? — Above 85
+   18 % → 49 % en 24 h · volume 24 h 6,656 $
+   https://kalshi.com/markets/kxrt
+
+[ 55] 🚀 Envolée de cote · Kalshi · 23/12 01:25
+   Will chip export restrictions become U.S. law before Jan 1, 2027? — Before Jan 1, 2027
+   44 % → 19 % en 24 h · volume 24 h 7,441 $
+   https://kalshi.com/markets/kxchipexportlaw
+
+[ 52] 🚀 Envolée de cote · Kalshi · 23/12 01:25
+   Which AI company will have the best coding model on Dec 31, 2026? — Anthropic
+   40 % → 17 % en 24 h · volume 24 h 14,891 $
+   https://kalshi.com/markets/kxcodingmodel
+
+[ 50] 🚀 Envolée de cote · Kalshi · 23/12 01:25
+   Jumanji: Open World Rotten Tomatoes score? — Above 55
+   29 % → 8 % en 24 h · volume 24 h 5,267 $
+   https://kalshi.com/markets/kxrt
+
+[ 50] 🚀 Envolée de cote · Kalshi · 23/12 01:25
+   Jumanji: Open World Rotten Tomatoes score? — Above 60
+   24 % → 3 % en 24 h · volume 24 h 5,273 $
+   https://kalshi.com/markets/kxrt
+
+[ 44] 🚀 Envolée de cote · Kalshi · 23/12 01:25
+   Jumanji: Open World Rotten Tomatoes score? — Above 40
+   55 % → 92 % en 24 h · volume 24 h 12,286 $
+   https://kalshi.com/markets/kxrt
+
+[ 33] 🚀 Envolée de cote · Kalshi · 23/12 01:25
+   Who will be named in Epstein documents released in 2026? — Rupert Murdoch
+   68 % → 40 % en 24 h · volume 24 h 5,488 $
+   https://kalshi.com/markets/kxepsteinlist
+
+[ 27] 🚀 Envolée de cote · Kalshi · 23/12 01:25
+   Which AI company will have the best coding model on Dec 31, 2026? — OpenAI
+   54 % → 77 % en 24 h · volume 24 h 18,843 $
+   https://kalshi.com/markets/kxcodingmodel
+
+[ 27] 🚀 Envolée de cote · Kalshi · 23/12 01:25
+   Mr. Irrelevant Rotten Tomatoes score? — Above 80
+   55 % → 78 % en 24 h · volume 24 h 12,806 $
+   https://kalshi.com/markets/kxrt
+
+[ 27] 🚀 Envolée de cote · Kalshi · 23/12 01:25
+   Jumanji: Open World Rotten Tomatoes score? — Above 45
+   41 % → 64 % en 24 h · volume 24 h 22,903 $
+   https://kalshi.com/markets/kxrt
+
+[ 25] 🚀 Envolée de cote · Kalshi · 23/12 01:25
+   Who will be named in Epstein documents released in 2026? — Alec Baldwin
+   68 % → 47 % en 24 h · volume 24 h 13,051 $
+   https://kalshi.com/markets/kxepsteinlist
+```
