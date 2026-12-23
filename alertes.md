@@ -4994,3 +4994,17 @@
    77 % → 98 % en 24 h · volume 24 h 39,026 $
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 23/12/2026 19:05
+
+```
+[100] 🚀 Envolée de cote · Kalshi · 23/12 19:05
+   Will the Protect College Sports Act become law before Dec 25, 2026? — Before Dec 25, 2026
+   88 % → 1 % en 24 h · volume 24 h 6,162 $
+   https://kalshi.com/markets/kxpcsalaw
+
+[ 25] 🚀 Envolée de cote · Kalshi · 23/12 19:05
+   Will legislation that mandates expanded adoption of ADS-B “Out” aircraft tracking technology become law before Jan 1, 2027? — ROTOR Act
+   64 % → 85 % en 24 h · volume 24 h 10,332 $
+   https://kalshi.com/markets/kxbills
+```
