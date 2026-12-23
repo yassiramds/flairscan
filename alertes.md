@@ -5022,3 +5022,22 @@
    37 % → 9 % en 24 h · volume 24 h 15,743 $
    https://kalshi.com/markets/kxtrumpadminleave
 ```
+
+## Scan du 23/12/2026 22:07
+
+```
+[ 77] 🎯 Flux Kalshi · Kalshi · 23/12 22:06
+   Werwulf Rotten Tomatoes score?
+   7,075 $ échangés en 24 h sur « YES — Above 82 » à 1 % — 68 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+
+[ 48] 🎯 Flux Kalshi · Kalshi · 23/12 22:06
+   Werwulf Rotten Tomatoes score?
+   9,435 $ échangés en 24 h sur « YES — Above 77 » à 28 % — 58 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+
+[ 27] 🚀 Envolée de cote · Kalshi · 23/12 22:06
+   Werwulf Rotten Tomatoes score? — Above 75
+   27 % → 50 % en 24 h · volume 24 h 42,149 $
+   https://kalshi.com/markets/kxrt
+```
