@@ -4975,3 +4975,22 @@
    35 % → 57 % en 24 h · volume 24 h 17,963 $
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 23/12/2026 18:20
+
+```
+[ 36] 🚀 Envolée de cote · Kalshi · 23/12 18:20
+   Will legislation that bars government agencies or private entities from using ADS-B aircraft-tracking data to identify aircraft for the purpose of obtaining revenue from the aircraft owner or operator without consent become law before Jan 1, 2027? — ADS-B revenue-use restriction
+   60 % → 90 % en 24 h · volume 24 h 5,108 $
+   https://kalshi.com/markets/kxbills
+
+[ 25] 🚀 Envolée de cote · Kalshi · 23/12 18:20
+   Robert Downey Jr. back as Iron Man by 2027? — By Jan 1, 2027
+   49 % → 28 % en 24 h · volume 24 h 5,828 $
+   https://kalshi.com/markets/kxironman
+
+[ 25] 🚀 Envolée de cote · Kalshi · 23/12 18:20
+   Werwulf Rotten Tomatoes score? — Above 60
+   77 % → 98 % en 24 h · volume 24 h 39,026 $
+   https://kalshi.com/markets/kxrt
+```
