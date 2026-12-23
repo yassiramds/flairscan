@@ -4933,3 +4933,12 @@
    48 % → 25 % en 24 h · volume 24 h 26,581 $
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 23/12/2026 14:51
+
+```
+[ 76] 🚀 Envolée de cote · Kalshi · 23/12 14:51
+   Will the President's approval rating be between 37.8 and 38.0 according to RealClearPolitics? — 37.8 to 38.0
+   18 % → 61 % en 24 h · volume 24 h 5,420 $
+   https://kalshi.com/markets/kxaprpotus
+```
