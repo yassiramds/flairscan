@@ -4768,3 +4768,22 @@
    47 % → 68 % en 24 h · volume 24 h 20,362 $
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 23/12/2026 01:10
+
+```
+[ 67] 🚀 Envolée de cote · Polymarket · 23/12 01:10
+   Will Elon Musk post 165-189 tweets from December 21 to December 23, 2026?
+   2 % → 38 % en 24 h · volume 24 h 65,778 $
+   https://polymarket.com/event/elon-musk-of-tweets-december-21-december-23-2026
+
+[ 38] 🚀 Envolée de cote · Polymarket · 23/12 01:10
+   Cloudflare warning revealed as an elliptic-curve weakness by March 31?
+   68 % → 100 % en 1 h · volume 24 h 115,612 $
+   https://polymarket.com/event/cloudflare-ceos-encryption-warning-what-was-found
+
+[ 34] 🚀 Envolée de cote · Polymarket · 23/12 01:10
+   Will the average Ornn B300 rental price in December 2026 be above $10.50?
+   28 % → 57 % en 24 h · volume 24 h 76,956 $
+   https://polymarket.com/event/b300-average-rental-price-in-december-2026
+```
