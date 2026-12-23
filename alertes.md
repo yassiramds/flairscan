@@ -4879,3 +4879,12 @@
    26 % → 0 % en 24 h · volume 24 h 67,193 $
    https://polymarket.com/event/elon-musk-of-tweets-december-21-december-23-2026
 ```
+
+## Scan du 23/12/2026 05:13
+
+```
+[ 64] 🚀 Envolée de cote · Polymarket · 23/12 05:13
+   Will Elon Musk post 140-164 tweets from December 21 to December 23, 2026?
+   9 % → 42 % en 24 h · volume 24 h 61,680 $
+   https://polymarket.com/event/elon-musk-of-tweets-december-21-december-23-2026
+```
