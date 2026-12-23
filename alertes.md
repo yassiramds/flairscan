@@ -4915,3 +4915,12 @@
    57 % → 31 % en 24 h · volume 24 h 191,757 $
    https://polymarket.com/event/will-variational-launch-a-token-in-2025
 ```
+
+## Scan du 23/12/2026 13:05
+
+```
+[ 53] 🚀 Envolée de cote · Polymarket · 23/12 13:05
+   Exact Score: Any Other Score?
+   24 % → 0 % en 1 h · volume 24 h 83,474 $
+   https://polymarket.com/event/por-est-alv-2026-12-30-exact-score
+```
