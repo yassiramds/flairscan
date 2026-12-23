@@ -4846,3 +4846,17 @@
    68 % → 47 % en 24 h · volume 24 h 13,051 $
    https://kalshi.com/markets/kxepsteinlist
 ```
+
+## Scan du 23/12/2026 02:11
+
+```
+[ 55] 🚀 Envolée de cote · Polymarket · 23/12 02:11
+   Will Spider-Man: Brand New Day have the best domestic opening week in 2026?
+   39 % → 14 % en 24 h · volume 24 h 94,091 $
+   https://polymarket.com/event/which-movie-has-biggest-opening-week-in-2026
+
+[ 28] 🚀 Envolée de cote · Kalshi · 23/12 02:11
+   Jumanji: Open World Rotten Tomatoes score? — Above 35
+   74 % → 98 % en 24 h · volume 24 h 8,509 $
+   https://kalshi.com/markets/kxrt
+```
