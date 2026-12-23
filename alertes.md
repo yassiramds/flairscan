@@ -4870,3 +4870,12 @@
    Portefeuille AtticusWilly. — créé il y a 169.1 j, 0 trades au total
    https://polymarket.com/market/will-john-mcentee-win-the-2028-republican-presidential-nomination
 ```
+
+## Scan du 23/12/2026 03:42
+
+```
+[ 56] 🚀 Envolée de cote · Polymarket · 23/12 03:42
+   Will Elon Musk post 115-139 tweets from December 21 to December 23, 2026?
+   26 % → 0 % en 24 h · volume 24 h 67,193 $
+   https://polymarket.com/event/elon-musk-of-tweets-december-21-december-23-2026
+```
