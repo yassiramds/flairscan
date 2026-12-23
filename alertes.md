@@ -4888,3 +4888,12 @@
    9 % → 42 % en 24 h · volume 24 h 61,680 $
    https://polymarket.com/event/elon-musk-of-tweets-december-21-december-23-2026
 ```
+
+## Scan du 23/12/2026 07:29
+
+```
+[ 38] 🚀 Envolée de cote · Polymarket · 23/12 07:29
+   Will Avengers: Doomsday have the best domestic opening week in 2026?
+   62 % → 94 % en 24 h · volume 24 h 48,751 $
+   https://polymarket.com/event/which-movie-has-biggest-opening-week-in-2026
+```
