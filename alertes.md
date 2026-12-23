@@ -4924,3 +4924,12 @@
    24 % → 0 % en 1 h · volume 24 h 83,474 $
    https://polymarket.com/event/por-est-alv-2026-12-30-exact-score
 ```
+
+## Scan du 23/12/2026 14:06
+
+```
+[ 27] 🚀 Envolée de cote · Kalshi · 23/12 14:05
+   Jumanji: Open World Rotten Tomatoes score? — Above 50
+   48 % → 25 % en 24 h · volume 24 h 26,581 $
+   https://kalshi.com/markets/kxrt
+```
