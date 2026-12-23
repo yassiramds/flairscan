@@ -5008,3 +5008,17 @@
    64 % → 85 % en 24 h · volume 24 h 10,332 $
    https://kalshi.com/markets/kxbills
 ```
+
+## Scan du 23/12/2026 19:50
+
+```
+[ 81] 🚀 Envolée de cote · Kalshi · 23/12 19:50
+   Will OpenAI release Sol 6.3 or greater before Dec 31, 2026? — Before Dec 31, 2026
+   15 % → 62 % en 24 h · volume 24 h 5,303 $
+   https://kalshi.com/markets/kxgpt
+
+[ 58] 🚀 Envolée de cote · Kalshi · 23/12 19:50
+   Will Steven Cheung be out as White House Communications Director before 2027?
+   37 % → 9 % en 24 h · volume 24 h 15,743 $
+   https://kalshi.com/markets/kxtrumpadminleave
+```
