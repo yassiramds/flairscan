@@ -4951,3 +4951,27 @@
    24 % → 44 % en 24 h · volume 24 h 13,494 $
    https://kalshi.com/markets/kxroleinproductiondoomsday
 ```
+
+## Scan du 23/12/2026 16:22
+
+```
+[ 32] 🚀 Envolée de cote · Kalshi · 23/12 16:22
+   Werwulf Rotten Tomatoes score? — Above 70
+   44 % → 71 % en 24 h · volume 24 h 14,585 $
+   https://kalshi.com/markets/kxrt
+
+[ 28] 🚀 Envolée de cote · Kalshi · 23/12 16:22
+   Werwulf Rotten Tomatoes score? — Above 65
+   65 % → 89 % en 24 h · volume 24 h 22,420 $
+   https://kalshi.com/markets/kxrt
+
+[ 27] 🚀 Envolée de cote · Kalshi · 23/12 16:22
+   OpenAI market share this week (OpenRouter) — Above 15.9%
+   69 % → 92 % en 24 h · volume 24 h 5,821 $
+   https://kalshi.com/markets/kxopenshare
+
+[ 26] 🚀 Envolée de cote · Kalshi · 23/12 16:22
+   Werwulf Rotten Tomatoes score? — Above 72
+   35 % → 57 % en 24 h · volume 24 h 17,963 $
+   https://kalshi.com/markets/kxrt
+```
