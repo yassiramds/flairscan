@@ -4906,3 +4906,12 @@
    48 % → 69 % en 24 h · volume 24 h 31,483 $
    https://kalshi.com/markets/kxengagementdunske
 ```
+
+## Scan du 23/12/2026 11:04
+
+```
+[ 31] 🚀 Envolée de cote · Polymarket · 23/12 11:03
+   Will Variational launch a token by December 31, 2026?
+   57 % → 31 % en 24 h · volume 24 h 191,757 $
+   https://polymarket.com/event/will-variational-launch-a-token-in-2025
+```
