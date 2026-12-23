@@ -5041,3 +5041,12 @@
    27 % → 50 % en 24 h · volume 24 h 42,149 $
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 23/12/2026 22:52
+
+```
+[ 69] 🎯 Flux Kalshi · Kalshi · 23/12 22:52
+   Werwulf Rotten Tomatoes score?
+   11,088 $ échangés en 24 h sur « YES — Above 80 » à 9 % — 40 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+```
