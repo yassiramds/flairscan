@@ -4897,3 +4897,12 @@
    62 % → 94 % en 24 h · volume 24 h 48,751 $
    https://polymarket.com/event/which-movie-has-biggest-opening-week-in-2026
 ```
+
+## Scan du 23/12/2026 09:45
+
+```
+[ 25] 🚀 Envolée de cote · Kalshi · 23/12 09:45
+   Will Olivia Dunne and Paul Skenes be engaged in 2026? — Before 2027
+   48 % → 69 % en 24 h · volume 24 h 31,483 $
+   https://kalshi.com/markets/kxengagementdunske
+```
