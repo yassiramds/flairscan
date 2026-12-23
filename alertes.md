@@ -4860,3 +4860,13 @@
    74 % → 98 % en 24 h · volume 24 h 8,509 $
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 23/12/2026 02:26
+
+```
+[ 75] 🕵️ Wallet frais · Polymarket · 23/12 02:14
+   Will John McEntee win the 2028 Republican presidential nomination?
+   3,000 $ sur « Yes » à 10 % → gain potentiel 31,201 $ (1 ordre(s))
+   Portefeuille AtticusWilly. — créé il y a 169.1 j, 0 trades au total
+   https://polymarket.com/market/will-john-mcentee-win-the-2028-republican-presidential-nomination
+```
