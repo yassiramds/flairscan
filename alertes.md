@@ -5311,3 +5311,12 @@
    70 % → 93 % en 24 h · volume 24 h 6,605 $
    https://kalshi.com/markets/kxgoogshare
 ```
+
+## Scan du 24/12/2026 22:03
+
+```
+[ 55] 🚀 Envolée de cote · Polymarket · 24/12 22:03
+   Will Doumbe win by KO/TKO/DQ?
+   40 % → 14 % en 24 h · volume 24 h 140,946 $
+   https://polymarket.com/event/boxing-paul-doumbe-2026-12-24
+```
