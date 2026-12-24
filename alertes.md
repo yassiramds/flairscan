@@ -5171,3 +5171,12 @@
    60 % → 20 % en 24 h · volume 24 h 43,649 $
    https://polymarket.com/event/b300-average-rental-price-in-december-2026
 ```
+
+## Scan du 24/12/2026 05:46
+
+```
+[ 28] 🚀 Envolée de cote · Kalshi · 24/12 05:46
+   The Comeback King Rotten Tomatoes score? — Above 55
+   68 % → 44 % en 24 h · volume 24 h 24,646 $
+   https://kalshi.com/markets/kxrt
+```
