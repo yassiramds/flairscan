@@ -5235,3 +5235,22 @@
    71 % → 0 % en 24 h · volume 24 h 6,267 $
    https://kalshi.com/markets/kxchipbilloutcome
 ```
+
+## Scan du 24/12/2026 19:02
+
+```
+[ 97] 🚀 Envolée de cote · Polymarket · 24/12 19:02
+   Will Trump veto the chip export bill?
+   72 % → 12 % en 1 h · volume 24 h 45,818 $
+   https://polymarket.com/event/will-trump-veto-the-chip-export-bill
+
+[ 33] 🚀 Envolée de cote · Polymarket · 24/12 19:02
+   Will Tesla sell a Cybercab for 30k or less in 2026?
+   72 % → 100 % en 1 h · volume 24 h 128,697 $
+   https://polymarket.com/event/will-tesla-sell-a-cybercab-for-30k-or-less-in-2026
+
+[ 18] 🚀 Envolée de cote · Polymarket · 24/12 19:02
+   Will "Avengers: Doomsday" gross at least $130M on its 2nd weekend?
+   68 % → 52 % en 1 h · volume 24 h 50,078 $
+   https://polymarket.com/event/avengers-doomsday-2nd-weekend-box-office
+```
