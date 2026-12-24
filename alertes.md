@@ -5198,3 +5198,17 @@
    68 % → 47 % en 24 h · volume 24 h 10,635 $
    https://kalshi.com/markets/kxengagementdunske
 ```
+
+## Scan du 24/12/2026 13:12
+
+```
+[ 55] 🎯 Flux Kalshi · Kalshi · 24/12 13:11
+   The Beekeeper 2 Rotten Tomatoes score?
+   5,325 $ échangés en 24 h sur « YES — Above 75 » à 20 % — 83 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+
+[ 26] 🚀 Envolée de cote · Kalshi · 24/12 13:11
+   Mr. Irrelevant Rotten Tomatoes score? — Above 85
+   47 % → 69 % en 24 h · volume 24 h 5,852 $
+   https://kalshi.com/markets/kxrt
+```
