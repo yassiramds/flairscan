@@ -5320,3 +5320,12 @@
    40 % → 14 % en 24 h · volume 24 h 140,946 $
    https://polymarket.com/event/boxing-paul-doumbe-2026-12-24
 ```
+
+## Scan du 24/12/2026 22:33
+
+```
+[ 73] 🚀 Envolée de cote · Kalshi · 24/12 22:33
+   Will the President's approval rating be between 37.5 and 37.7 according to RealClearPolitics? — 37.5 to 37.7
+   28 % → 89 % en 24 h · volume 24 h 17,161 $
+   https://kalshi.com/markets/kxaprpotus
+```
