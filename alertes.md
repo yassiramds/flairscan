@@ -5366,3 +5366,18 @@
    9 % → 25 % en 1 h · volume 24 h 166,273 $
    https://polymarket.com/event/boxing-paul-doumbe-2026-12-24
 ```
+
+## Scan du 24/12/2026 23:49
+
+```
+[ 79] 🚀 Envolée de cote · Polymarket · 24/12 23:49
+   Will Jake Paul win by decision?
+   46 % → 0 % en 1 h · volume 24 h 57,562 $
+   https://polymarket.com/event/boxing-paul-doumbe-2026-12-24
+
+[ 64] 🕵️ Wallet frais · Polymarket · 24/12 23:42
+   Variational FDV above $100M one day after launch?
+   7,392 $ sur « No » à 27 % → gain potentiel 27,253 $ (4 ordre(s))
+   Portefeuille HelloDearStalkerMAX777lo — créé il y a 17.2 j, 1 trades au total
+   https://polymarket.com/market/variational-fdv-above-100m-one-day-after-launch-519
+```
