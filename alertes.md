@@ -5148,3 +5148,17 @@
    50 % → 34 % en 1 h · volume 24 h 389,695 $
    https://polymarket.com/event/will-variational-launch-a-token-in-2025
 ```
+
+## Scan du 24/12/2026 05:00
+
+```
+[ 50] 🚀 Envolée de cote · Kalshi · 24/12 05:00
+   Werwulf Rotten Tomatoes score? — Above 80
+   13 % → 34 % en 24 h · volume 24 h 31,081 $
+   https://kalshi.com/markets/kxrt
+
+[ 42] 🎯 Flux Kalshi · Kalshi · 24/12 05:00
+   The Beekeeper 2 Rotten Tomatoes score?
+   5,122 $ échangés en 24 h sur « YES — Above 70 » à 27 % — 58 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+```
