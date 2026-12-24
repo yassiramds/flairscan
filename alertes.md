@@ -5134,3 +5134,17 @@
    69 % → 90 % en 24 h · volume 24 h 10,742 $
    https://kalshi.com/markets/kxopenshare
 ```
+
+## Scan du 24/12/2026 01:59
+
+```
+[ 39] 🚀 Envolée de cote · Kalshi · 24/12 01:59
+   Will legislation that bars government agencies or private entities from using ADS-B aircraft-tracking data to identify aircraft for the purpose of obtaining revenue from the aircraft owner or operator without consent become law before Jan 1, 2027? — ADS-B revenue-use restriction
+   53 % → 86 % en 24 h · volume 24 h 5,032 $
+   https://kalshi.com/markets/kxbills
+
+[ 19] 🚀 Envolée de cote · Polymarket · 24/12 01:59
+   Will Variational launch a token by December 31, 2026?
+   50 % → 34 % en 1 h · volume 24 h 389,695 $
+   https://polymarket.com/event/will-variational-launch-a-token-in-2025
+```
