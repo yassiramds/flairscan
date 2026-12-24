@@ -5212,3 +5212,12 @@
    47 % → 69 % en 24 h · volume 24 h 5,852 $
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 24/12/2026 16:15
+
+```
+[ 49] 🚀 Envolée de cote · Kalshi · 24/12 16:14
+   Will Mark Ruffalo perform as Hulk in Avengers: Doomsday? — Mark Ruffalo as Hulk?
+   39 % → 19 % en 24 h · volume 24 h 9,864 $
+   https://kalshi.com/markets/kxroleinproductiondoomsday
+```
