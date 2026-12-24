@@ -5050,3 +5050,87 @@
    11,088 $ échangés en 24 h sur « YES — Above 80 » à 9 % — 40 % de tout le volume historique du marché [Entertainment]
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 24/12/2026 01:14
+
+```
+[ 76] 🚀 Envolée de cote · Kalshi · 24/12 01:13
+   How many launches will SpaceX have in 2026? — Above 142
+   60 % → 17 % en 24 h · volume 24 h 11,107 $
+   https://kalshi.com/markets/kxspacexcount
+
+[ 72] 🎯 Flux Kalshi · Kalshi · 24/12 01:13
+   Werwulf Rotten Tomatoes score?
+   5,319 $ échangés en 24 h sur « YES — Above 82 » à 3 % — 68 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+
+[ 71] 🎯 Flux Kalshi · Kalshi · 24/12 01:13
+   Werwulf Rotten Tomatoes score?
+   11,652 $ échangés en 24 h sur « YES — Above 80 » à 8 % — 41 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+
+[ 66] 🚀 Envolée de cote · Kalshi · 24/12 01:13
+   Werwulf Rotten Tomatoes score? — Above 72
+   35 % → 90 % en 24 h · volume 24 h 62,815 $
+   https://kalshi.com/markets/kxrt
+
+[ 66] 🚀 Envolée de cote · Kalshi · 24/12 01:13
+   Will there be at least 4 presidential actions in the week of Dec 20, 2026? — At least 4
+   37 % → 92 % en 24 h · volume 24 h 16,018 $
+   https://kalshi.com/markets/kxtrumpact
+
+[ 64] 🚀 Envolée de cote · Kalshi · 24/12 01:13
+   Werwulf Rotten Tomatoes score? — Above 70
+   41 % → 95 % en 24 h · volume 24 h 75,608 $
+   https://kalshi.com/markets/kxrt
+
+[ 61] 🚀 Envolée de cote · Polymarket · 24/12 01:13
+   Exact Score: Any Other Score?
+   31 % → 0 % en 24 h · volume 24 h 83,474 $
+   https://polymarket.com/event/por-est-alv-2026-12-30-exact-score
+
+[ 55] 🚀 Envolée de cote · Kalshi · 24/12 01:13
+   Werwulf Rotten Tomatoes score? — Above 77
+   18 % → 43 % en 24 h · volume 24 h 19,593 $
+   https://kalshi.com/markets/kxrt
+
+[ 50] 🚀 Envolée de cote · Kalshi · 24/12 01:13
+   Werwulf Rotten Tomatoes score? — Above 75
+   27 % → 69 % en 24 h · volume 24 h 63,853 $
+   https://kalshi.com/markets/kxrt
+
+[ 46] 🚀 Envolée de cote · Kalshi · 24/12 01:13
+   Will there be at least 3 presidential actions in the week of Dec 20, 2026? — At least 3
+   56 % → 95 % en 24 h · volume 24 h 12,721 $
+   https://kalshi.com/markets/kxtrumpact
+
+[ 45] 🚀 Envolée de cote · Kalshi · 24/12 01:13
+   Will the President sign at least 1 Executive Order between Dec 20, 2026 and Dec 26, 2026? — At least 1
+   61 % → 99 % en 24 h · volume 24 h 6,589 $
+   https://kalshi.com/markets/kxeoweek
+
+[ 43] 🚀 Envolée de cote · Kalshi · 24/12 01:13
+   Werwulf Rotten Tomatoes score? — Above 65
+   63 % → 99 % en 24 h · volume 24 h 66,057 $
+   https://kalshi.com/markets/kxrt
+
+[ 31] 🚀 Envolée de cote · Kalshi · 24/12 01:13
+   Jumanji: Open World Rotten Tomatoes score? — Above 45
+   63 % → 37 % en 24 h · volume 24 h 10,780 $
+   https://kalshi.com/markets/kxrt
+
+[ 26] 🚀 Envolée de cote · Kalshi · 24/12 01:13
+   Will legislation that mandates expanded adoption of ADS-B “Out” aircraft tracking technology become law before Jan 1, 2027? — ROTOR Act
+   61 % → 83 % en 24 h · volume 24 h 9,318 $
+   https://kalshi.com/markets/kxbills
+
+[ 26] 🚀 Envolée de cote · Kalshi · 24/12 01:13
+   Werwulf Rotten Tomatoes score? — Above 60
+   77 % → 99 % en 24 h · volume 24 h 43,426 $
+   https://kalshi.com/markets/kxrt
+
+[ 25] 🚀 Envolée de cote · Kalshi · 24/12 01:13
+   OpenAI market share this week (OpenRouter) — Above 15.9%
+   69 % → 90 % en 24 h · volume 24 h 10,742 $
+   https://kalshi.com/markets/kxopenshare
+```
