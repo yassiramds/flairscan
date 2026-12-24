@@ -5254,3 +5254,27 @@
    68 % → 52 % en 1 h · volume 24 h 50,078 $
    https://polymarket.com/event/avengers-doomsday-2nd-weekend-box-office
 ```
+
+## Scan du 24/12/2026 19:32
+
+```
+[100] 🚀 Envolée de cote · Kalshi · 24/12 19:32
+   Will there be at least 5 presidential actions in the week of Dec 20, 2026? — At least 5
+   14 % → 86 % en 24 h · volume 24 h 7,739 $
+   https://kalshi.com/markets/kxtrumpact
+
+[ 88] 🚀 Envolée de cote · Kalshi · 24/12 19:32
+   Will legislation that subjects covered AI-chip exports to mandatory congressional review with a statutory blocking period become law before Jan 1, 2027? — AI-chip export licensing
+   10 % → 62 % en 24 h · volume 24 h 10,858 $
+   https://kalshi.com/markets/kxbills
+
+[ 82] 🚀 Envolée de cote · Kalshi · 24/12 19:32
+   Will it be reported by any of the Source Agencies that Donald Trump signs the Export Controls Modernization Act of 2026 into law before Feb 1, 2027? — Signed
+   25 % → 94 % en 24 h · volume 24 h 14,515 $
+   https://kalshi.com/markets/kxchipbilloutcome
+
+[ 80] 🚀 Envolée de cote · Kalshi · 24/12 19:32
+   Will legislation that requires location-verification security mechanisms on certain advanced chips before export become law before Jan 1, 2027? — Export-control chip security
+   7 % → 53 % en 24 h · volume 24 h 14,369 $
+   https://kalshi.com/markets/kxbills
+```
