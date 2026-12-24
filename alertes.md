@@ -5278,3 +5278,22 @@
    7 % → 53 % en 24 h · volume 24 h 14,369 $
    https://kalshi.com/markets/kxbills
 ```
+
+## Scan du 24/12/2026 20:17
+
+```
+[100] 🚀 Envolée de cote · Kalshi · 24/12 20:17
+   Will congressional chip export license review become law before Jan 1, 2027? — Before Jan 1, 2027
+   9 % → 83 % en 24 h · volume 24 h 6,095 $
+   https://kalshi.com/markets/kxchipreviewlaw
+
+[ 43] 🚀 Envolée de cote · Kalshi · 24/12 20:17
+   Will the MATCH Act become law before Jan 3, 2027? — Yes
+   45 % → 81 % en 24 h · volume 24 h 12,014 $
+   https://kalshi.com/markets/kxmatchact
+
+[ 35] 🚀 Envolée de cote · Kalshi · 24/12 20:17
+   How many launches will SpaceX have in 2026? — Above 141
+   96 % → 66 % en 24 h · volume 24 h 5,167 $
+   https://kalshi.com/markets/kxspacexcount
+```
