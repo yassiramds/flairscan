@@ -5162,3 +5162,12 @@
    5,122 $ échangés en 24 h sur « YES — Above 70 » à 27 % — 58 % de tout le volume historique du marché [Entertainment]
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 24/12/2026 05:15
+
+```
+[ 47] 🚀 Envolée de cote · Polymarket · 24/12 05:15
+   Will the average Ornn B300 rental price in December 2026 be above $10.50?
+   60 % → 20 % en 24 h · volume 24 h 43,649 $
+   https://polymarket.com/event/b300-average-rental-price-in-december-2026
+```
