@@ -5352,3 +5352,17 @@
    92 % → 72 % en 24 h · volume 24 h 11,069 $
    https://kalshi.com/markets/kxanthshare
 ```
+
+## Scan du 24/12/2026 23:34
+
+```
+[ 45] 🚀 Envolée de cote · Polymarket · 24/12 23:34
+   Will Paul win by KO/TKO/DQ?
+   30 % → 12 % en 1 h · volume 24 h 69,792 $
+   https://polymarket.com/event/boxing-paul-doumbe-2026-12-24
+
+[ 44] 🚀 Envolée de cote · Polymarket · 24/12 23:34
+   Will Cedric Doumbe win by decision?
+   9 % → 25 % en 1 h · volume 24 h 166,273 $
+   https://polymarket.com/event/boxing-paul-doumbe-2026-12-24
+```
