@@ -5338,3 +5338,17 @@
    22 % → 6 % en 1 h · volume 24 h 60,997 $
    https://polymarket.com/event/elon-musk-of-tweets-december-18-december-25-2026
 ```
+
+## Scan du 24/12/2026 23:19
+
+```
+[ 37] 🚀 Envolée de cote · Kalshi · 24/12 23:19
+   Slayground Rotten Tomatoes score? — Above 45
+   67 % → 98 % en 24 h · volume 24 h 6,934 $
+   https://kalshi.com/markets/kxrt
+
+[ 24] 🚀 Envolée de cote · Kalshi · 24/12 23:19
+   Anthropic market share this week (OpenRouter) — Above 5.6%
+   92 % → 72 % en 24 h · volume 24 h 11,069 $
+   https://kalshi.com/markets/kxanthshare
+```
