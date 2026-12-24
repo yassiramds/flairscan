@@ -5221,3 +5221,17 @@
    39 % → 19 % en 24 h · volume 24 h 9,864 $
    https://kalshi.com/markets/kxroleinproductiondoomsday
 ```
+
+## Scan du 24/12/2026 18:47
+
+```
+[100] 🚀 Envolée de cote · Kalshi · 24/12 18:46
+   Will chip export restrictions become U.S. law before Jan 1, 2027? — Before Jan 1, 2027
+   10 % → 78 % en 24 h · volume 24 h 10,892 $
+   https://kalshi.com/markets/kxchipexportlaw
+
+[100] 🚀 Envolée de cote · Kalshi · 24/12 18:46
+   Will it be reported by any of the Source Agencies that Donald Trump vetoes the Export Controls Modernization Act of 2026 before Feb 1, 2027? — Vetoed
+   71 % → 0 % en 24 h · volume 24 h 6,267 $
+   https://kalshi.com/markets/kxchipbilloutcome
+```
