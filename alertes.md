@@ -5297,3 +5297,17 @@
    96 % → 66 % en 24 h · volume 24 h 5,167 $
    https://kalshi.com/markets/kxspacexcount
 ```
+
+## Scan du 24/12/2026 21:48
+
+```
+[ 32] 🚀 Envolée de cote · Kalshi · 24/12 21:48
+   Will the President's approval rating be between 37.8 and 38.0 according to RealClearPolitics? — 37.8 to 38.0
+   63 % → 90 % en 24 h · volume 24 h 17,275 $
+   https://kalshi.com/markets/kxaprpotus
+
+[ 27] 🚀 Envolée de cote · Kalshi · 24/12 21:48
+   Google market share this week (OpenRouter) — Above 11.6%
+   70 % → 93 % en 24 h · volume 24 h 6,605 $
+   https://kalshi.com/markets/kxgoogshare
+```
