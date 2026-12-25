@@ -5650,3 +5650,12 @@
    26 % → 12 % en 1 h · volume 24 h 48,751 $
    https://polymarket.com/event/elon-musk-of-tweets-december-24-december-26-2026
 ```
+
+## Scan du 25/12/2026 23:36
+
+```
+[ 37] 🚀 Envolée de cote · Polymarket · 25/12 23:36
+   Houthis capture Taiz city by December 31?
+   30 % → 61 % en 1 h · volume 24 h 49,935 $
+   https://polymarket.com/event/houthis-capture-taiz-byptptpt-castle
+```
