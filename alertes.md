@@ -5632,3 +5632,12 @@
    84 % → 52 % en 24 h · volume 24 h 38,428 $
    https://polymarket.com/event/avengers-doomsday-2nd-weekend-box-office
 ```
+
+## Scan du 25/12/2026 21:50
+
+```
+[ 59] 🚀 Envolée de cote · Kalshi · 25/12 21:50
+   Mr. Irrelevant Rotten Tomatoes score? — Above 90
+   9 % → 38 % en 24 h · volume 24 h 5,089 $
+   https://kalshi.com/markets/kxrt
+```
