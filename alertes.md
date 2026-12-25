@@ -5527,3 +5527,12 @@
    77 % → 53 % en 24 h · volume 24 h 21,766 $
    https://kalshi.com/markets/kxtrumpadminleave
 ```
+
+## Scan du 25/12/2026 05:24
+
+```
+[ 26] 🚀 Envolée de cote · Kalshi · 25/12 05:23
+   Will Olivia Dunne and Paul Skenes be engaged in 2026? — Before 2027
+   54 % → 76 % en 24 h · volume 24 h 27,982 $
+   https://kalshi.com/markets/kxengagementdunske
+```
