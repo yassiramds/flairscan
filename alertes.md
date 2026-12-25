@@ -5410,3 +5410,97 @@
    30 % → 0 % en 24 h · volume 24 h 72,521 $
    https://polymarket.com/event/boxing-paul-doumbe-2026-12-24
 ```
+
+## Scan du 25/12/2026 01:36
+
+```
+[100] 🚀 Envolée de cote · Kalshi · 25/12 01:35
+   Will chip export restrictions become U.S. law before Jan 1, 2027? — Before Jan 1, 2027
+   6 % → 74 % en 24 h · volume 24 h 17,020 $
+   https://kalshi.com/markets/kxchipexportlaw
+
+[100] 🚀 Envolée de cote · Kalshi · 25/12 01:35
+   Will congressional chip export license review become law before Jan 1, 2027? — Before Jan 1, 2027
+   9 % → 81 % en 24 h · volume 24 h 7,709 $
+   https://kalshi.com/markets/kxchipreviewlaw
+
+[100] 🚀 Envolée de cote · Kalshi · 25/12 01:35
+   Will it be reported by any of the Source Agencies that Donald Trump signs the Export Controls Modernization Act of 2026 into law before Feb 1, 2027? — Signed
+   10 % → 94 % en 24 h · volume 24 h 22,251 $
+   https://kalshi.com/markets/kxchipbilloutcome
+
+[ 96] 🚀 Envolée de cote · Kalshi · 25/12 01:35
+   Will it be reported by any of the Source Agencies that Donald Trump vetoes the Export Controls Modernization Act of 2026 before Feb 1, 2027? — Vetoed
+   65 % → 5 % en 24 h · volume 24 h 11,444 $
+   https://kalshi.com/markets/kxchipbilloutcome
+
+[ 91] 🚀 Envolée de cote · Kalshi · 25/12 01:35
+   Will the President's approval rating be between 37.8 and 38.0 according to RealClearPolitics? — 37.8 to 38.0
+   65 % → 10 % en 24 h · volume 24 h 15,204 $
+   https://kalshi.com/markets/kxaprpotus
+
+[ 89] 🚀 Envolée de cote · Kalshi · 25/12 01:35
+   Will legislation that requires location-verification security mechanisms on certain advanced chips before export become law before Jan 1, 2027? — Export-control chip security
+   8 % → 62 % en 24 h · volume 24 h 36,983 $
+   https://kalshi.com/markets/kxbills
+
+[ 85] 🚀 Envolée de cote · Kalshi · 25/12 01:35
+   Will legislation that subjects covered AI-chip exports to mandatory congressional review with a statutory blocking period become law before Jan 1, 2027? — AI-chip export licensing
+   7 % → 58 % en 24 h · volume 24 h 12,938 $
+   https://kalshi.com/markets/kxbills
+
+[ 83] 🚀 Envolée de cote · Kalshi · 25/12 01:35
+   How many launches will SpaceX have in 2026? — Above 142
+   51 % → 2 % en 24 h · volume 24 h 28,953 $
+   https://kalshi.com/markets/kxspacexcount
+
+[ 81] 🚀 Envolée de cote · Kalshi · 25/12 01:35
+   Will the MATCH Act become law before Jan 3, 2027? — Yes
+   27 % → 95 % en 24 h · volume 24 h 13,930 $
+   https://kalshi.com/markets/kxmatchact
+
+[ 75] 🎯 Flux Kalshi · Kalshi · 25/12 01:35
+   The Comeback King Rotten Tomatoes score?
+   6,728 $ échangés en 24 h sur « YES — Above 85 » à 5 % — 82 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+
+[ 74] 🚀 Envolée de cote · Kalshi · 25/12 01:35
+   Will the President's approval rating be between 37.5 and 37.7 according to RealClearPolitics? — 37.5 to 37.7
+   28 % → 90 % en 24 h · volume 24 h 17,625 $
+   https://kalshi.com/markets/kxaprpotus
+
+[ 37] 🚀 Envolée de cote · Kalshi · 25/12 01:35
+   Slayground Rotten Tomatoes score? — Above 45
+   67 % → 98 % en 24 h · volume 24 h 6,934 $
+   https://kalshi.com/markets/kxrt
+
+[ 33] 🚀 Envolée de cote · Kalshi · 25/12 01:35
+   Google market share this week (OpenRouter) — Above 11.6%
+   70 % → 98 % en 24 h · volume 24 h 6,653 $
+   https://kalshi.com/markets/kxgoogshare
+
+[ 33] 🚀 Envolée de cote · Kalshi · 25/12 01:35
+   Will there be at least 5 presidential actions in the week of Dec 20, 2026? — At least 5
+   30 % → 58 % en 24 h · volume 24 h 17,402 $
+   https://kalshi.com/markets/kxtrumpact
+
+[ 30] 🚀 Envolée de cote · Kalshi · 25/12 01:35
+   The Comeback King Rotten Tomatoes score? — Above 55
+   68 % → 43 % en 24 h · volume 24 h 29,753 $
+   https://kalshi.com/markets/kxrt
+
+[ 28] 🚀 Envolée de cote · Kalshi · 25/12 01:35
+   Anthropic market share this week (OpenRouter) — Above 5.6%
+   92 % → 68 % en 24 h · volume 24 h 11,093 $
+   https://kalshi.com/markets/kxanthshare
+
+[ 26] 🚀 Envolée de cote · Kalshi · 25/12 01:35
+   Werwulf Rotten Tomatoes score? — Above 75
+   70 % → 92 % en 24 h · volume 24 h 28,696 $
+   https://kalshi.com/markets/kxrt
+
+[ 25] 🚀 Envolée de cote · Kalshi · 25/12 01:35
+   Mr. Irrelevant Rotten Tomatoes score? — Above 85
+   62 % → 83 % en 24 h · volume 24 h 6,555 $
+   https://kalshi.com/markets/kxrt
+```
