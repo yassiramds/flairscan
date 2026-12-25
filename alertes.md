@@ -5536,3 +5536,17 @@
    54 % → 76 % en 24 h · volume 24 h 27,982 $
    https://kalshi.com/markets/kxengagementdunske
 ```
+
+## Scan du 25/12/2026 06:10
+
+```
+[ 34] 🚀 Envolée de cote · Kalshi · 25/12 06:09
+   Mr. Irrelevant Rotten Tomatoes score? — Above 87
+   36 % → 65 % en 24 h · volume 24 h 5,071 $
+   https://kalshi.com/markets/kxrt
+
+[ 30] 🚀 Envolée de cote · Kalshi · 25/12 06:09
+   Jumanji: Open World Rotten Tomatoes score? — Above 45
+   42 % → 67 % en 24 h · volume 24 h 16,096 $
+   https://kalshi.com/markets/kxrt
+```
