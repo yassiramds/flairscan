@@ -5513,3 +5513,17 @@
    25 % → 52 % en 24 h · volume 24 h 54,523 $
    https://polymarket.com/event/elon-musk-of-tweets-december-18-december-25-2026
 ```
+
+## Scan du 25/12/2026 02:21
+
+```
+[ 32] 🚀 Envolée de cote · Kalshi · 25/12 02:21
+   Werwulf Rotten Tomatoes score? — Above 77
+   48 % → 75 % en 24 h · volume 24 h 23,156 $
+   https://kalshi.com/markets/kxrt
+
+[ 28] 🚀 Envolée de cote · Kalshi · 25/12 02:21
+   Will Mike Waltz be out as Ambassador to the United Nations before 2027?
+   77 % → 53 % en 24 h · volume 24 h 21,766 $
+   https://kalshi.com/markets/kxtrumpadminleave
+```
