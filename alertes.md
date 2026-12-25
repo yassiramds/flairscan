@@ -5381,3 +5381,32 @@
    Portefeuille HelloDearStalkerMAX777lo — créé il y a 17.2 j, 1 trades au total
    https://polymarket.com/market/variational-fdv-above-100m-one-day-after-launch-519
 ```
+
+## Scan du 25/12/2026 01:05
+
+```
+[ 95] 🚀 Envolée de cote · Polymarket · 25/12 01:05
+   Will Trump veto the chip export bill?
+   68 % → 9 % en 24 h · volume 24 h 62,821 $
+   https://polymarket.com/event/will-trump-veto-the-chip-export-bill
+
+[ 82] 🚀 Envolée de cote · Polymarket · 25/12 01:05
+   Will Jake Paul win by decision?
+   48 % → 0 % en 24 h · volume 24 h 58,535 $
+   https://polymarket.com/event/boxing-paul-doumbe-2026-12-24
+
+[ 77] 🚀 Envolée de cote · Polymarket · 25/12 01:05
+   Will Variational launch a token by December 31, 2026?
+   44 % → 0 % en 24 h · volume 24 h 1,029,989 $
+   https://polymarket.com/event/will-variational-launch-a-token-in-2025
+
+[ 77] 🚀 Envolée de cote · Polymarket · 25/12 01:05
+   Will Doumbe win by KO/TKO/DQ?
+   35 % → 100 % en 24 h · volume 24 h 328,112 $
+   https://polymarket.com/event/boxing-paul-doumbe-2026-12-24
+
+[ 61] 🚀 Envolée de cote · Polymarket · 25/12 01:05
+   Will Paul win by KO/TKO/DQ?
+   30 % → 0 % en 24 h · volume 24 h 72,521 $
+   https://polymarket.com/event/boxing-paul-doumbe-2026-12-24
+```
