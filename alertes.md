@@ -5586,3 +5586,17 @@
    37 % → 98 % en 24 h · volume 24 h 5,356 $
    https://kalshi.com/markets/kxtrumpvh
 ```
+
+## Scan du 25/12/2026 15:24
+
+```
+[ 65] 🎯 Flux Kalshi · Kalshi · 25/12 15:24
+   Will the President's approval rating be between 37.8 and 38.0 according to RealClearPolitics?
+   5,101 $ échangés en 24 h sur « YES — 37.8 to 38.0 » à 7 % — 61 % de tout le volume historique du marché [Politics]
+   https://kalshi.com/markets/kxaprpotus
+
+[ 25] 🚀 Envolée de cote · Kalshi · 25/12 15:24
+   Jumanji: Open World Rotten Tomatoes score? — Above 40
+   75 % → 96 % en 24 h · volume 24 h 10,860 $
+   https://kalshi.com/markets/kxrt
+```
