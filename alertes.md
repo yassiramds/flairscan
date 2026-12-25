@@ -5577,3 +5577,12 @@
    10 % → 31 % en 24 h · volume 24 h 7,276 $
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 25/12/2026 11:36
+
+```
+[ 73] 🚀 Envolée de cote · Kalshi · 25/12 11:36
+   Will Donald Trump's VoteHub approval polling average be above 36.9% at 10:00 AM ET on Dec 25, 2026? — Above 36.9%
+   37 % → 98 % en 24 h · volume 24 h 5,356 $
+   https://kalshi.com/markets/kxtrumpvh
+```
