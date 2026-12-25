@@ -5559,3 +5559,12 @@
    5,006 $ échangés en 24 h sur « YES — Above 50 » à 9 % — 80 % de tout le volume historique du marché [Entertainment]
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 25/12/2026 08:11
+
+```
+[ 20] 🚀 Envolée de cote · Polymarket · 25/12 08:11
+   Will Elon Musk post 380-399 tweets from December 18 to December 25, 2026?
+   23 % → 40 % en 1 h · volume 24 h 68,157 $
+   https://polymarket.com/event/elon-musk-of-tweets-december-18-december-25-2026
+```
