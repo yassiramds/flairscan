@@ -5600,3 +5600,12 @@
    75 % → 96 % en 24 h · volume 24 h 10,860 $
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 25/12/2026 19:33
+
+```
+[ 70] 🎯 Flux Kalshi · Kalshi · 25/12 19:33
+   Will Texas enact a state income tax before 2028?
+   5,001 $ échangés en 24 h sur « YES — Before 2028 » à 6 % — 80 % de tout le volume historique du marché [Politics]
+   https://kalshi.com/markets/kxtxincometax
+```
