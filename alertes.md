@@ -5550,3 +5550,12 @@
    42 % → 67 % en 24 h · volume 24 h 16,096 $
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 25/12/2026 07:41
+
+```
+[ 67] 🎯 Flux Kalshi · Kalshi · 25/12 07:41
+   Animal Friends Rotten Tomatoes score?
+   5,006 $ échangés en 24 h sur « YES — Above 50 » à 9 % — 80 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+```
