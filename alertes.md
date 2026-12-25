@@ -5568,3 +5568,12 @@
    23 % → 40 % en 1 h · volume 24 h 68,157 $
    https://polymarket.com/event/elon-musk-of-tweets-december-18-december-25-2026
 ```
+
+## Scan du 25/12/2026 09:13
+
+```
+[ 50] 🚀 Envolée de cote · Kalshi · 25/12 09:12
+   Werwulf Rotten Tomatoes score? — Above 80
+   10 % → 31 % en 24 h · volume 24 h 7,276 $
+   https://kalshi.com/markets/kxrt
+```
