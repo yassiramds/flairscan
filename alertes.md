@@ -5609,3 +5609,17 @@
    5,001 $ échangés en 24 h sur « YES — Before 2028 » à 6 % — 80 % de tout le volume historique du marché [Politics]
    https://kalshi.com/markets/kxtxincometax
 ```
+
+## Scan du 25/12/2026 21:04
+
+```
+[ 59] 🎯 Flux Kalshi · Kalshi · 25/12 21:04
+   Animal Friends Rotten Tomatoes score?
+   5,855 $ échangés en 24 h sur « YES — Above 45 » à 15 % — 67 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+
+[ 26] 🚀 Envolée de cote · Kalshi · 25/12 21:04
+   Remain Rotten Tomatoes score? — Above 45
+   63 % → 85 % en 24 h · volume 24 h 25,565 $
+   https://kalshi.com/markets/kxrt
+```
