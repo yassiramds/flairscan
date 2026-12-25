@@ -5504,3 +5504,12 @@
    62 % → 83 % en 24 h · volume 24 h 6,555 $
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 25/12/2026 02:06
+
+```
+[ 31] 🚀 Envolée de cote · Polymarket · 25/12 02:06
+   Will Elon Musk post 400-419 tweets from December 18 to December 25, 2026?
+   25 % → 52 % en 24 h · volume 24 h 54,523 $
+   https://polymarket.com/event/elon-musk-of-tweets-december-18-december-25-2026
+```
