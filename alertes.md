@@ -5623,3 +5623,12 @@
    63 % → 85 % en 24 h · volume 24 h 25,565 $
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 25/12/2026 21:19
+
+```
+[ 37] 🚀 Envolée de cote · Polymarket · 25/12 21:19
+   Will "Avengers: Doomsday" gross at least $120M on its 2nd weekend?
+   84 % → 52 % en 24 h · volume 24 h 38,428 $
+   https://polymarket.com/event/avengers-doomsday-2nd-weekend-box-office
+```
