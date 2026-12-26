@@ -5872,3 +5872,27 @@
    10 % → 99 % en 1 h · volume 24 h 47,221 $
    https://polymarket.com/event/israel-military-action-against-beirut-byptptpt-20260708221422557
 ```
+
+## Scan du 26/12/2026 23:32
+
+```
+[ 89] 🚀 Envolée de cote · Polymarket · 26/12 23:32
+   Will Export-control chip security become law this year?
+   66 % → 13 % en 24 h · volume 24 h 46,499 $
+   https://polymarket.com/event/which-bills-will-become-law-in-2026
+
+[ 79] 🚀 Envolée de cote · Polymarket · 26/12 23:32
+   Will AI-chip export licensing become law this year?
+   55 % → 10 % en 24 h · volume 24 h 48,234 $
+   https://polymarket.com/event/which-bills-will-become-law-in-2026
+
+[ 73] 🎯 Flux Kalshi · Kalshi · 26/12 23:32
+   Werwulf Rotten Tomatoes score?
+   8,234 $ échangés en 24 h sur « YES — Above 82 » à 2 % — 41 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+
+[ 42] 🚀 Envolée de cote · Kalshi · 26/12 23:32
+   The Angry Birds Movie 3 Rotten Tomatoes score? — Above 22
+   64 % → 99 % en 24 h · volume 24 h 12,904 $
+   https://kalshi.com/markets/kxrt
+```
