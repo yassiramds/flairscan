@@ -5753,3 +5753,12 @@
    65 % → 25 % en 24 h · volume 24 h 13,751 $
    https://kalshi.com/markets/kxengagementdunske
 ```
+
+## Scan du 26/12/2026 10:02
+
+```
+[ 61] 🚀 Envolée de cote · Kalshi · 26/12 10:01
+   Harry Potter and the Philosopher's Stone Rotten Tomatoes score? — Above 80
+   44 % → 95 % en 24 h · volume 24 h 5,505 $
+   https://kalshi.com/markets/kxrttv
+```
