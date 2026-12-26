@@ -5896,3 +5896,12 @@
    64 % → 99 % en 24 h · volume 24 h 12,904 $
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 27/12/2026 00:18
+
+```
+[ 50] 🚀 Envolée de cote · Kalshi · 27/12 00:17
+   The Angry Birds Movie 3 Rotten Tomatoes score? — Above 25
+   32 % → 74 % en 24 h · volume 24 h 5,078 $
+   https://kalshi.com/markets/kxrt
+```
