@@ -5863,3 +5863,12 @@
    57 % → 1 % en 24 h · volume 24 h 13,879 $
    https://kalshi.com/markets/kxbills
 ```
+
+## Scan du 26/12/2026 21:30
+
+```
+[100] 🚀 Envolée de cote · Polymarket · 26/12 21:30
+   Israel military action against Greater Beirut by December 31?
+   10 % → 99 % en 1 h · volume 24 h 47,221 $
+   https://polymarket.com/event/israel-military-action-against-beirut-byptptpt-20260708221422557
+```
