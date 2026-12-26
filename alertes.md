@@ -5726,3 +5726,12 @@
    40 % → 74 % en 24 h · volume 24 h 38,875 $
    https://polymarket.com/event/elon-musk-of-tweets-december-24-december-26-2026
 ```
+
+## Scan du 26/12/2026 07:00
+
+```
+[ 64] 🚀 Envolée de cote · Kalshi · 26/12 07:00
+   Mr. Irrelevant Rotten Tomatoes score? — Above 90
+   14 % → 47 % en 24 h · volume 24 h 5,560 $
+   https://kalshi.com/markets/kxrt
+```
