@@ -5821,3 +5821,17 @@
    Portefeuille sumipumi777 — créé il y a 413.0 j, 7 trades au total
    https://polymarket.com/market/will-satoshi-move-any-bitcoin-by-june-30-2027
 ```
+
+## Scan du 26/12/2026 18:58
+
+```
+[100] 🚀 Envolée de cote · Kalshi · 26/12 18:58
+   Will Doja Cat release a new album in 2026?
+   2 % → 98 % en 24 h · volume 24 h 6,431 $
+   https://kalshi.com/markets/kxalbumrelease
+
+[ 64] 🚀 Envolée de cote · Kalshi · 26/12 18:58
+   OpenAI market share this week (OpenRouter) — Above 16.6%
+   41 % → 95 % en 24 h · volume 24 h 9,127 $
+   https://kalshi.com/markets/kxopenshare
+```
