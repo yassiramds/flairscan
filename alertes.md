@@ -5771,3 +5771,18 @@
    78 % → 99 % en 24 h · volume 24 h 6,928 $
    https://kalshi.com/markets/kxgoogshare
 ```
+
+## Scan du 26/12/2026 14:05
+
+```
+[ 76] 🕵️ Wallet frais · Polymarket · 26/12 13:58
+   US strike on Cuba by December 31?
+   12,000 $ sur « Yes » à 23 % → gain potentiel 52,687 $ (3 ordre(s))
+   Portefeuille chunkypanda3977 — créé il y a 2.1 j, 11 trades au total
+   https://polymarket.com/market/us-strike-on-cuba-by-december-31
+
+[ 52] 🚀 Envolée de cote · Polymarket · 26/12 14:04
+   US strike on Cuba by December 31?
+   17 % → 40 % en 1 h · volume 24 h 760,101 $
+   https://polymarket.com/event/us-strike-on-cuba-by
+```
