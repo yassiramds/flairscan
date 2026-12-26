@@ -5786,3 +5786,12 @@
    17 % → 40 % en 1 h · volume 24 h 760,101 $
    https://polymarket.com/event/us-strike-on-cuba-by
 ```
+
+## Scan du 26/12/2026 15:21
+
+```
+[ 19] 🚀 Envolée de cote · Polymarket · 26/12 15:21
+   Will "Avengers: Doomsday" gross at least $120M on its 2nd weekend?
+   58 % → 74 % en 1 h · volume 24 h 79,641 $
+   https://polymarket.com/event/avengers-doomsday-2nd-weekend-box-office
+```
