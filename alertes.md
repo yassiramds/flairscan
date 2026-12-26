@@ -5835,3 +5835,17 @@
    41 % → 95 % en 24 h · volume 24 h 9,127 $
    https://kalshi.com/markets/kxopenshare
 ```
+
+## Scan du 26/12/2026 19:44
+
+```
+[ 39] 🚀 Envolée de cote · Kalshi · 26/12 19:43
+   Google market share this week (OpenRouter) — Above 12.2%
+   64 % → 97 % en 24 h · volume 24 h 5,075 $
+   https://kalshi.com/markets/kxgoogshare
+
+[ 36] 🚀 Envolée de cote · Kalshi · 26/12 19:43
+   Will Donald Trump make between 80 and 99 Truth Social posts the week of Dec 20, 2026? — 80-99
+   50 % → 80 % en 24 h · volume 24 h 5,433 $
+   https://kalshi.com/markets/kxtruthsocial
+```
