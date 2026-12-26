@@ -5795,3 +5795,19 @@
    58 % → 74 % en 1 h · volume 24 h 79,641 $
    https://polymarket.com/event/avengers-doomsday-2nd-weekend-box-office
 ```
+
+## Scan du 26/12/2026 17:27
+
+```
+[ 66] 🕵️ Wallet frais · Polymarket · 26/12 16:47
+   US strike on Cuba by December 31?
+   4,185 $ sur « Yes » à 20 % → gain potentiel 20,521 $ (2 ordre(s))
+   Portefeuille 0xB7632365a9EDC5bE723929 — créé il y a 331.8 j, 16 trades au total
+   https://polymarket.com/market/us-strike-on-cuba-by-december-31
+
+[ 56] 🕵️ Wallet frais · Polymarket · 26/12 17:04
+   Will David Lisnard win the 2027 French presidential election?
+   5,000 $ sur « Yes » à 30 % → gain potentiel 16,676 $ (1 ordre(s))
+   Portefeuille niftywhale9272 — créé il y a 11.1 j, 11 trades au total
+   https://polymarket.com/market/will-david-lisnard-win-the-2027-french-presidential-election
+```
