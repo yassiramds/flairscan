@@ -5744,3 +5744,12 @@
    7 % → 23 % en 1 h · volume 24 h 373,019 $
    https://polymarket.com/event/will-the-us-invade-cuba-in-2026
 ```
+
+## Scan du 26/12/2026 08:31
+
+```
+[ 48] 🚀 Envolée de cote · Kalshi · 26/12 08:30
+   Will Olivia Dunne and Paul Skenes be engaged in 2026? — Before 2027
+   65 % → 25 % en 24 h · volume 24 h 13,751 $
+   https://kalshi.com/markets/kxengagementdunske
+```
