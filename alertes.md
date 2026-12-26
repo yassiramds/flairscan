@@ -5668,3 +5668,52 @@
    12 % → 42 % en 24 h · volume 24 h 56,471 $
    https://polymarket.com/event/houthis-capture-taiz-byptptpt-castle
 ```
+
+## Scan du 26/12/2026 01:39
+
+```
+[ 71] 🚀 Envolée de cote · Kalshi · 26/12 01:38
+   Werwulf Rotten Tomatoes score? — Above 80
+   15 % → 54 % en 24 h · volume 24 h 23,104 $
+   https://kalshi.com/markets/kxrt
+
+[ 70] 🎯 Flux Kalshi · Kalshi · 26/12 01:38
+   Will Texas enact a state income tax before 2028?
+   5,003 $ échangés en 24 h sur « YES — Before 2028 » à 6 % — 80 % de tout le volume historique du marché [Politics]
+   https://kalshi.com/markets/kxtxincometax
+
+[ 52] 🚀 Envolée de cote · Kalshi · 26/12 01:38
+   Jumanji: Open World Rotten Tomatoes score? — Above 45
+   40 % → 17 % en 24 h · volume 24 h 8,963 $
+   https://kalshi.com/markets/kxrt
+
+[ 44] 🚀 Envolée de cote · Polymarket · 26/12 01:38
+   Will Elon Musk post 65-89 tweets from December 24 to December 26, 2026?
+   22 % → 6 % en 1 h · volume 24 h 56,140 $
+   https://polymarket.com/event/elon-musk-of-tweets-december-24-december-26-2026
+
+[ 42] 🚀 Envolée de cote · Kalshi · 26/12 01:38
+   Mr. Irrelevant Rotten Tomatoes score? — Above 87
+   60 % → 95 % en 24 h · volume 24 h 5,155 $
+   https://kalshi.com/markets/kxrt
+
+[ 40] 🚀 Envolée de cote · Kalshi · 26/12 01:38
+   Werwulf Rotten Tomatoes score? — Above 77
+   60 % → 94 % en 24 h · volume 24 h 37,482 $
+   https://kalshi.com/markets/kxrt
+
+[ 34] 🚀 Envolée de cote · Kalshi · 26/12 01:38
+   Will there be at least 5 presidential actions in the week of Dec 20, 2026? — At least 5
+   58 % → 29 % en 24 h · volume 24 h 9,895 $
+   https://kalshi.com/markets/kxtrumpact
+
+[ 26] 🚀 Envolée de cote · Kalshi · 26/12 01:38
+   Remain Rotten Tomatoes score? — Above 45
+   63 % → 85 % en 24 h · volume 24 h 25,565 $
+   https://kalshi.com/markets/kxrt
+
+[ 25] 🚀 Envolée de cote · Kalshi · 26/12 01:38
+   Anthropic market share this week (OpenRouter) — Above 5.6%
+   68 % → 89 % en 24 h · volume 24 h 9,865 $
+   https://kalshi.com/markets/kxanthshare
+```
