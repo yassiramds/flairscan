@@ -5659,3 +5659,12 @@
    30 % → 61 % en 1 h · volume 24 h 49,935 $
    https://polymarket.com/event/houthis-capture-taiz-byptptpt-castle
 ```
+
+## Scan du 26/12/2026 01:08
+
+```
+[ 60] 🚀 Envolée de cote · Polymarket · 26/12 01:08
+   Houthis capture Taiz city by December 31?
+   12 % → 42 % en 24 h · volume 24 h 56,471 $
+   https://polymarket.com/event/houthis-capture-taiz-byptptpt-castle
+```
