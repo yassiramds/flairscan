@@ -5849,3 +5849,17 @@
    50 % → 80 % en 24 h · volume 24 h 5,433 $
    https://kalshi.com/markets/kxtruthsocial
 ```
+
+## Scan du 26/12/2026 21:15
+
+```
+[100] 🚀 Envolée de cote · Kalshi · 26/12 21:14
+   Will legislation that requires location-verification security mechanisms on certain advanced chips before export become law before Jan 1, 2027? — Export-control chip security
+   67 % → 1 % en 24 h · volume 24 h 12,773 $
+   https://kalshi.com/markets/kxbills
+
+[ 91] 🚀 Envolée de cote · Kalshi · 26/12 21:14
+   Will legislation that subjects covered AI-chip exports to mandatory congressional review with a statutory blocking period become law before Jan 1, 2027? — AI-chip export licensing
+   57 % → 1 % en 24 h · volume 24 h 13,879 $
+   https://kalshi.com/markets/kxbills
+```
