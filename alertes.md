@@ -5735,3 +5735,12 @@
    14 % → 47 % en 24 h · volume 24 h 5,560 $
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 26/12/2026 08:15
+
+```
+[ 44] 🚀 Envolée de cote · Polymarket · 26/12 08:15
+   Will the U.S. invade Cuba in 2026?
+   7 % → 23 % en 1 h · volume 24 h 373,019 $
+   https://polymarket.com/event/will-the-us-invade-cuba-in-2026
+```
