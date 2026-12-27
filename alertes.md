@@ -6185,3 +6185,13 @@
    69 % → 41 % en 24 h · volume 24 h 7,262 $
    https://kalshi.com/markets/kxtrumpadminleave
 ```
+
+## Scan du 28/12/2026 00:15
+
+```
+[ 59] 💰 Gros pari improbable · Polymarket · 28/12 00:10
+   Will Jon Ossoff win the 2028 Democratic presidential nomination?
+   25,725 $ sur « Yes » à 25 % → gain potentiel 102,902 $ (1 ordre(s))
+   Portefeuille RefundSatoshiMarket — créé il y a 90.2 j, 247 trades au total
+   https://polymarket.com/market/will-jon-ossoff-win-the-2028-democratic-presidential-nomination-885
+```
