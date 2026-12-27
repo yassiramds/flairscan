@@ -6046,3 +6046,12 @@
    56 % → 99 % en 24 h · volume 24 h 6,358 $
    https://kalshi.com/markets/kxopenshare
 ```
+
+## Scan du 27/12/2026 13:44
+
+```
+[ 59] 🚀 Envolée de cote · Polymarket · 27/12 13:44
+   US strike on Cuba by December 31?
+   41 % → 12 % en 24 h · volume 24 h 915,454 $
+   https://polymarket.com/event/us-strike-on-cuba-by
+```
