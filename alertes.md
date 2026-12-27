@@ -5954,3 +5954,12 @@
    46 % → 75 % en 24 h · volume 24 h 41,868 $
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 27/12/2026 01:19
+
+```
+[ 86] 🚀 Envolée de cote · Polymarket · 27/12 01:19
+   Will AI-chip export licensing become law this year?
+   61 % → 10 % en 24 h · volume 24 h 56,351 $
+   https://polymarket.com/event/which-bills-will-become-law-in-2026
+```
