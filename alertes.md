@@ -6092,3 +6092,17 @@
    52 % → 35 % en 1 h · volume 24 h 54,290 $
    https://polymarket.com/event/serbia-presidential-election-first-round-turnout-lower-strikes
 ```
+
+## Scan du 27/12/2026 19:28
+
+```
+[ 76] 🚀 Envolée de cote · Polymarket · 27/12 19:28
+   Will voter turnout in the first round of the 2026 Serbia presidential election be 35-40%?
+   52 % → 9 % en 1 h · volume 24 h 61,882 $
+   https://polymarket.com/event/serbia-presidential-election-first-round-turnout-lower-strikes
+
+[ 45] 🚀 Envolée de cote · Kalshi · 27/12 19:28
+   Will the number of distinct days with a Getty Images editorial photo of Trump be exactly 4 between Dec 21, 2026 and Dec 27, 2026?
+   59 % → 21 % en 24 h · volume 24 h 10,993 $
+   https://kalshi.com/markets/kxtrumpphoto
+```
