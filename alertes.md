@@ -6055,3 +6055,13 @@
    41 % → 12 % en 24 h · volume 24 h 915,454 $
    https://polymarket.com/event/us-strike-on-cuba-by
 ```
+
+## Scan du 27/12/2026 16:11
+
+```
+[ 76] 🕵️ Wallet frais · Polymarket · 27/12 16:01
+   Will the Fed increase interest rates by 25 bps after the January 2027 meeting?
+   3,500 $ sur « No » à 10 % → gain potentiel 35,000 $ (1 ordre(s))
+   Portefeuille loveallpeople — créé il y a 367.7 j, 24 trades au total
+   https://polymarket.com/market/will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506
+```
