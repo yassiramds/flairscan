@@ -6083,3 +6083,12 @@
    95 % → 6 % en 24 h · volume 24 h 44,140 $
    https://kalshi.com/markets/kxalbumrelease
 ```
+
+## Scan du 27/12/2026 18:58
+
+```
+[ 19] 🚀 Envolée de cote · Polymarket · 27/12 18:58
+   Will voter turnout in the first round of the 2026 Serbia presidential election be 30-35%?
+   52 % → 35 % en 1 h · volume 24 h 54,290 $
+   https://polymarket.com/event/serbia-presidential-election-first-round-turnout-lower-strikes
+```
