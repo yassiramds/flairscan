@@ -6065,3 +6065,12 @@
    Portefeuille loveallpeople — créé il y a 367.7 j, 24 trades au total
    https://polymarket.com/market/will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506
 ```
+
+## Scan du 27/12/2026 17:57
+
+```
+[ 37] 🚀 Envolée de cote · Kalshi · 27/12 17:57
+   New Rivian R2 BEV sales in California in Q4 2026 · At least 3000
+   68 % → 37 % en 24 h · volume 24 h 5,906 $
+   https://kalshi.com/markets/kxcazevrivnr2
+```
