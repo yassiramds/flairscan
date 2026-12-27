@@ -6167,3 +6167,12 @@
    30 % → 0 % en 24 h · volume 24 h 48,450 $
    https://polymarket.com/event/serbia-presidential-election-first-round-turnout-lower-strikes
 ```
+
+## Scan du 27/12/2026 23:15
+
+```
+[100] 🚀 Envolée de cote · Kalshi · 27/12 23:15
+   Will it be reported by any of the Source Agencies that the Export Controls Modernization Act of 2026 becomes law without Donald Trump's signature before Feb 1, 2027? — Becomes law without signature
+   2 % → 86 % en 24 h · volume 24 h 16,298 $
+   https://kalshi.com/markets/kxchipbilloutcome
+```
