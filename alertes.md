@@ -5982,3 +5982,17 @@
    63 % → 40 % en 24 h · volume 24 h 15,941 $
    https://kalshi.com/markets/kxengagementdunske
 ```
+
+## Scan du 27/12/2026 02:04
+
+```
+[ 94] 🚀 Envolée de cote · Polymarket · 27/12 02:04
+   Will Export-control chip security become law this year?
+   74 % → 16 % en 24 h · volume 24 h 47,893 $
+   https://polymarket.com/event/which-bills-will-become-law-in-2026
+
+[ 55] 🚀 Envolée de cote · Polymarket · 27/12 02:04
+   Exact Score: Any Other Score?
+   34 % → 8 % en 24 h · volume 24 h 56,720 $
+   https://polymarket.com/event/fl1-tro-ren-2027-01-02-exact-score
+```
