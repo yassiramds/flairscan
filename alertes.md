@@ -6014,3 +6014,12 @@
    75 % → 48 % en 24 h · volume 24 h 68,922 $
    https://polymarket.com/event/avengers-doomsday-2nd-weekend-box-office
 ```
+
+## Scan du 27/12/2026 04:52
+
+```
+[ 43] 🚀 Envolée de cote · Kalshi · 27/12 04:52
+   Will Donald Trump make between 80 and 99 Truth Social posts the week of Dec 20, 2026? — 80-99
+   61 % → 97 % en 24 h · volume 24 h 5,274 $
+   https://kalshi.com/markets/kxtruthsocial
+```
