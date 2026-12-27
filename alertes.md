@@ -5905,3 +5905,52 @@
    32 % → 74 % en 24 h · volume 24 h 5,078 $
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 27/12/2026 01:03
+
+```
+[ 96] 🚀 Envolée de cote · Kalshi · 27/12 01:03
+   Will legislation that requires location-verification security mechanisms on certain advanced chips before export become law before Jan 1, 2027? — Export-control chip security
+   60 % → 0 % en 24 h · volume 24 h 19,086 $
+   https://kalshi.com/markets/kxbills
+
+[ 90] 🚀 Envolée de cote · Kalshi · 27/12 01:03
+   Will legislation that subjects covered AI-chip exports to mandatory congressional review with a statutory blocking period become law before Jan 1, 2027? — AI-chip export licensing
+   55 % → 0 % en 24 h · volume 24 h 26,082 $
+   https://kalshi.com/markets/kxbills
+
+[ 68] 🚀 Envolée de cote · Kalshi · 27/12 01:03
+   Will there be at least 6 presidential actions in the week of Dec 20, 2026? — At least 6
+   38 % → 2 % en 24 h · volume 24 h 5,144 $
+   https://kalshi.com/markets/kxtrumpact
+
+[ 61] 🚀 Envolée de cote · Kalshi · 27/12 01:03
+   The Angry Birds Movie 3 Rotten Tomatoes score? — Above 25
+   32 % → 83 % en 24 h · volume 24 h 5,706 $
+   https://kalshi.com/markets/kxrt
+
+[ 47] 🚀 Envolée de cote · Kalshi · 27/12 01:03
+   Mr. Irrelevant Rotten Tomatoes score? — Above 90
+   32 % → 72 % en 24 h · volume 24 h 10,289 $
+   https://kalshi.com/markets/kxrt
+
+[ 42] 🚀 Envolée de cote · Kalshi · 27/12 01:03
+   OpenAI market share this week (OpenRouter) — Above 16.6%
+   64 % → 99 % en 24 h · volume 24 h 10,594 $
+   https://kalshi.com/markets/kxopenshare
+
+[ 40] 🚀 Envolée de cote · Kalshi · 27/12 01:03
+   The Angry Birds Movie 3 Rotten Tomatoes score? — Above 22
+   64 % → 98 % en 24 h · volume 24 h 13,906 $
+   https://kalshi.com/markets/kxrt
+
+[ 38] 🚀 Envolée de cote · Polymarket · 27/12 01:03
+   Houthis capture Taiz city by December 31?
+   42 % → 74 % en 24 h · volume 24 h 79,074 $
+   https://polymarket.com/event/houthis-capture-taiz-byptptpt-castle
+
+[ 34] 🚀 Envolée de cote · Kalshi · 27/12 01:03
+   Werwulf Rotten Tomatoes score? — Above 80
+   46 % → 75 % en 24 h · volume 24 h 41,868 $
+   https://kalshi.com/markets/kxrt
+```
