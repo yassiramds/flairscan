@@ -6125,3 +6125,27 @@
    79 % → 53 % en 24 h · volume 24 h 5,655 $
    https://kalshi.com/markets/kxchipexportlaw
 ```
+
+## Scan du 27/12/2026 20:59
+
+```
+[ 44] 🚀 Envolée de cote · Kalshi · 27/12 20:59
+   Remain Rotten Tomatoes score? — Above 70
+   21 % → 58 % en 24 h · volume 24 h 12,432 $
+   https://kalshi.com/markets/kxrt
+
+[ 39] 🚀 Envolée de cote · Kalshi · 27/12 20:59
+   Will congressional chip export license review become law before Jan 1, 2027? — Before Jan 1, 2027
+   77 % → 44 % en 24 h · volume 24 h 7,780 $
+   https://kalshi.com/markets/kxchipreviewlaw
+
+[ 34] 🚀 Envolée de cote · Kalshi · 27/12 20:59
+   Remain Rotten Tomatoes score? — Above 60
+   45 % → 74 % en 24 h · volume 24 h 9,604 $
+   https://kalshi.com/markets/kxrt
+
+[ 26] 🚀 Envolée de cote · Kalshi · 27/12 20:59
+   Remain Rotten Tomatoes score? — Above 75
+   23 % → 45 % en 24 h · volume 24 h 5,080 $
+   https://kalshi.com/markets/kxrt
+```
