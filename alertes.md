@@ -6074,3 +6074,12 @@
    68 % → 37 % en 24 h · volume 24 h 5,906 $
    https://kalshi.com/markets/kxcazevrivnr2
 ```
+
+## Scan du 27/12/2026 18:43
+
+```
+[100] 🚀 Envolée de cote · Kalshi · 27/12 18:43
+   Will Doja Cat release a new album in 2026?
+   95 % → 6 % en 24 h · volume 24 h 44,140 $
+   https://kalshi.com/markets/kxalbumrelease
+```
