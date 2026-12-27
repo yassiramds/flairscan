@@ -5996,3 +5996,12 @@
    34 % → 8 % en 24 h · volume 24 h 56,720 $
    https://polymarket.com/event/fl1-tro-ren-2027-01-02-exact-score
 ```
+
+## Scan du 27/12/2026 02:35
+
+```
+[ 28] 🚀 Envolée de cote · Kalshi · 27/12 02:34
+   Google market share this week (OpenRouter) — Above 12.2%
+   72 % → 96 % en 24 h · volume 24 h 6,208 $
+   https://kalshi.com/markets/kxgoogshare
+```
