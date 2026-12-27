@@ -6023,3 +6023,12 @@
    61 % → 97 % en 24 h · volume 24 h 5,274 $
    https://kalshi.com/markets/kxtruthsocial
 ```
+
+## Scan du 27/12/2026 08:41
+
+```
+[ 25] 🚀 Envolée de cote · Kalshi · 27/12 08:40
+   How many launches will SpaceX have in 2026? — Above 141
+   60 % → 81 % en 24 h · volume 24 h 8,897 $
+   https://kalshi.com/markets/kxspacexcount
+```
