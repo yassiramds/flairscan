@@ -6158,3 +6158,12 @@
    10 % → 46 % en 24 h · volume 24 h 72,574 $
    https://polymarket.com/event/will-trump-veto-the-chip-export-bill
 ```
+
+## Scan du 27/12/2026 22:45
+
+```
+[ 61] 🚀 Envolée de cote · Polymarket · 27/12 22:45
+   Will voter turnout in the first round of the 2026 Serbia presidential election be 40-45%?
+   30 % → 0 % en 24 h · volume 24 h 48,450 $
+   https://polymarket.com/event/serbia-presidential-election-first-round-turnout-lower-strikes
+```
