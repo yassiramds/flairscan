@@ -6176,3 +6176,12 @@
    2 % → 86 % en 24 h · volume 24 h 16,298 $
    https://kalshi.com/markets/kxchipbilloutcome
 ```
+
+## Scan du 28/12/2026 00:00
+
+```
+[ 33] 🚀 Envolée de cote · Kalshi · 28/12 00:00
+   Will Mike Waltz be out as Ambassador to the United Nations before 2027?
+   69 % → 41 % en 24 h · volume 24 h 7,262 $
+   https://kalshi.com/markets/kxtrumpadminleave
+```
