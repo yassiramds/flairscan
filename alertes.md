@@ -6032,3 +6032,17 @@
    60 % → 81 % en 24 h · volume 24 h 8,897 $
    https://kalshi.com/markets/kxspacexcount
 ```
+
+## Scan du 27/12/2026 11:43
+
+```
+[ 91] 🚀 Envolée de cote · Kalshi · 27/12 11:43
+   OpenAI market share this week (OpenRouter) — Above 17.6%
+   19 % → 74 % en 24 h · volume 24 h 5,709 $
+   https://kalshi.com/markets/kxopenshare
+
+[ 51] 🚀 Envolée de cote · Kalshi · 27/12 11:43
+   OpenAI market share this week (OpenRouter) — Above 17.1%
+   56 % → 99 % en 24 h · volume 24 h 6,358 $
+   https://kalshi.com/markets/kxopenshare
+```
