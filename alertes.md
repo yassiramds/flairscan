@@ -6106,3 +6106,22 @@
    59 % → 21 % en 24 h · volume 24 h 10,993 $
    https://kalshi.com/markets/kxtrumpphoto
 ```
+
+## Scan du 27/12/2026 20:13
+
+```
+[ 50] 🚀 Envolée de cote · Kalshi · 27/12 20:13
+   Will it be reported by any of the Source Agencies that Donald Trump signs the Export Controls Modernization Act of 2026 into law before Feb 1, 2027? — Signed
+   91 % → 49 % en 24 h · volume 24 h 7,026 $
+   https://kalshi.com/markets/kxchipbilloutcome
+
+[ 37] 🚀 Envolée de cote · Kalshi · 27/12 20:13
+   Remain Rotten Tomatoes score? — Above 65
+   24 % → 55 % en 24 h · volume 24 h 12,156 $
+   https://kalshi.com/markets/kxrt
+
+[ 31] 🚀 Envolée de cote · Kalshi · 27/12 20:13
+   Will chip export restrictions become U.S. law before Jan 1, 2027? — Before Jan 1, 2027
+   79 % → 53 % en 24 h · volume 24 h 5,655 $
+   https://kalshi.com/markets/kxchipexportlaw
+```
