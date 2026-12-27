@@ -5963,3 +5963,22 @@
    61 % → 10 % en 24 h · volume 24 h 56,351 $
    https://polymarket.com/event/which-bills-will-become-law-in-2026
 ```
+
+## Scan du 27/12/2026 01:49
+
+```
+[ 50] 🚀 Envolée de cote · Kalshi · 27/12 01:49
+   Jumanji: Open World Rotten Tomatoes score? — Above 45
+   17 % → 38 % en 24 h · volume 24 h 7,176 $
+   https://kalshi.com/markets/kxrt
+
+[ 32] 🚀 Envolée de cote · Kalshi · 27/12 01:49
+   Harry Potter and the Philosopher's Stone Rotten Tomatoes score? — Above 80
+   53 % → 80 % en 24 h · volume 24 h 5,975 $
+   https://kalshi.com/markets/kxrttv
+
+[ 27] 🚀 Envolée de cote · Kalshi · 27/12 01:49
+   Will Olivia Dunne and Paul Skenes be engaged in 2026? — Before 2027
+   63 % → 40 % en 24 h · volume 24 h 15,941 $
+   https://kalshi.com/markets/kxengagementdunske
+```
