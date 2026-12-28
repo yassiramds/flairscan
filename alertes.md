@@ -6389,3 +6389,13 @@
    Portefeuille happy7ucker1 — créé il y a 54.1 j, 1 trades au total
    https://polymarket.com/market/will-china-invade-taiwan-by-december-31-2027
 ```
+
+## Scan du 28/12/2026 10:26
+
+```
+🏁 Résultat : chunkypanda3977 GAGNE 40,687 $
+✅ US strike on Cuba by December 31? — « Yes » (12,000 $ misés) → +40,687 $
+
+🏁 Résultat : 0xB7632365a9EDC5bE723929 GAGNE 16,336 $
+✅ US strike on Cuba by December 31? — « Yes » (4,185 $ misés) → +16,336 $
+```
