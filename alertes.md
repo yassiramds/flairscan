@@ -6219,3 +6219,57 @@
    74 % → 24 % en 24 h · volume 24 h 160,588 $
    https://polymarket.com/event/houthis-capture-taiz-byptptpt-castle
 ```
+
+## Scan du 28/12/2026 01:31
+
+```
+[100] 🚀 Envolée de cote · Kalshi · 28/12 01:31
+   Will chip export restrictions become U.S. law before Jan 1, 2027? — Before Jan 1, 2027
+   82 % → 3 % en 24 h · volume 24 h 16,968 $
+   https://kalshi.com/markets/kxchipexportlaw
+
+[100] 🚀 Envolée de cote · Kalshi · 28/12 01:31
+   Will congressional chip export license review become law before Jan 1, 2027? — Before Jan 1, 2027
+   77 % → 5 % en 24 h · volume 24 h 10,219 $
+   https://kalshi.com/markets/kxchipreviewlaw
+
+[100] 🚀 Envolée de cote · Kalshi · 28/12 01:31
+   Will it be reported by any of the Source Agencies that Donald Trump signs the Export Controls Modernization Act of 2026 into law before Feb 1, 2027? — Signed
+   91 % → 4 % en 24 h · volume 24 h 36,548 $
+   https://kalshi.com/markets/kxchipbilloutcome
+
+[100] 🚀 Envolée de cote · Kalshi · 28/12 01:31
+   Will it be reported by any of the Source Agencies that the Export Controls Modernization Act of 2026 becomes law without Donald Trump's signature before Feb 1, 2027? — Becomes law without signature
+   2 % → 90 % en 24 h · volume 24 h 23,451 $
+   https://kalshi.com/markets/kxchipbilloutcome
+
+[100] 🚀 Envolée de cote · Kalshi · 28/12 01:31
+   The Angry Birds Movie 3 Rotten Tomatoes score? — Above 25
+   80 % → 17 % en 24 h · volume 24 h 8,278 $
+   https://kalshi.com/markets/kxrt
+
+[ 98] 🚀 Envolée de cote · Kalshi · 28/12 01:31
+   Harry Potter and the Philosopher's Stone Rotten Tomatoes score? — Above 80
+   78 % → 17 % en 24 h · volume 24 h 9,210 $
+   https://kalshi.com/markets/kxrttv
+
+[ 71] 🚀 Envolée de cote · Kalshi · 28/12 01:31
+   Werwulf Rotten Tomatoes score? — Above 80
+   50 % → 11 % en 24 h · volume 24 h 41,513 $
+   https://kalshi.com/markets/kxrt
+
+[ 65] 🚀 Envolée de cote · Kalshi · 28/12 01:31
+   OpenAI market share this week (OpenRouter) — Above 17.6%
+   39 % → 94 % en 24 h · volume 24 h 5,352 $
+   https://kalshi.com/markets/kxopenshare
+
+[ 43] 🚀 Envolée de cote · Kalshi · 28/12 01:31
+   Remain Rotten Tomatoes score? — Above 65
+   22 % → 58 % en 24 h · volume 24 h 11,217 $
+   https://kalshi.com/markets/kxrt
+
+[ 38] 🚀 Envolée de cote · Kalshi · 28/12 01:31
+   Remain Rotten Tomatoes score? — Above 70
+   20 % → 52 % en 24 h · volume 24 h 10,958 $
+   https://kalshi.com/markets/kxrt
+```
