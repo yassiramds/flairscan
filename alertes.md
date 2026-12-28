@@ -6526,3 +6526,17 @@
    7,017 $ échangés en 24 h sur « YES — Before Jan 1, 2027 » à 3 % — 41 % de tout le volume historique du marché [Politics]
    https://kalshi.com/markets/kxtradedealcuba
 ```
+
+## Scan du 28/12/2026 22:39
+
+```
+[ 28] 🚀 Envolée de cote · Kalshi · 28/12 22:39
+   Will Marco Rubio visit Cuba in 2027?
+   69 % → 45 % en 24 h · volume 24 h 5,408 $
+   https://kalshi.com/markets/kxrubiocountries
+
+[ 25] 🚀 Envolée de cote · Kalshi · 28/12 22:39
+   Will December 27 be the busiest day for Christmas air travel? — Dec. 27
+   77 % → 98 % en 24 h · volume 24 h 10,281 $
+   https://kalshi.com/markets/kxtsaxmaspeakday
+```
