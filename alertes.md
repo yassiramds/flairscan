@@ -6455,3 +6455,28 @@
    20 % → 92 % en 24 h · volume 24 h 42,817 $
    https://polymarket.com/event/next-grok-model-4pt8-released-by
 ```
+
+## Scan du 28/12/2026 18:52
+
+```
+[ 80] 🕵️ Wallet frais · Polymarket · 28/12 16:11
+   Will Satoshi move any Bitcoin by June 30, 2027?
+   9,837 $ sur « Yes » à 17 % → gain potentiel 57,698 $ (2 ordre(s))
+   Portefeuille kkkkkkkkkkkkkkkk — créé il y a 403.1 j, 7 trades au total
+   https://polymarket.com/market/will-satoshi-move-any-bitcoin-by-june-30-2027
+
+[ 72] 🎯 Flux Kalshi · Kalshi · 28/12 18:51
+   Narnia: The Magician's Nephew Rotten Tomatoes score?
+   7,709 $ échangés en 24 h sur « YES — Above 90 » à 8 % — 79 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+
+[ 59] 🚀 Envolée de cote · Polymarket · 28/12 18:51
+   Will Elon Musk post 65-89 tweets from December 26 to December 28, 2026?
+   50 % → 100 % en 24 h · volume 24 h 73,978 $
+   https://polymarket.com/event/elon-musk-of-tweets-december-26-december-28-2026
+
+[ 49] 🚀 Envolée de cote · Kalshi · 28/12 18:51
+   Will Pete Hegseth be impeached before Mar 1, 2027? — Before Mar 1, 2027
+   19 % → 39 % en 24 h · volume 24 h 6,260 $
+   https://kalshi.com/markets/kxhegsethimpeach
+```
