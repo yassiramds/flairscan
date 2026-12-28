@@ -6399,3 +6399,12 @@
 🏁 Résultat : 0xB7632365a9EDC5bE723929 GAGNE 16,336 $
 ✅ US strike on Cuba by December 31? — « Yes » (4,185 $ misés) → +16,336 $
 ```
+
+## Scan du 28/12/2026 10:42
+
+```
+[ 24] 🚀 Envolée de cote · Kalshi · 28/12 10:41
+   Will Pete Hegseth be impeached before Apr 1, 2027? — Before Apr 1, 2027
+   32 % → 52 % en 24 h · volume 24 h 7,547 $
+   https://kalshi.com/markets/kxhegsethimpeach
+```
