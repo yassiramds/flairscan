@@ -6540,3 +6540,12 @@
    77 % → 98 % en 24 h · volume 24 h 10,281 $
    https://kalshi.com/markets/kxtsaxmaspeakday
 ```
+
+## Scan du 29/12/2026 00:10
+
+```
+[ 28] 🚀 Envolée de cote · Kalshi · 29/12 00:09
+   OpenAI’s share of requests above 20.7% — Above 20.7%
+   75 % → 99 % en 24 h · volume 24 h 6,760 $
+   https://kalshi.com/markets/kxopenvreq
+```
