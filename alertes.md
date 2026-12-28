@@ -6318,3 +6318,12 @@
    70 % → 91 % en 24 h · volume 24 h 13,059 $
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 28/12/2026 05:20
+
+```
+[ 24] 🚀 Envolée de cote · Kalshi · 28/12 05:19
+   Remain Rotten Tomatoes score? — Above 60
+   45 % → 65 % en 24 h · volume 24 h 9,464 $
+   https://kalshi.com/markets/kxrt
+```
