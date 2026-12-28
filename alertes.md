@@ -6309,3 +6309,12 @@
    27 % → 47 % en 1 h · volume 24 h 94,726 $
    https://polymarket.com/event/will-sheikh-hasina-return-to-bangladesh-by-december-17
 ```
+
+## Scan du 28/12/2026 04:34
+
+```
+[ 25] 🚀 Envolée de cote · Kalshi · 28/12 04:33
+   Mr. Irrelevant Rotten Tomatoes score? — Above 90
+   70 % → 91 % en 24 h · volume 24 h 13,059 $
+   https://kalshi.com/markets/kxrt
+```
