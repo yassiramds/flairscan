@@ -6480,3 +6480,22 @@
    19 % → 39 % en 24 h · volume 24 h 6,260 $
    https://kalshi.com/markets/kxhegsethimpeach
 ```
+
+## Scan du 28/12/2026 19:37
+
+```
+[ 63] 🎯 Flux Kalshi · Kalshi · 28/12 19:37
+   Will it be reported by any of the Source Agencies that Donald Trump vetoes the Export Controls Modernization Act of 2026 before Feb 1, 2027?
+   5,211 $ échangés en 24 h sur « YES — Vetoed » à 8 % — 56 % de tout le volume historique du marché [Politics]
+   https://kalshi.com/markets/kxchipbilloutcome
+
+[ 31] 🚀 Envolée de cote · Kalshi · 28/12 19:37
+   Will the President sign at least 1 Executive Order between Dec 27, 2026 and Jan 2, 2027? — At least 1
+   70 % → 96 % en 24 h · volume 24 h 10,266 $
+   https://kalshi.com/markets/kxeoweek
+
+[ 28] 🚀 Envolée de cote · Kalshi · 28/12 19:37
+   Will Pete Hegseth be impeached before May 1, 2027? — Before May 1, 2027
+   43 % → 67 % en 24 h · volume 24 h 7,262 $
+   https://kalshi.com/markets/kxhegsethimpeach
+```
