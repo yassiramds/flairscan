@@ -6336,3 +6336,12 @@
    37 % → 1 % en 24 h · volume 24 h 33,126 $
    https://polymarket.com/event/elon-musk-of-tweets-december-26-december-28-2026
 ```
+
+## Scan du 28/12/2026 07:37
+
+```
+[ 25] 🚀 Envolée de cote · Kalshi · 28/12 07:36
+   New Rivian R2 BEV sales in California in Q4 2026 · At least 3000
+   83 % → 62 % en 24 h · volume 24 h 7,272 $
+   https://kalshi.com/markets/kxcazevrivnr2
+```
