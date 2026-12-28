@@ -6499,3 +6499,12 @@
    43 % → 67 % en 24 h · volume 24 h 7,262 $
    https://kalshi.com/markets/kxhegsethimpeach
 ```
+
+## Scan du 28/12/2026 20:07
+
+```
+[ 60] 🚀 Envolée de cote · Polymarket · 28/12 20:07
+   Will Trump veto the chip export bill?
+   32 % → 3 % en 24 h · volume 24 h 301,165 $
+   https://polymarket.com/event/will-trump-veto-the-chip-export-bill
+```
