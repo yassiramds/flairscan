@@ -6282,3 +6282,12 @@
    14 % → 40 % en 24 h · volume 24 h 48,900 $
    https://polymarket.com/event/elon-musk-of-tweets-december-26-december-28-2026
 ```
+
+## Scan du 28/12/2026 02:16
+
+```
+[ 44] 🚀 Envolée de cote · Kalshi · 28/12 02:16
+   Will the number of distinct days with a Getty Images editorial photo of Trump be exactly 4 between Dec 21, 2026 and Dec 27, 2026?
+   76 % → 39 % en 24 h · volume 24 h 17,348 $
+   https://kalshi.com/markets/kxtrumpphoto
+```
