@@ -6370,3 +6370,12 @@
    Portefeuille 0x5e0dcf92cefc41bce3494f — créé il y a ?, 16 trades au total
    https://polymarket.com/market/will-the-us-invade-cuba-in-2026
 ```
+
+## Scan du 28/12/2026 09:10
+
+```
+[ 25] 🚀 Envolée de cote · Kalshi · 28/12 09:09
+   How many launches will SpaceX have in 2026? — Above 141
+   81 % → 60 % en 24 h · volume 24 h 11,103 $
+   https://kalshi.com/markets/kxspacexcount
+```
