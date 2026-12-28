@@ -6291,3 +6291,12 @@
    76 % → 39 % en 24 h · volume 24 h 17,348 $
    https://kalshi.com/markets/kxtrumpphoto
 ```
+
+## Scan du 28/12/2026 03:03
+
+```
+[ 65] 🚀 Envolée de cote · Kalshi · 28/12 03:02
+   Jumanji: Open World Rotten Tomatoes score? — Above 45
+   36 % → 2 % en 24 h · volume 24 h 5,056 $
+   https://kalshi.com/markets/kxrt
+```
