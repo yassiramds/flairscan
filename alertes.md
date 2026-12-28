@@ -6417,3 +6417,12 @@
    36 % → 10 % en 24 h · volume 24 h 66,384 $
    https://polymarket.com/event/which-artists-will-release-a-new-song-in-2026
 ```
+
+## Scan du 28/12/2026 11:58
+
+```
+[ 30] 🚀 Envolée de cote · Polymarket · 28/12 11:58
+   Israel military action against Lebanon on December 29?
+   78 % → 52 % en 24 h · volume 24 h 690,402 $
+   https://polymarket.com/event/israel-military-action-against-lebanon-on-december-2026
+```
