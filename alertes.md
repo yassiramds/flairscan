@@ -6426,3 +6426,23 @@
    78 % → 52 % en 24 h · volume 24 h 690,402 $
    https://polymarket.com/event/israel-military-action-against-lebanon-on-december-2026
 ```
+
+## Scan du 28/12/2026 12:13
+
+```
+[ 90] 🚀 Envolée de cote · Kalshi · 28/12 12:13
+   Will SpaceX release Grok 4.8 or greater before Jan 1, 2027? — Before Jan 1, 2027
+   21 % → 96 % en 24 h · volume 24 h 10,415 $
+   https://kalshi.com/markets/kxgrok
+
+[ 84] 🕵️ Wallet frais · Polymarket · 28/12 11:59
+   Will there be no change in Fed interest rates after the January 2027 meeting?
+   8,582 $ sur « Yes » à 12 % → gain potentiel 73,982 $ (3 ordre(s))
+   Portefeuille RRRRRRRRL — créé il y a 194.9 j, 4 trades au total
+   https://polymarket.com/market/will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505
+
+[ 50] 🚀 Envolée de cote · Kalshi · 28/12 12:13
+   Will Frank Ocean release a new song 2026?
+   31 % → 10 % en 24 h · volume 24 h 6,589 $
+   https://kalshi.com/markets/kxsongrelease
+```
