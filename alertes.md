@@ -6195,3 +6195,27 @@
    Portefeuille RefundSatoshiMarket — créé il y a 90.2 j, 247 trades au total
    https://polymarket.com/market/will-jon-ossoff-win-the-2028-democratic-presidential-nomination-885
 ```
+
+## Scan du 28/12/2026 01:01
+
+```
+[100] 🚀 Envolée de cote · Polymarket · 28/12 01:01
+   Will voter turnout in the first round of the 2026 Serbia presidential election be 30-35%?
+   10 % → 98 % en 24 h · volume 24 h 100,166 $
+   https://polymarket.com/event/serbia-presidential-election-first-round-turnout-lower-strikes
+
+[ 62] 🚀 Envolée de cote · Polymarket · 28/12 01:01
+   Will voter turnout in the first round of the 2026 Serbia presidential election be 40-45%?
+   31 % → 0 % en 24 h · volume 24 h 48,360 $
+   https://polymarket.com/event/serbia-presidential-election-first-round-turnout-lower-strikes
+
+[ 61] 🚀 Envolée de cote · Polymarket · 28/12 01:01
+   Will voter turnout in the first round of the 2026 Serbia presidential election be 35-40%?
+   32 % → 1 % en 24 h · volume 24 h 79,859 $
+   https://polymarket.com/event/serbia-presidential-election-first-round-turnout-lower-strikes
+
+[ 60] 🚀 Envolée de cote · Polymarket · 28/12 01:01
+   Houthis capture Taiz city by December 31?
+   74 % → 24 % en 24 h · volume 24 h 160,588 $
+   https://polymarket.com/event/houthis-capture-taiz-byptptpt-castle
+```
