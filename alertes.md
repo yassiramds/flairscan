@@ -6300,3 +6300,12 @@
    36 % → 2 % en 24 h · volume 24 h 5,056 $
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 28/12/2026 04:18
+
+```
+[ 24] 🚀 Envolée de cote · Polymarket · 28/12 04:18
+   Will Sheikh Hasina return to Bangladesh by December 31?
+   27 % → 47 % en 1 h · volume 24 h 94,726 $
+   https://polymarket.com/event/will-sheikh-hasina-return-to-bangladesh-by-december-17
+```
