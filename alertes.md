@@ -6517,3 +6517,12 @@
    29 % → 7 % en 24 h · volume 24 h 14,622 $
    https://kalshi.com/markets/kxchipbilloutcome
 ```
+
+## Scan du 28/12/2026 21:53
+
+```
+[ 69] 🎯 Flux Kalshi · Kalshi · 28/12 21:53
+   Will Trump announce a trade deal with Cuba before Jan 1, 2027?
+   7,017 $ échangés en 24 h sur « YES — Before Jan 1, 2027 » à 3 % — 41 % de tout le volume historique du marché [Politics]
+   https://kalshi.com/markets/kxtradedealcuba
+```
