@@ -6345,3 +6345,28 @@
    83 % → 62 % en 24 h · volume 24 h 7,272 $
    https://kalshi.com/markets/kxcazevrivnr2
 ```
+
+## Scan du 28/12/2026 08:24
+
+```
+[100] 🚀 Envolée de cote · Polymarket · 28/12 08:24
+   US strike on Cuba by December 31?
+   12 % → 100 % en 1 h · volume 24 h 1,107,345 $
+   https://polymarket.com/event/us-strike-on-cuba-by
+
+[100] 🚀 Envolée de cote · Polymarket · 28/12 08:24
+   US x Cuba military clash in 2026?
+   10 % → 94 % en 1 h · volume 24 h 63,549 $
+   https://polymarket.com/event/us-x-cuba-military-clash-in-2026
+
+[100] 🚀 Envolée de cote · Polymarket · 28/12 08:24
+   Will the US strike 8 countries in 2026?
+   86 % → 0 % en 1 h · volume 24 h 42,279 $
+   https://polymarket.com/event/how-many-different-countries-will-the-us-strike-in-2026
+
+[ 71] 🕵️ Wallet frais · Polymarket · 28/12 08:18
+   Will the U.S. invade Cuba in 2026?
+   3,787 $ sur « Yes » à 14 % → gain potentiel 26,074 $ (2 ordre(s))
+   Portefeuille 0x5e0dcf92cefc41bce3494f — créé il y a ?, 16 trades au total
+   https://polymarket.com/market/will-the-us-invade-cuba-in-2026
+```
