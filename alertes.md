@@ -6379,3 +6379,13 @@
    81 % → 60 % en 24 h · volume 24 h 11,103 $
    https://kalshi.com/markets/kxspacexcount
 ```
+
+## Scan du 28/12/2026 09:40
+
+```
+[ 90] 🕵️ Wallet frais · Polymarket · 28/12 09:28
+   Will China invade Taiwan by December 31, 2027?
+   10,000 $ sur « Yes » à 8 % → gain potentiel 125,000 $ (1 ordre(s))
+   Portefeuille happy7ucker1 — créé il y a 54.1 j, 1 trades au total
+   https://polymarket.com/market/will-china-invade-taiwan-by-december-31-2027
+```
