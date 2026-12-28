@@ -6508,3 +6508,12 @@
    32 % → 3 % en 24 h · volume 24 h 301,165 $
    https://polymarket.com/event/will-trump-veto-the-chip-export-bill
 ```
+
+## Scan du 28/12/2026 20:23
+
+```
+[ 51] 🚀 Envolée de cote · Kalshi · 28/12 20:22
+   Will it be reported by any of the Source Agencies that Donald Trump vetoes the Export Controls Modernization Act of 2026 before Feb 1, 2027? — Vetoed
+   29 % → 7 % en 24 h · volume 24 h 14,622 $
+   https://kalshi.com/markets/kxchipbilloutcome
+```
