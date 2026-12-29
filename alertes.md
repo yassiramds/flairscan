@@ -6614,3 +6614,12 @@
    77 % → 98 % en 24 h · volume 24 h 9,762 $
    https://kalshi.com/markets/kxtsaxmaspeakday
 ```
+
+## Scan du 29/12/2026 03:26
+
+```
+[ 60] 🚀 Envolée de cote · Polymarket · 29/12 03:26
+   Will the next Grok model (4.8+) be released on December 29, 2026?
+   40 % → 11 % en 1 h · volume 24 h 70,631 $
+   https://polymarket.com/event/next-grok-model-4pt8-released-onptptpt-20261201
+```
