@@ -6714,3 +6714,12 @@
    32 % → 88 % en 24 h · volume 24 h 5,123 $
    https://kalshi.com/markets/kxactbluetop
 ```
+
+## Scan du 29/12/2026 15:42
+
+```
+[ 30] 🚀 Envolée de cote · Polymarket · 29/12 15:42
+   Will Magnus Carlsen win the 2026 FIDE World Blitz Open Championship?
+   56 % → 32 % en 1 h · volume 24 h 44,619 $
+   https://polymarket.com/event/2026-fide-world-blitz-championship-winner
+```
