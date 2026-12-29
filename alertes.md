@@ -6664,3 +6664,12 @@
    32 % → 59 % en 24 h · volume 24 h 53,595 $
    https://polymarket.com/event/elon-musk-of-tweets-december-22-december-29-2026
 ```
+
+## Scan du 29/12/2026 07:00
+
+```
+[100] 🚀 Envolée de cote · Polymarket · 29/12 07:00
+   Will the US strike 9 countries in 2026?
+   13 % → 96 % en 24 h · volume 24 h 51,263 $
+   https://polymarket.com/event/how-many-different-countries-will-the-us-strike-in-2026
+```
