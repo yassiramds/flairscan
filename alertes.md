@@ -6705,3 +6705,12 @@
    48 % → 19 % en 24 h · volume 24 h 140,767 $
    https://polymarket.com/event/which-artists-will-release-a-new-song-in-2026
 ```
+
+## Scan du 29/12/2026 15:11
+
+```
+[ 67] 🚀 Envolée de cote · Kalshi · 29/12 15:11
+   Will Alexandria Ocasio-Cortez be the top ActBlue fundraiser on Jan 1 at 10:00 AM ET?
+   32 % → 88 % en 24 h · volume 24 h 5,123 $
+   https://kalshi.com/markets/kxactbluetop
+```
