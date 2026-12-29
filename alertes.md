@@ -6723,3 +6723,17 @@
    56 % → 32 % en 1 h · volume 24 h 44,619 $
    https://polymarket.com/event/2026-fide-world-blitz-championship-winner
 ```
+
+## Scan du 29/12/2026 20:35
+
+```
+[ 61] 🚀 Envolée de cote · Kalshi · 29/12 20:34
+   Will there be more than 11000 measles cases in 2026? — Above 11000
+   12 % → 42 % en 24 h · volume 24 h 19,730 $
+   https://kalshi.com/markets/kxmeasles
+
+[ 26] 🚀 Envolée de cote · Kalshi · 29/12 20:34
+   Will there be more than 10000 measles cases in 2026? — Above 10000
+   77 % → 99 % en 24 h · volume 24 h 94,728 $
+   https://kalshi.com/markets/kxmeasles
+```
