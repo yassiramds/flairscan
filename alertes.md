@@ -6549,3 +6549,68 @@
    75 % → 99 % en 24 h · volume 24 h 6,760 $
    https://kalshi.com/markets/kxopenvreq
 ```
+
+## Scan du 29/12/2026 02:56
+
+```
+[ 73] 🎯 Flux Kalshi · Kalshi · 29/12 02:55
+   Narnia: The Magician's Nephew Rotten Tomatoes score?
+   7,791 $ échangés en 24 h sur « YES — Above 90 » à 8 % — 79 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+
+[ 65] 🚀 Envolée de cote · Polymarket · 29/12 02:55
+   Will the average Ornn H200 rental price in December 2026 be above $5.50?
+   35 % → 2 % en 24 h · volume 24 h 79,256 $
+   https://polymarket.com/event/h200-average-rental-price-in-december-2026
+
+[ 64] 🕵️ Wallet frais · Polymarket · 29/12 01:53
+   Will Mirra Andreeva win the 2027 Women's Australian Open?
+   3,725 $ sur « Yes » à 21 % → gain potentiel 17,870 $ (1 ordre(s))
+   Portefeuille squigglyhare8191 — créé il y a 0.8 j, 1 trades au total
+   https://polymarket.com/market/will-mirra-andreeva-win-the-2027-womens-australian-open
+
+[ 57] 🎯 Flux Kalshi · Kalshi · 29/12 02:55
+   Will SpaceX release Grok 4.8 or greater before Jan 1, 2027?
+   10,479 $ échangés en 24 h sur « YES — Before Jan 1, 2027 » à 24 % — 71 % de tout le volume historique du marché [Science and Technology]
+   https://kalshi.com/markets/kxgrok
+
+[ 55] 🚀 Envolée de cote · Polymarket · 29/12 02:55
+   Will Sheikh Hasina return to Bangladesh by December 31?
+   27 % → 1 % en 24 h · volume 24 h 212,290 $
+   https://polymarket.com/event/will-sheikh-hasina-return-to-bangladesh-by-december-17
+
+[ 50] 🚀 Envolée de cote · Kalshi · 29/12 02:55
+   Will Pete Hegseth be impeached before Mar 1, 2027? — Before Mar 1, 2027
+   19 % → 40 % en 24 h · volume 24 h 8,561 $
+   https://kalshi.com/markets/kxhegsethimpeach
+
+[ 36] 🚀 Envolée de cote · Polymarket · 29/12 02:55
+   Exponential Time Hypothesis disproof confirmed by December 31, 2026?
+   70 % → 100 % en 24 h · volume 24 h 97,744 $
+   https://polymarket.com/event/exponential-time-hypothesis-disproof-confirmed-by
+
+[ 35] 🚀 Envolée de cote · Polymarket · 29/12 02:55
+   Next Grok Model (4.8+) released by December 31, 2026?
+   56 % → 27 % en 1 h · volume 24 h 65,810 $
+   https://polymarket.com/event/next-grok-model-4pt8-released-by
+
+[ 31] 🚀 Envolée de cote · Kalshi · 29/12 02:55
+   Will Pete Hegseth be impeached before May 1, 2027? — Before May 1, 2027
+   43 % → 69 % en 24 h · volume 24 h 7,633 $
+   https://kalshi.com/markets/kxhegsethimpeach
+
+[ 31] 🚀 Envolée de cote · Kalshi · 29/12 02:55
+   Remain Rotten Tomatoes score? — Above 70
+   57 % → 31 % en 24 h · volume 24 h 5,275 $
+   https://kalshi.com/markets/kxrt
+
+[ 25] 🚀 Envolée de cote · Kalshi · 29/12 02:55
+   Will Pete Hegseth be impeached before Apr 1, 2027? — Before Apr 1, 2027
+   29 % → 50 % en 24 h · volume 24 h 10,612 $
+   https://kalshi.com/markets/kxhegsethimpeach
+
+[ 25] 🚀 Envolée de cote · Kalshi · 29/12 02:55
+   Will December 27 be the busiest day for Christmas air travel? — Dec. 27
+   77 % → 98 % en 24 h · volume 24 h 9,762 $
+   https://kalshi.com/markets/kxtsaxmaspeakday
+```
