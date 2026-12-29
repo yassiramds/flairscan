@@ -6646,3 +6646,12 @@
    28 % → 3 % en 24 h · volume 24 h 76,989 $
    https://polymarket.com/event/elon-musk-of-tweets-december-22-december-29-2026
 ```
+
+## Scan du 29/12/2026 05:13
+
+```
+[ 28] 🚀 Envolée de cote · Kalshi · 29/12 05:12
+   Will the President sign at least 1 Executive Order between Dec 27, 2026 and Jan 2, 2027? — At least 1
+   93 % → 69 % en 24 h · volume 24 h 11,166 $
+   https://kalshi.com/markets/kxeoweek
+```
