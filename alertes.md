@@ -6655,3 +6655,12 @@
    93 % → 69 % en 24 h · volume 24 h 11,166 $
    https://kalshi.com/markets/kxeoweek
 ```
+
+## Scan du 29/12/2026 06:45
+
+```
+[ 31] 🚀 Envolée de cote · Polymarket · 29/12 06:44
+   Will Elon Musk post 340-359 tweets from December 22 to December 29, 2026?
+   32 % → 59 % en 24 h · volume 24 h 53,595 $
+   https://polymarket.com/event/elon-musk-of-tweets-december-22-december-29-2026
+```
