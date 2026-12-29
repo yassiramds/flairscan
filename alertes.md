@@ -6747,3 +6747,12 @@
    Portefeuille YouSillyGoose — créé il y a 3.1 j, 3 trades au total
    https://polymarket.com/market/will-jd-vance-win-the-2028-us-presidential-election
 ```
+
+## Scan du 29/12/2026 22:06
+
+```
+[ 25] 🚀 Envolée de cote · Kalshi · 29/12 22:06
+   Artificial Rotten Tomatoes score? — Above 88
+   38 % → 59 % en 24 h · volume 24 h 8,526 $
+   https://kalshi.com/markets/kxrt
+```
