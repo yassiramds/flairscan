@@ -6623,3 +6623,17 @@
    40 % → 11 % en 1 h · volume 24 h 70,631 $
    https://polymarket.com/event/next-grok-model-4pt8-released-onptptpt-20261201
 ```
+
+## Scan du 29/12/2026 03:42
+
+```
+[ 30] 🎯 Flux Kalshi · Kalshi · 29/12 03:41
+   Artificial Rotten Tomatoes score?
+   5,279 $ échangés en 24 h sur « YES — Above 89 » à 35 % — 42 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+
+[ 28] 🚀 Envolée de cote · Kalshi · 29/12 03:41
+   Will SpaceX release Grok 4.8 or greater before Jan 1, 2027? — Before Jan 1, 2027
+   45 % → 21 % en 24 h · volume 24 h 16,444 $
+   https://kalshi.com/markets/kxgrok
+```
