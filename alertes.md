@@ -6696,3 +6696,12 @@
    39 % → 75 % en 24 h · volume 24 h 8,248 $
    https://kalshi.com/markets/kxusgascpi
 ```
+
+## Scan du 29/12/2026 13:41
+
+```
+[ 59] 🚀 Envolée de cote · Polymarket · 29/12 13:40
+   Will Frank Ocean release a new song in 2026?
+   48 % → 19 % en 24 h · volume 24 h 140,767 $
+   https://polymarket.com/event/which-artists-will-release-a-new-song-in-2026
+```
