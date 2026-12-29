@@ -6687,3 +6687,12 @@
    65 % → 35 % en 24 h · volume 24 h 697,603 $
    https://polymarket.com/event/israel-military-action-against-lebanon-on-december-2026
 ```
+
+## Scan du 29/12/2026 12:09
+
+```
+[ 43] 🚀 Envolée de cote · Kalshi · 29/12 12:09
+   Will Gasoline (All Types) in U.S. City Average for December 2026 be above 326? — Above 326
+   39 % → 75 % en 24 h · volume 24 h 8,248 $
+   https://kalshi.com/markets/kxusgascpi
+```
