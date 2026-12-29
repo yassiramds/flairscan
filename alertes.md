@@ -6673,3 +6673,17 @@
    13 % → 96 % en 24 h · volume 24 h 51,263 $
    https://polymarket.com/event/how-many-different-countries-will-the-us-strike-in-2026
 ```
+
+## Scan du 29/12/2026 10:38
+
+```
+[ 70] 🎯 Flux Kalshi · Kalshi · 29/12 10:38
+   Children of Blood and Bone Rotten Tomatoes score?
+   5,416 $ échangés en 24 h sur « YES — Above 80 » à 3 % — 59 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+
+[ 36] 🚀 Envolée de cote · Polymarket · 29/12 10:38
+   Israel military action against Lebanon on December 29?
+   65 % → 35 % en 24 h · volume 24 h 697,603 $
+   https://polymarket.com/event/israel-military-action-against-lebanon-on-december-2026
+```
