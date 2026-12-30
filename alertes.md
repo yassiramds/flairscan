@@ -6852,3 +6852,13 @@
    33 % → 1 % en 24 h · volume 24 h 36,673 $
    https://polymarket.com/event/elon-musk-of-tweets-december-28-december-30-2026
 ```
+
+## Scan du 30/12/2026 12:50
+
+```
+[ 49] 🕵️ Wallet frais · Polymarket · 30/12 12:41
+   Israel x Iran ceasefire continues through December 31, 2027?
+   3,177 $ sur « Yes » à 33 % → gain potentiel 9,635 $ (1 ordre(s))
+   Portefeuille snappylobster3603 — créé il y a 4.1 j, 28 trades au total
+   https://polymarket.com/market/israel-x-iran-ceasefire-continues-through-december-31-2027
+```
