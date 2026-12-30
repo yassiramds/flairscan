@@ -6789,3 +6789,12 @@
    77 % → 98 % en 24 h · volume 24 h 107,762 $
    https://kalshi.com/markets/kxmeasles
 ```
+
+## Scan du 30/12/2026 02:42
+
+```
+[ 61] 🎯 Flux Kalshi · Kalshi · 30/12 02:42
+   Will SpaceX release Grok 4.8 or greater before Jan 1, 2027?
+   16,450 $ échangés en 24 h sur « YES — Before Jan 1, 2027 » à 25 % — 59 % de tout le volume historique du marché [Science and Technology]
+   https://kalshi.com/markets/kxgrok
+```
