@@ -6904,3 +6904,22 @@
    85 % → 55 % en 24 h · volume 24 h 5,609 $
    https://kalshi.com/markets/kxgrok
 ```
+
+## Scan du 30/12/2026 19:16
+
+```
+[ 57] 🚀 Envolée de cote · Kalshi · 30/12 19:15
+   Will Mike Waltz be out as Ambassador to the United Nations before 2027?
+   45 % → 18 % en 24 h · volume 24 h 11,634 $
+   https://kalshi.com/markets/kxtrumpadminleave
+
+[ 38] 🚀 Envolée de cote · Kalshi · 30/12 19:15
+   DeepSeek market share this week (OpenRouter) — Above 37.7%
+   55 % → 87 % en 24 h · volume 24 h 5,558 $
+   https://kalshi.com/markets/kxdeepshare
+
+[ 37] 🚀 Envolée de cote · Polymarket · 30/12 19:15
+   US x Cuba effective ceasefire continues through January 5, 2027?
+   50 % → 82 % en 24 h · volume 24 h 85,934 $
+   https://polymarket.com/event/us-cuba-effective-ceasefire-continues-through
+```
