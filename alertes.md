@@ -6877,3 +6877,12 @@
    38 % → 100 % en 1 h · volume 24 h 50,267 $
    https://polymarket.com/event/nato-downs-another-russian-drone-byptptpt-20261022
 ```
+
+## Scan du 30/12/2026 16:28
+
+```
+[ 28] 🚀 Envolée de cote · Polymarket · 30/12 16:28
+   Will Elon Musk post 65-89 tweets from December 28 to December 30, 2026?
+   52 % → 28 % en 1 h · volume 24 h 43,440 $
+   https://polymarket.com/event/elon-musk-of-tweets-december-28-december-30-2026
+```
