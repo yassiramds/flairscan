@@ -6984,3 +6984,12 @@
    75 % → 96 % en 24 h · volume 24 h 7,938 $
    https://kalshi.com/markets/kxtrumpact
 ```
+
+## Scan du 31/12/2026 00:44
+
+```
+[ 58] 🚀 Envolée de cote · Kalshi · 31/12 00:44
+   Will the President sign 180 or above bills in Dec 2026? — At least 180
+   50 % → 99 % en 24 h · volume 24 h 5,724 $
+   https://kalshi.com/markets/kxbillssigned
+```
