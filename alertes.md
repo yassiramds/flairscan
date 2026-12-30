@@ -6798,3 +6798,12 @@
    16,450 $ échangés en 24 h sur « YES — Before Jan 1, 2027 » à 25 % — 59 % de tout le volume historique du marché [Science and Technology]
    https://kalshi.com/markets/kxgrok
 ```
+
+## Scan du 30/12/2026 04:13
+
+```
+[ 75] 🚀 Envolée de cote · Kalshi · 30/12 04:13
+   Will Alexandria Ocasio-Cortez be the top ActBlue fundraiser on Jan 1 at 10:00 AM ET?
+   30 % → 93 % en 24 h · volume 24 h 5,039 $
+   https://kalshi.com/markets/kxactbluetop
+```
