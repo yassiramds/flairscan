@@ -6966,3 +6966,12 @@
    75 % → 39 % en 24 h · volume 24 h 8,883 $
    https://kalshi.com/markets/kxbills
 ```
+
+## Scan du 30/12/2026 23:13
+
+```
+[ 84] 🎯 Flux Kalshi · Kalshi · 30/12 23:12
+   How many launches will SpaceX have in 2026?
+   13,114 $ échangés en 24 h sur « YES — Above 141 » à 1 % — 59 % de tout le volume historique du marché [Science and Technology]
+   https://kalshi.com/markets/kxspacexcount
+```
