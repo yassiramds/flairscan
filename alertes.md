@@ -6895,3 +6895,12 @@
    57 % → 88 % en 1 h · volume 24 h 47,092 $
    https://polymarket.com/event/2026-fide-world-blitz-championship-winner
 ```
+
+## Scan du 30/12/2026 18:30
+
+```
+[ 35] 🚀 Envolée de cote · Kalshi · 30/12 18:30
+   Will SpaceX release Grok 4.8 or greater before Jan 8, 2027? — Before Jan 8, 2027
+   85 % → 55 % en 24 h · volume 24 h 5,609 $
+   https://kalshi.com/markets/kxgrok
+```
