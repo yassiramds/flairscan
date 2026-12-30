@@ -6765,3 +6765,27 @@
    72 % → 3 % en 24 h · volume 24 h 25,589 $
    https://kalshi.com/markets/kxspacexcount
 ```
+
+## Scan du 30/12/2026 01:11
+
+```
+[100] 🚀 Envolée de cote · Polymarket · 30/12 01:11
+   Will the next Grok model (4.8+) be released on December 29, 2026?
+   83 % → 0 % en 24 h · volume 24 h 83,714 $
+   https://polymarket.com/event/next-grok-model-4pt8-released-onptptpt-20261201
+
+[ 94] 🚀 Envolée de cote · Kalshi · 30/12 01:11
+   How many launches will SpaceX have in 2026? — Above 141
+   69 % → 11 % en 24 h · volume 24 h 52,872 $
+   https://kalshi.com/markets/kxspacexcount
+
+[ 86] 🚀 Envolée de cote · Kalshi · 30/12 01:11
+   Will SpaceX release Grok 4.8 or greater before Jan 1, 2027? — Before Jan 1, 2027
+   94 % → 22 % en 24 h · volume 24 h 42,858 $
+   https://kalshi.com/markets/kxgrok
+
+[ 25] 🚀 Envolée de cote · Kalshi · 30/12 01:11
+   Will there be more than 10000 measles cases in 2026? — Above 10000
+   77 % → 98 % en 24 h · volume 24 h 107,762 $
+   https://kalshi.com/markets/kxmeasles
+```
