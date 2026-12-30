@@ -6862,3 +6862,18 @@
    Portefeuille snappylobster3603 — créé il y a 4.1 j, 28 trades au total
    https://polymarket.com/market/israel-x-iran-ceasefire-continues-through-december-31-2027
 ```
+
+## Scan du 30/12/2026 16:13
+
+```
+[ 91] 🕵️ Wallet frais · Polymarket · 30/12 15:12
+   Will there be no change in Fed interest rates after the January 2027 meeting?
+   14,870 $ sur « Yes » à 13 % → gain potentiel 116,246 $ (3 ordre(s))
+   Portefeuille crispynewt7433 — créé il y a 0.1 j, 1 trades au total
+   https://polymarket.com/market/will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505
+
+[ 74] 🚀 Envolée de cote · Polymarket · 30/12 16:13
+   NATO downs another Russian drone by December 31?
+   38 % → 100 % en 1 h · volume 24 h 50,267 $
+   https://polymarket.com/event/nato-downs-another-russian-drone-byptptpt-20261022
+```
