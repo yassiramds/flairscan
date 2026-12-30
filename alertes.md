@@ -6807,3 +6807,12 @@
    30 % → 93 % en 24 h · volume 24 h 5,039 $
    https://kalshi.com/markets/kxactbluetop
 ```
+
+## Scan du 30/12/2026 04:58
+
+```
+[ 26] 🚀 Envolée de cote · Kalshi · 30/12 04:58
+   Will the President sign at least 1 Executive Order between Dec 27, 2026 and Jan 2, 2027? — At least 1
+   69 % → 91 % en 24 h · volume 24 h 5,541 $
+   https://kalshi.com/markets/kxeoweek
+```
