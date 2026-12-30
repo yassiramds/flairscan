@@ -6825,3 +6825,12 @@
    6 % → 47 % en 24 h · volume 24 h 49,832 $
    https://polymarket.com/event/elon-musk-of-tweets-december-28-december-30-2026
 ```
+
+## Scan du 30/12/2026 07:47
+
+```
+[100] 🚀 Envolée de cote · Polymarket · 30/12 07:47
+   Will there be at least 10000 measles cases in the U.S. in 2026?
+   73 % → 6 % en 24 h · volume 24 h 41,409 $
+   https://polymarket.com/event/measles-cases-in-us-in-2026
+```
