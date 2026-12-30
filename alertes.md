@@ -6923,3 +6923,37 @@
    50 % → 82 % en 24 h · volume 24 h 85,934 $
    https://polymarket.com/event/us-cuba-effective-ceasefire-continues-through
 ```
+
+## Scan du 30/12/2026 21:33
+
+```
+[100] 🚀 Envolée de cote · Kalshi · 30/12 21:32
+   Will Trump issue his next veto before Jan 1, 2027? — Before Jan 1, 2027
+   8 % → 99 % en 24 h · volume 24 h 7,313 $
+   https://kalshi.com/markets/kxnexttrumpveto
+
+[100] 🚀 Envolée de cote · Kalshi · 30/12 21:32
+   Will Trump veto at least 2 bills before Jan 1, 2027? — At least 2
+   9 % → 99 % en 24 h · volume 24 h 7,059 $
+   https://kalshi.com/markets/kxvetocount
+
+[100] 🚀 Envolée de cote · Kalshi · 30/12 21:32
+   Will Trump veto at least 3 bills before Jan 1, 2027? — At least 3
+   8 % → 93 % en 24 h · volume 24 h 7,276 $
+   https://kalshi.com/markets/kxvetocount
+
+[100] 🚀 Envolée de cote · Kalshi · 30/12 21:32
+   Will Trump veto at least 4 bills before Jan 1, 2027? — At least 4
+   5 % → 90 % en 24 h · volume 24 h 24,335 $
+   https://kalshi.com/markets/kxvetocount
+
+[ 43] 🚀 Envolée de cote · Kalshi · 30/12 21:32
+   Will Trump issue his next veto before Feb 1, 2027? — Before Feb 1, 2027
+   61 % → 97 % en 24 h · volume 24 h 12,450 $
+   https://kalshi.com/markets/kxnexttrumpveto
+
+[ 28] 🚀 Envolée de cote · Kalshi · 30/12 21:32
+   Will legislation that bars government agencies or private entities from using ADS-B aircraft-tracking data to identify aircraft for the purpose of obtaining revenue from the aircraft owner or operator without consent become law before Jan 1, 2027? — ADS-B revenue-use restriction
+   81 % → 57 % en 24 h · volume 24 h 6,143 $
+   https://kalshi.com/markets/kxbills
+```
