@@ -6843,3 +6843,12 @@
    92 % → 63 % en 24 h · volume 24 h 7,211 $
    https://kalshi.com/markets/kxgoogshare
 ```
+
+## Scan du 30/12/2026 09:48
+
+```
+[ 63] 🚀 Envolée de cote · Polymarket · 30/12 09:48
+   Will Elon Musk post 90-114 tweets from December 28 to December 30, 2026?
+   33 % → 1 % en 24 h · volume 24 h 36,673 $
+   https://polymarket.com/event/elon-musk-of-tweets-december-28-december-30-2026
+```
