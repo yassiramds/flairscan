@@ -6975,3 +6975,12 @@
    13,114 $ échangés en 24 h sur « YES — Above 141 » à 1 % — 59 % de tout le volume historique du marché [Science and Technology]
    https://kalshi.com/markets/kxspacexcount
 ```
+
+## Scan du 30/12/2026 23:58
+
+```
+[ 25] 🚀 Envolée de cote · Kalshi · 30/12 23:58
+   Will there be at least 2 presidential actions in the week of Dec 27, 2026? — At least 2
+   75 % → 96 % en 24 h · volume 24 h 7,938 $
+   https://kalshi.com/markets/kxtrumpact
+```
