@@ -6957,3 +6957,12 @@
    81 % → 57 % en 24 h · volume 24 h 6,143 $
    https://kalshi.com/markets/kxbills
 ```
+
+## Scan du 30/12/2026 22:27
+
+```
+[ 43] 🚀 Envolée de cote · Kalshi · 30/12 22:26
+   Will legislation that mandates expanded adoption of ADS-B “Out” aircraft tracking technology become law before Jan 1, 2027? — ROTOR Act
+   75 % → 39 % en 24 h · volume 24 h 8,883 $
+   https://kalshi.com/markets/kxbills
+```
