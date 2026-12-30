@@ -6886,3 +6886,12 @@
    52 % → 28 % en 1 h · volume 24 h 43,440 $
    https://polymarket.com/event/elon-musk-of-tweets-december-28-december-30-2026
 ```
+
+## Scan du 30/12/2026 18:00
+
+```
+[ 36] 🚀 Envolée de cote · Polymarket · 30/12 18:00
+   Will Magnus Carlsen win the 2026 FIDE World Blitz Open Championship?
+   57 % → 88 % en 1 h · volume 24 h 47,092 $
+   https://polymarket.com/event/2026-fide-world-blitz-championship-winner
+```
