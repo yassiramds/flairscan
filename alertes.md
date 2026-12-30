@@ -6834,3 +6834,12 @@
    73 % → 6 % en 24 h · volume 24 h 41,409 $
    https://polymarket.com/event/measles-cases-in-us-in-2026
 ```
+
+## Scan du 30/12/2026 08:17
+
+```
+[ 34] 🚀 Envolée de cote · Kalshi · 30/12 08:17
+   Google market share this week (OpenRouter) — Above 10.9%
+   92 % → 63 % en 24 h · volume 24 h 7,211 $
+   https://kalshi.com/markets/kxgoogshare
+```
