@@ -7141,3 +7141,17 @@
    95 % → 67 % en 24 h · volume 24 h 18,877 $
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 31/12/2026 06:19
+
+```
+[ 22] 🚀 Envolée de cote · Polymarket · 31/12 06:19
+   US x Cuba effective ceasefire continues through February 28, 2027?
+   48 % → 29 % en 1 h · volume 24 h 103,883 $
+   https://polymarket.com/event/us-cuba-effective-ceasefire-continues-through
+
+[ 21] 🚀 Envolée de cote · Polymarket · 31/12 06:19
+   US x Cuba effective ceasefire continues through January 15, 2027?
+   62 % → 45 % en 1 h · volume 24 h 150,818 $
+   https://polymarket.com/event/us-cuba-effective-ceasefire-continues-through
+```
