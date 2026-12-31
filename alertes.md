@@ -7132,3 +7132,12 @@
    35 % → 87 % en 24 h · volume 24 h 6,066 $
    https://kalshi.com/markets/kxeoweek
 ```
+
+## Scan du 31/12/2026 06:04
+
+```
+[ 33] 🚀 Envolée de cote · Kalshi · 31/12 06:04
+   Ice Age: Boiling Point Rotten Tomatoes score? — Above 10
+   95 % → 67 % en 24 h · volume 24 h 18,877 $
+   https://kalshi.com/markets/kxrt
+```
