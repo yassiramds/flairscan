@@ -7277,3 +7277,22 @@
    22 % → 4 % en 1 h · volume 24 h 67,021 $
    https://polymarket.com/event/elon-musk-of-tweets-december-25-january-1-2027
 ```
+
+## Scan du 31/12/2026 22:51
+
+```
+[100] 🚀 Envolée de cote · Kalshi · 31/12 22:50
+   Will there be at least 5 presidential actions in the week of Dec 27, 2026? — At least 5
+   18 % → 99 % en 24 h · volume 24 h 6,211 $
+   https://kalshi.com/markets/kxtrumpact
+
+[100] 🚀 Envolée de cote · Kalshi · 31/12 22:50
+   Will there be at least 6 presidential actions in the week of Dec 27, 2026? — At least 6
+   7 % → 99 % en 24 h · volume 24 h 6,957 $
+   https://kalshi.com/markets/kxtrumpact
+
+[ 62] 🚀 Envolée de cote · Kalshi · 31/12 22:50
+   Will the tariff rate on Brazil imports be at least 20% on Jan 1, 2027? — 20% or above
+   47 % → 99 % en 24 h · volume 24 h 5,104 $
+   https://kalshi.com/markets/kxtariffratebr
+```
