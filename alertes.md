@@ -7155,3 +7155,17 @@
    62 % → 45 % en 1 h · volume 24 h 150,818 $
    https://polymarket.com/event/us-cuba-effective-ceasefire-continues-through
 ```
+
+## Scan du 31/12/2026 06:34
+
+```
+[ 21] 🚀 Envolée de cote · Polymarket · 31/12 06:34
+   US x Cuba effective ceasefire continues through January 5, 2027?
+   74 % → 56 % en 1 h · volume 24 h 88,954 $
+   https://polymarket.com/event/us-cuba-effective-ceasefire-continues-through
+
+[ 20] 🚀 Envolée de cote · Polymarket · 31/12 06:34
+   US x Cuba effective ceasefire continues through January 31, 2027?
+   53 % → 36 % en 1 h · volume 24 h 108,222 $
+   https://polymarket.com/event/us-cuba-effective-ceasefire-continues-through
+```
