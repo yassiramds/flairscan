@@ -7169,3 +7169,12 @@
    53 % → 36 % en 1 h · volume 24 h 108,222 $
    https://polymarket.com/event/us-cuba-effective-ceasefire-continues-through
 ```
+
+## Scan du 31/12/2026 12:45
+
+```
+[ 28] 🚀 Envolée de cote · Kalshi · 31/12 12:44
+   Ice Age: Boiling Point Rotten Tomatoes score? — Above 20
+   63 % → 39 % en 24 h · volume 24 h 5,101 $
+   https://kalshi.com/markets/kxrt
+```
