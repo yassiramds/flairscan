@@ -7205,3 +7205,28 @@
    56 % → 89 % en 24 h · volume 24 h 105,358 $
    https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20261126
 ```
+
+## Scan du 31/12/2026 19:47
+
+```
+[ 71] 🕵️ Wallet frais · Polymarket · 31/12 19:15
+   US x Iran effective ceasefire continues through December 31, 2026?
+   3,000 $ sur « Yes » à 13 % → gain potentiel 23,403 $ (2 ordre(s))
+   Portefeuille moodycrane7247 — créé il y a 6.4 j, 3 trades au total
+   https://polymarket.com/market/us-x-iran-effective-ceasefire-continues-through-december-31-20261130
+
+[ 68] 🎯 Flux Kalshi · Kalshi · 31/12 19:47
+   Will Texas enact a state income tax before 2028?
+   6,590 $ échangés en 24 h sur « YES — Before 2028 » à 5 % — 48 % de tout le volume historique du marché [Politics]
+   https://kalshi.com/markets/kxtxincometax
+
+[ 61] 🚀 Envolée de cote · Kalshi · 31/12 19:47
+   Pendulum Rotten Tomatoes score? — Above 30
+   31 % → 1 % en 24 h · volume 24 h 5,179 $
+   https://kalshi.com/markets/kxrt
+
+[ 35] 🚀 Envolée de cote · Kalshi · 31/12 19:47
+   Pendulum Rotten Tomatoes score? — Above 10
+   96 % → 66 % en 24 h · volume 24 h 20,600 $
+   https://kalshi.com/markets/kxrt
+```
