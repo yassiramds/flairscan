@@ -7123,3 +7123,12 @@
    80 % → 50 % en 24 h · volume 24 h 56,182 $
    https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20261126
 ```
+
+## Scan du 31/12/2026 05:19
+
+```
+[ 62] 🚀 Envolée de cote · Kalshi · 31/12 05:18
+   Will the President sign at least 2 Executive Orders between Dec 27, 2026 and Jan 2, 2027? — At least 2
+   35 % → 87 % en 24 h · volume 24 h 6,066 $
+   https://kalshi.com/markets/kxeoweek
+```
