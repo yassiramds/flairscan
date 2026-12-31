@@ -6993,3 +6993,62 @@
    50 % → 99 % en 24 h · volume 24 h 5,724 $
    https://kalshi.com/markets/kxbillssigned
 ```
+
+## Scan du 31/12/2026 01:30
+
+```
+[100] 🚀 Envolée de cote · Polymarket · 31/12 01:29
+   US x Iran effective ceasefire continues through December 31, 2026?
+   90 % → 17 % en 1 h · volume 24 h 160,915 $
+   https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130
+
+[100] 🚀 Envolée de cote · Kalshi · 31/12 01:29
+   Will Trump veto at least 2 bills before Jan 1, 2027? — At least 2
+   5 % → 96 % en 24 h · volume 24 h 6,801 $
+   https://kalshi.com/markets/kxvetocount
+
+[100] 🚀 Envolée de cote · Kalshi · 31/12 01:29
+   Will Trump veto at least 3 bills before Jan 1, 2027? — At least 3
+   2 % → 93 % en 24 h · volume 24 h 7,384 $
+   https://kalshi.com/markets/kxvetocount
+
+[100] 🚀 Envolée de cote · Kalshi · 31/12 01:29
+   Will Trump veto at least 4 bills before Jan 1, 2027? — At least 4
+   5 % → 95 % en 24 h · volume 24 h 26,558 $
+   https://kalshi.com/markets/kxvetocount
+
+[ 80] 🚀 Envolée de cote · Polymarket · 31/12 01:29
+   US x Iran effective ceasefire continues through January 8, 2027?
+   60 % → 14 % en 1 h · volume 24 h 65,659 $
+   https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130
+
+[ 58] 🚀 Envolée de cote · Kalshi · 31/12 01:29
+   Will the President sign 180 or above bills in Dec 2026? — At least 180
+   50 % → 99 % en 24 h · volume 24 h 5,724 $
+   https://kalshi.com/markets/kxbillssigned
+
+[ 49] 🚀 Envolée de cote · Kalshi · 31/12 01:29
+   Will SpaceX release Grok 4.8 or greater before Jan 8, 2027? — Before Jan 8, 2027
+   76 % → 35 % en 24 h · volume 24 h 5,465 $
+   https://kalshi.com/markets/kxgrok
+
+[ 34] 🚀 Envolée de cote · Kalshi · 31/12 01:29
+   Will legislation that mandates expanded adoption of ADS-B “Out” aircraft tracking technology become law before Jan 1, 2027? — ROTOR Act
+   75 % → 46 % en 24 h · volume 24 h 17,532 $
+   https://kalshi.com/markets/kxbills
+
+[ 34] 🚀 Envolée de cote · Kalshi · 31/12 01:29
+   Will legislation that bars government agencies or private entities from using ADS-B aircraft-tracking data to identify aircraft for the purpose of obtaining revenue from the aircraft owner or operator without consent become law before Jan 1, 2027? — ADS-B revenue-use restriction
+   78 % → 49 % en 24 h · volume 24 h 9,532 $
+   https://kalshi.com/markets/kxbills
+
+[ 33] 🚀 Envolée de cote · Kalshi · 31/12 01:29
+   Pendulum Rotten Tomatoes score? — Above 20
+   61 % → 33 % en 24 h · volume 24 h 9,966 $
+   https://kalshi.com/markets/kxrt
+
+[ 26] 🚀 Envolée de cote · Kalshi · 31/12 01:29
+   Will Mike Waltz be out as Ambassador to the United Nations before 2027?
+   47 % → 25 % en 24 h · volume 24 h 13,245 $
+   https://kalshi.com/markets/kxtrumpadminleave
+```
