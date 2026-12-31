@@ -7319,3 +7319,17 @@
    3 % → 32 % en 1 h · volume 24 h 59,330 $
    https://polymarket.com/event/how-many-jensen-huang-affairs-will-be-reported-by-december-31
 ```
+
+## Scan du 01/01/2027 00:07
+
+```
+[ 80] 🚀 Envolée de cote · Polymarket · 01/01 00:07
+   Will Elon Musk post 280-299 tweets from December 25 to January 1, 2027?
+   48 % → 2 % en 1 h · volume 24 h 64,381 $
+   https://polymarket.com/event/elon-musk-of-tweets-december-25-january-1-2027
+
+[ 65] 🚀 Envolée de cote · Polymarket · 01/01 00:07
+   Will Elon Musk post 320-339 tweets from December 25 to January 1, 2027?
+   7 % → 41 % en 1 h · volume 24 h 61,517 $
+   https://polymarket.com/event/elon-musk-of-tweets-december-25-january-1-2027
+```
