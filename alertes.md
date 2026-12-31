@@ -7052,3 +7052,27 @@
    47 % → 25 % en 24 h · volume 24 h 13,245 $
    https://kalshi.com/markets/kxtrumpadminleave
 ```
+
+## Scan du 31/12/2026 02:16
+
+```
+[ 77] 🚀 Envolée de cote · Polymarket · 31/12 02:15
+   US x Iran effective ceasefire continues through January 15, 2027?
+   48 % → 4 % en 1 h · volume 24 h 57,694 $
+   https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130
+
+[ 57] 🚀 Envolée de cote · Kalshi · 31/12 02:15
+   Pendulum Rotten Tomatoes score? — Above 25
+   44 % → 17 % en 24 h · volume 24 h 5,135 $
+   https://kalshi.com/markets/kxrt
+
+[ 56] 🚀 Envolée de cote · Polymarket · 31/12 02:15
+   US x Iran effective ceasefire continues through January 31, 2027?
+   29 % → 3 % en 1 h · volume 24 h 81,914 $
+   https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130
+
+[ 34] 🚀 Envolée de cote · Kalshi · 31/12 02:15
+   Pendulum Rotten Tomatoes score? — Above 15
+   85 % → 56 % en 24 h · volume 24 h 7,820 $
+   https://kalshi.com/markets/kxrt
+```
