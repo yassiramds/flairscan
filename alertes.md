@@ -7196,3 +7196,12 @@
    54 % → 33 % en 24 h · volume 24 h 12,306 $
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 31/12/2026 14:31
+
+```
+[ 39] 🚀 Envolée de cote · Polymarket · 31/12 14:31
+   Israel x Iran ceasefire continues through January 1, 2027?
+   56 % → 89 % en 24 h · volume 24 h 105,358 $
+   https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20261126
+```
