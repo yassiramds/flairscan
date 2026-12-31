@@ -7178,3 +7178,12 @@
    63 % → 39 % en 24 h · volume 24 h 5,101 $
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 31/12/2026 13:30
+
+```
+[ 58] 🎯 Flux Kalshi · Kalshi · 31/12 13:30
+   The Comeback King Rotten Tomatoes score?
+   6,474 $ échangés en 24 h sur « YES — Above 70 » à 17 % — 68 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+```
