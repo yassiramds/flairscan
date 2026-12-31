@@ -7244,3 +7244,27 @@
    73 % → 98 % en 1 h · volume 24 h 346,837 $
    https://polymarket.com/event/how-many-jensen-huang-affairs-will-be-reported-by-december-31
 ```
+
+## Scan du 31/12/2026 22:05
+
+```
+[100] 🚀 Envolée de cote · Kalshi · 31/12 22:04
+   Will xAI release Grok 5 before Feb 1, 2027? — Before February
+   12 % → 98 % en 24 h · volume 24 h 8,055 $
+   https://kalshi.com/markets/kxgrok
+
+[ 85] 🚀 Envolée de cote · Kalshi · 31/12 22:04
+   Will SpaceX release Grok 4.8 or greater before Jan 1, 2027? — Before Jan 1, 2027
+   10 % → 60 % en 24 h · volume 24 h 16,633 $
+   https://kalshi.com/markets/kxgrok
+
+[ 83] 🚀 Envolée de cote · Kalshi · 31/12 22:04
+   Will xAI release Grok 5 before Jan 1, 2027? — Before 2027
+   1 % → 50 % en 24 h · volume 24 h 14,140 $
+   https://kalshi.com/markets/kxgrok
+
+[ 56] 🚀 Envolée de cote · Polymarket · 31/12 22:04
+   Will Grok 5 be released by December 31, 2026?
+   4 % → 30 % en 1 h · volume 24 h 69,681 $
+   https://polymarket.com/event/grok-5-released-byptptpt-20260710195520919
+```
