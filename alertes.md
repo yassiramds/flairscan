@@ -7230,3 +7230,17 @@
    96 % → 66 % en 24 h · volume 24 h 20,600 $
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 31/12/2026 21:03
+
+```
+[ 56] 🚀 Envolée de cote · Polymarket · 31/12 21:03
+   EU country blames Russia for new sabotage attack by December 31, 2026?
+   32 % → 6 % en 1 h · volume 24 h 64,204 $
+   https://polymarket.com/event/eu-country-blames-russia-for-new-sabotage-attack-byptptpt-20261119
+
+[ 30] 🚀 Envolée de cote · Polymarket · 31/12 21:03
+   Will 4 Jensen Huang affairs be reported by December 31?
+   73 % → 98 % en 1 h · volume 24 h 346,837 $
+   https://polymarket.com/event/how-many-jensen-huang-affairs-will-be-reported-by-december-31
+```
