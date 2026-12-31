@@ -7305,3 +7305,17 @@
    24 % → 1 % en 1 h · volume 24 h 68,742 $
    https://polymarket.com/event/elon-musk-of-tweets-december-25-january-1-2027
 ```
+
+## Scan du 31/12/2026 23:52
+
+```
+[ 89] 🚀 Envolée de cote · Polymarket · 31/12 23:52
+   Next Grok Model (4.8+) released by December 31, 2026?
+   12 % → 65 % en 24 h · volume 24 h 60,490 $
+   https://polymarket.com/event/next-grok-model-4pt8-released-by
+
+[ 59] 🚀 Envolée de cote · Polymarket · 31/12 23:52
+   Will 5 Jensen Huang affairs be reported by December 31?
+   3 % → 32 % en 1 h · volume 24 h 59,330 $
+   https://polymarket.com/event/how-many-jensen-huang-affairs-will-be-reported-by-december-31
+```
