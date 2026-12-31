@@ -7076,3 +7076,12 @@
    85 % → 56 % en 24 h · volume 24 h 7,820 $
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 31/12/2026 03:02
+
+```
+[ 57] 🚀 Envolée de cote · Kalshi · 31/12 03:01
+   Will xAI release Grok 5 before Apr 1, 2027? — Before April
+   50 % → 98 % en 24 h · volume 24 h 8,657 $
+   https://kalshi.com/markets/kxgrok
+```
