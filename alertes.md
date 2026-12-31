@@ -7085,3 +7085,23 @@
    50 % → 98 % en 24 h · volume 24 h 8,657 $
    https://kalshi.com/markets/kxgrok
 ```
+
+## Scan du 31/12/2026 03:47
+
+```
+[ 80] 🕵️ Wallet frais · Polymarket · 31/12 03:43
+   US x Iran effective ceasefire continues through December 31, 2026?
+   4,000 $ sur « Yes » à 8 % → gain potentiel 51,053 $ (2 ordre(s))
+   Portefeuille chunkypanda3977 — créé il y a 6.7 j, 29 trades au total
+   https://polymarket.com/market/us-x-iran-effective-ceasefire-continues-through-december-31-20261130
+
+[ 67] 🚀 Envolée de cote · Kalshi · 31/12 03:47
+   Will there be at least 3 presidential actions in the week of Dec 27, 2026? — At least 3
+   43 % → 99 % en 24 h · volume 24 h 8,948 $
+   https://kalshi.com/markets/kxtrumpact
+
+[ 31] 🚀 Envolée de cote · Kalshi · 31/12 03:47
+   Will there be at least 2 presidential actions in the week of Dec 27, 2026? — At least 2
+   73 % → 99 % en 24 h · volume 24 h 11,495 $
+   https://kalshi.com/markets/kxtrumpact
+```
