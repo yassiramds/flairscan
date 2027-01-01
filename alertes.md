@@ -7481,3 +7481,12 @@
    62 % → 99 % en 1 h · volume 24 h 64,606 $
    https://polymarket.com/event/next-grok-model-4pt8-released-onptptpt-20261201
 ```
+
+## Scan du 01/01/2027 01:54
+
+```
+[ 57] 🎯 Flux Kalshi · Kalshi · 01/01 01:53
+   Will the Democratic candidate win the 2028 presidential election by 131 to 210 Electoral College votes?
+   5,229 $ échangés en 24 h sur « YES — Democratic by 131 to 210 » à 17 % — 76 % de tout le volume historique du marché [Elections]
+   https://kalshi.com/markets/ecmov
+```
