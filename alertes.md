@@ -7600,3 +7600,13 @@
    65 % → 11 % en 24 h · volume 24 h 5,184 $
    https://kalshi.com/markets/kxanthshare
 ```
+
+## Scan du 01/01/2027 13:27
+
+```
+[ 63] 🕵️ Wallet frais · Polymarket · 01/01 13:20
+   Israel x Iran ceasefire continues through January 2, 2027?
+   9,000 $ sur « No » à 30 % → gain potentiel 29,810 $ (2 ordre(s))
+   Portefeuille Rabbiddog — créé il y a 76.9 j, 0 trades au total
+   https://polymarket.com/market/israel-x-iran-ceasefire-continues-through-january-2-2027
+```
