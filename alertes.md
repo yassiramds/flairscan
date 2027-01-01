@@ -7462,3 +7462,22 @@
    66 % → 45 % en 24 h · volume 24 h 9,508 $
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 01/01/2027 01:38
+
+```
+[ 59] 🚀 Envolée de cote · Polymarket · 01/01 01:38
+   Will there be no next Grok model (4.8+) release by December 31, 2026?
+   30 % → 1 % en 1 h · volume 24 h 72,251 $
+   https://polymarket.com/event/next-grok-model-4pt8-released-onptptpt-20261201
+
+[ 56] 🚀 Envolée de cote · Polymarket · 01/01 01:38
+   Will Elon Musk post 280-299 tweets from December 25 to January 1, 2027?
+   26 % → 0 % en 24 h · volume 24 h 84,243 $
+   https://polymarket.com/event/elon-musk-of-tweets-december-25-january-1-2027
+
+[ 43] 🚀 Envolée de cote · Polymarket · 01/01 01:38
+   Will the next Grok model (4.8+) be released on December 31, 2026?
+   62 % → 99 % en 1 h · volume 24 h 64,606 $
+   https://polymarket.com/event/next-grok-model-4pt8-released-onptptpt-20261201
+```
