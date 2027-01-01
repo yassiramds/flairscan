@@ -7536,3 +7536,22 @@
    72 % → 100 % en 24 h · volume 24 h 180,063 $
    https://polymarket.com/event/us-cuba-effective-ceasefire-continues-through
 ```
+
+## Scan du 01/01/2027 06:28
+
+```
+[ 43] 🚀 Envolée de cote · Kalshi · 01/01 06:28
+   Will the President's approval rating be between 37.8 and 38.0 according to RealClearPolitics? — 37.8 to 38.0
+   55 % → 91 % en 24 h · volume 24 h 5,177 $
+   https://kalshi.com/markets/kxaprpotus
+
+[ 27] 🚀 Envolée de cote · Kalshi · 01/01 06:28
+   Anthropic market share this week (OpenRouter) — Above 5.0%
+   89 % → 66 % en 24 h · volume 24 h 5,354 $
+   https://kalshi.com/markets/kxanthshare
+
+[ 25] 🚀 Envolée de cote · Kalshi · 01/01 06:28
+   Pendulum Rotten Tomatoes score? — Above 5
+   99 % → 78 % en 24 h · volume 24 h 23,489 $
+   https://kalshi.com/markets/kxrt
+```
