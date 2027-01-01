@@ -7490,3 +7490,12 @@
    5,229 $ échangés en 24 h sur « YES — Democratic by 131 to 210 » à 17 % — 76 % de tout le volume historique du marché [Elections]
    https://kalshi.com/markets/ecmov
 ```
+
+## Scan du 01/01/2027 02:40
+
+```
+[ 55] 🚀 Envolée de cote · Polymarket · 01/01 02:39
+   Will Elon Musk post 340-359 tweets from December 25 to January 1, 2027?
+   2 % → 27 % en 24 h · volume 24 h 68,677 $
+   https://polymarket.com/event/elon-musk-of-tweets-december-25-january-1-2027
+```
