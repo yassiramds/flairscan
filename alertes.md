@@ -7765,3 +7765,22 @@
    48 % → 30 % en 1 h · volume 24 h 68,955 $
    https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20261126
 ```
+
+## Scan du 01/01/2027 22:17
+
+```
+[ 55] 🚀 Envolée de cote · Polymarket · 01/01 22:16
+   Will Elon Musk post 115-139 tweets from December 31 to January 2, 2027?
+   26 % → 0 % en 24 h · volume 24 h 58,136 $
+   https://polymarket.com/event/elon-musk-of-tweets-december-31-january-2-2027
+
+[ 22] 🚀 Envolée de cote · Polymarket · 01/01 22:16
+   US x Cuba effective ceasefire continues through January 15, 2027?
+   74 % → 56 % en 1 h · volume 24 h 91,472 $
+   https://polymarket.com/event/us-cuba-effective-ceasefire-continues-through
+
+[ 19] 🚀 Envolée de cote · Polymarket · 01/01 22:16
+   US x Cuba effective ceasefire continues through January 31, 2027?
+   64 % → 48 % en 1 h · volume 24 h 76,293 $
+   https://polymarket.com/event/us-cuba-effective-ceasefire-continues-through
+```
