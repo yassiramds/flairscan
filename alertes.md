@@ -7751,3 +7751,17 @@
    70 % → 44 % en 24 h · volume 24 h 110,969 $
    https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20261126
 ```
+
+## Scan du 01/01/2027 21:46
+
+```
+[ 62] 🚀 Envolée de cote · Polymarket · 01/01 21:46
+   Israel x Iran ceasefire continues through February 28, 2027?
+   47 % → 16 % en 24 h · volume 24 h 78,136 $
+   https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20261126
+
+[ 21] 🚀 Envolée de cote · Polymarket · 01/01 21:46
+   Israel x Iran ceasefire continues through January 8, 2027?
+   48 % → 30 % en 1 h · volume 24 h 68,955 $
+   https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20261126
+```
