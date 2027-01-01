@@ -7804,3 +7804,22 @@
    28 % → 48 % en 1 h · volume 24 h 109,182 $
    https://polymarket.com/event/iran-leadership-change-by
 ```
+
+## Scan du 01/01/2027 23:48
+
+```
+[ 49] 🚀 Envolée de cote · Kalshi · 01/01 23:48
+   Pendulum Rotten Tomatoes score? — Above 15
+   19 % → 39 % en 24 h · volume 24 h 5,233 $
+   https://kalshi.com/markets/kxrt
+
+[ 37] 🚀 Envolée de cote · Kalshi · 01/01 23:48
+   Will Gasoline (All Types) in U.S. City Average for December 2026 be above 326? — Above 326
+   58 % → 89 % en 24 h · volume 24 h 7,242 $
+   https://kalshi.com/markets/kxusgascpi
+
+[ 20] 🚀 Envolée de cote · Polymarket · 01/01 23:48
+   Iran leadership change by December 31, 2027?
+   39 % → 56 % en 1 h · volume 24 h 175,412 $
+   https://polymarket.com/event/iran-leadership-change-by
+```
