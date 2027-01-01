@@ -7333,3 +7333,132 @@
    7 % → 41 % en 1 h · volume 24 h 61,517 $
    https://polymarket.com/event/elon-musk-of-tweets-december-25-january-1-2027
 ```
+
+## Scan du 01/01/2027 01:08
+
+```
+[100] 🚀 Envolée de cote · Polymarket · 01/01 01:08
+   Will Grok 5 be released by December 31, 2026?
+   0 % → 69 % en 24 h · volume 24 h 128,716 $
+   https://polymarket.com/event/grok-5-released-byptptpt-20260710195520919
+
+[100] 🚀 Envolée de cote · Kalshi · 01/01 01:08
+   Will SpaceX release Grok 4.8 or greater before Jan 1, 2027? — Before Jan 1, 2027
+   8 % → 71 % en 24 h · volume 24 h 130,451 $
+   https://kalshi.com/markets/kxgrok
+
+[100] 🚀 Envolée de cote · Kalshi · 01/01 01:08
+   Will there be at least 5 presidential actions in the week of Dec 27, 2026? — At least 5
+   18 % → 99 % en 24 h · volume 24 h 6,211 $
+   https://kalshi.com/markets/kxtrumpact
+
+[100] 🚀 Envolée de cote · Kalshi · 01/01 01:08
+   Will there be at least 6 presidential actions in the week of Dec 27, 2026? — At least 6
+   7 % → 99 % en 24 h · volume 24 h 6,957 $
+   https://kalshi.com/markets/kxtrumpact
+
+[100] 🚀 Envolée de cote · Kalshi · 01/01 01:08
+   Will xAI release Grok 5 before Jan 1, 2027? — Before 2027
+   1 % → 70 % en 24 h · volume 24 h 74,568 $
+   https://kalshi.com/markets/kxgrok
+
+[100] 🚀 Envolée de cote · Kalshi · 01/01 01:08
+   Will xAI release Grok 5 before Feb 1, 2027? — Before February
+   12 % → 99 % en 24 h · volume 24 h 11,907 $
+   https://kalshi.com/markets/kxgrok
+
+[ 97] 🚀 Envolée de cote · Polymarket · 01/01 01:08
+   Next Grok Model (4.8+) released by December 31, 2026?
+   8 % → 69 % en 24 h · volume 24 h 61,522 $
+   https://polymarket.com/event/next-grok-model-4pt8-released-by
+
+[ 94] 🚀 Envolée de cote · Kalshi · 01/01 01:08
+   Will there be at least 4 presidential actions in the week of Dec 27, 2026? — At least 4
+   20 % → 99 % en 24 h · volume 24 h 7,045 $
+   https://kalshi.com/markets/kxtrumpact
+
+[ 92] 🚀 Envolée de cote · Kalshi · 01/01 01:08
+   How many oil barrels per day will the US produce this year? — At least 14.00M bpd
+   57 % → 1 % en 24 h · volume 24 h 5,602 $
+   https://kalshi.com/markets/kxbarrels
+
+[ 74] 🚀 Envolée de cote · Kalshi · 01/01 01:08
+   Will Mike Waltz be out as Ambassador to the United Nations before 2027?
+   29 % → 91 % en 24 h · volume 24 h 59,190 $
+   https://kalshi.com/markets/kxtrumpadminleave
+
+[ 72] 🚀 Envolée de cote · Kalshi · 01/01 01:08
+   Will the President sign at least 2 Executive Orders between Dec 27, 2026 and Jan 2, 2027? — At least 2
+   20 % → 80 % en 24 h · volume 24 h 7,332 $
+   https://kalshi.com/markets/kxeoweek
+
+[ 71] 🚀 Envolée de cote · Polymarket · 01/01 01:08
+   Will Elon Musk post 320-339 tweets from December 25 to January 1, 2027?
+   6 % → 45 % en 24 h · volume 24 h 68,516 $
+   https://polymarket.com/event/elon-musk-of-tweets-december-25-january-1-2027
+
+[ 69] 🚀 Envolée de cote · Kalshi · 01/01 01:08
+   Will there be at least 3 presidential actions in the week of Dec 27, 2026? — At least 3
+   41 % → 99 % en 24 h · volume 24 h 6,202 $
+   https://kalshi.com/markets/kxtrumpact
+
+[ 69] 🚀 Envolée de cote · Kalshi · 01/01 01:08
+   Will xAI release Grok 5 before Apr 1, 2027? — Before April
+   41 % → 99 % en 24 h · volume 24 h 12,690 $
+   https://kalshi.com/markets/kxgrok
+
+[ 67] 🎯 Flux Kalshi · Kalshi · 01/01 01:08
+   Will Texas enact a state income tax before 2028?
+   6,594 $ échangés en 24 h sur « YES — Before 2028 » à 6 % — 48 % de tout le volume historique du marché [Politics]
+   https://kalshi.com/markets/kxtxincometax
+
+[ 64] 🚀 Envolée de cote · Polymarket · 01/01 01:08
+   EU country blames Russia for new sabotage attack by December 31, 2026?
+   33 % → 0 % en 24 h · volume 24 h 104,819 $
+   https://polymarket.com/event/eu-country-blames-russia-for-new-sabotage-attack-byptptpt-20261119
+
+[ 64] 🚀 Envolée de cote · Polymarket · 01/01 01:08
+   Will Elon Musk post 260-279 tweets from December 25 to January 1, 2027?
+   33 % → 0 % en 24 h · volume 24 h 96,150 $
+   https://polymarket.com/event/elon-musk-of-tweets-december-25-january-1-2027
+
+[ 64] 🚀 Envolée de cote · Kalshi · 01/01 01:08
+   Pendulum Rotten Tomatoes score? — Above 10
+   90 % → 36 % en 24 h · volume 24 h 24,025 $
+   https://kalshi.com/markets/kxrt
+
+[ 63] 🚀 Envolée de cote · Kalshi · 01/01 01:08
+   Will legislation that mandates expanded adoption of ADS-B “Out” aircraft tracking technology become law before Jan 1, 2027? — ROTOR Act
+   46 % → 99 % en 24 h · volume 24 h 35,619 $
+   https://kalshi.com/markets/kxbills
+
+[ 62] 🚀 Envolée de cote · Kalshi · 01/01 01:08
+   Will the tariff rate on Brazil imports be at least 20% on Jan 1, 2027? — 20% or above
+   47 % → 99 % en 24 h · volume 24 h 5,104 $
+   https://kalshi.com/markets/kxtariffratebr
+
+[ 60] 🚀 Envolée de cote · Kalshi · 01/01 01:08
+   Will legislation that bars government agencies or private entities from using ADS-B aircraft-tracking data to identify aircraft for the purpose of obtaining revenue from the aircraft owner or operator without consent become law before Jan 1, 2027? — ADS-B revenue-use restriction
+   49 % → 99 % en 24 h · volume 24 h 10,924 $
+   https://kalshi.com/markets/kxbills
+
+[ 57] 🚀 Envolée de cote · Kalshi · 01/01 01:08
+   Will SpaceX release Grok 4.8 or greater before Jan 8, 2027? — Before Jan 8, 2027
+   38 % → 86 % en 24 h · volume 24 h 13,440 $
+   https://kalshi.com/markets/kxgrok
+
+[ 54] 🎯 Flux Kalshi · Kalshi · 01/01 01:08
+   The Comeback King Rotten Tomatoes score?
+   6,674 $ échangés en 24 h sur « YES — Above 70 » à 21 % — 68 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+
+[ 52] 🚀 Envolée de cote · Kalshi · 01/01 01:08
+   Pendulum Rotten Tomatoes score? — Above 25
+   24 % → 1 % en 24 h · volume 24 h 5,002 $
+   https://kalshi.com/markets/kxrt
+
+[ 25] 🚀 Envolée de cote · Kalshi · 01/01 01:08
+   Artificial Rotten Tomatoes score? — Above 88
+   66 % → 45 % en 24 h · volume 24 h 9,508 $
+   https://kalshi.com/markets/kxrt
+```
