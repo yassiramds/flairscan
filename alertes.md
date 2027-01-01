@@ -7619,3 +7619,34 @@
    1 % → 100 % en 24 h · volume 24 h 48,302 $
    https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026
 ```
+
+## Scan du 01/01/2027 18:27
+
+```
+[ 98] 🕵️ Wallet frais · Polymarket · 01/01 16:57
+   Will JD Vance win the 2028 US Presidential Election?
+   18,158 $ sur « Yes » à 11 % → gain potentiel 171,948 $ (3 ordre(s))
+   Portefeuille 98better — créé il y a 196.7 j, 4 trades au total
+   https://polymarket.com/market/will-jd-vance-win-the-2028-us-presidential-election
+
+[ 85] 🕵️ Wallet frais · Polymarket · 01/01 16:58
+   Will J.D. Vance win the 2028 Republican presidential nomination?
+   30,052 $ sur « Yes » à 32 % → gain potentiel 94,576 $ (2 ordre(s))
+   Portefeuille 98better — créé il y a 196.7 j, 4 trades au total
+   https://polymarket.com/market/will-jd-vance-win-the-2028-republican-presidential-nomination
+
+[ 54] 🎯 Flux Kalshi · Kalshi · 01/01 18:26
+   Karoshi Rotten Tomatoes score?
+   5,004 $ échangés en 24 h sur « YES — Above 65 » à 19 % — 74 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+
+[ 45] 🚀 Envolée de cote · Kalshi · 01/01 18:26
+   Google market share this week (OpenRouter) — Above 10.9%
+   51 % → 89 % en 24 h · volume 24 h 6,830 $
+   https://kalshi.com/markets/kxgoogshare
+
+[ 43] 🎯 Flux Kalshi · Kalshi · 01/01 18:26
+   Karoshi Rotten Tomatoes score?
+   7,563 $ échangés en 24 h sur « YES — Above 55 » à 34 % — 82 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+```
