@@ -7555,3 +7555,10 @@
    99 % → 78 % en 24 h · volume 24 h 23,489 $
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 01/01/2027 09:23
+
+```
+🏁 Résultat : 0x5e0dcf92cefc41bce3494f PERD 3,787 $
+❌ Will the U.S. invade Cuba in 2026? — « Yes » (3,787 $ misés) → -3,787 $
+```
