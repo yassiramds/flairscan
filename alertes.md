@@ -7581,3 +7581,13 @@
    Portefeuille MaksZen1t — créé il y a 27.8 j, 7 trades au total
    https://polymarket.com/market/will-satoshi-move-any-bitcoin-by-june-30-2027
 ```
+
+## Scan du 01/01/2027 12:11
+
+```
+[ 73] 🕵️ Wallet frais · Polymarket · 01/01 12:00
+   Will Xi Jinping be the next General Secretary of the Chinese Communist Party?
+   4,199 $ sur « No » à 14 % → gain potentiel 31,027 $ (1 ordre(s))
+   Portefeuille jensenXman — créé il y a 203.2 j, 9 trades au total
+   https://polymarket.com/market/will-xi-jinping-be-the-next-general-secretary-of-the-chinese-communist-party
+```
