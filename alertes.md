@@ -7823,3 +7823,60 @@
    39 % → 56 % en 1 h · volume 24 h 175,412 $
    https://polymarket.com/event/iran-leadership-change-by
 ```
+
+## Scan du 02/01/2027 00:41
+
+```
+[ 95] 🚀 Envolée de cote · Polymarket · 02/01 00:41
+   Israel x Iran ceasefire continues through January 15, 2027?
+   59 % → 0 % en 24 h · volume 24 h 72,018 $
+   https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20261126
+
+[ 86] 💰 Gros pari improbable · Polymarket · 02/01 00:16
+   Israel x Iran ceasefire continues through January 1, 2027?
+   38,777 $ sur « No » à 11 % → gain potentiel 355,665 $ (13 ordre(s))
+   Portefeuille Magnacumlaude — créé il y a 36.2 j, 28 trades au total
+   https://polymarket.com/market/israel-x-iran-ceasefire-continues-through-january-1-2027
+
+[ 72] 🚀 Envolée de cote · Polymarket · 02/01 00:41
+   Israel x Iran ceasefire continues through March 31, 2027?
+   40 % → 0 % en 24 h · volume 24 h 89,449 $
+   https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20261126
+
+[ 69] 🕵️ Wallet frais · Polymarket · 02/01 00:07
+   Will the Iranian regime fall by June 30, 2027?
+   3,286 $ sur « Yes » à 16 % → gain potentiel 21,173 $ (1 ordre(s))
+   Portefeuille 867079709 — créé il y a 302.4 j, 17 trades au total
+   https://polymarket.com/market/will-the-iranian-regime-fall-by-june-30-2027
+
+[ 63] 🚀 Envolée de cote · Polymarket · 02/01 00:41
+   Israel x Iran ceasefire continues through June 30, 2027?
+   32 % → 0 % en 24 h · volume 24 h 67,346 $
+   https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20261126
+
+[ 56] 🚀 Envolée de cote · Polymarket · 02/01 00:41
+   US x Iran effective ceasefire continues through January 4, 2027?
+   26 % → 0 % en 24 h · volume 24 h 66,767 $
+   https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261231
+
+[ 51] 🕵️ Wallet frais · Polymarket · 01/01 23:53
+   Iran leadership change by January 31, 2027?
+   5,161 $ sur « Yes » à 35 % → gain potentiel 14,792 $ (2 ordre(s))
+   Portefeuille Gr33dyHasaTinyP33P33 — créé il y a 16.3 j, 74 trades au total
+   https://polymarket.com/market/iran-leadership-change-by-january-31-2027
+
+[ 41] 🚀 Envolée de cote · Polymarket · 02/01 00:41
+   Israeli airspace closed by January 15, 2027?
+   61 % → 96 % en 1 h · volume 24 h 101,697 $
+   https://polymarket.com/event/israeli-airspace-closed-by
+
+[ 30] 🚀 Envolée de cote · Polymarket · 02/01 00:41
+   Iran leadership change by February 28, 2027?
+   40 % → 65 % en 1 h · volume 24 h 93,293 $
+   https://polymarket.com/event/iran-leadership-change-by
+
+[ 26] 🚀 Envolée de cote · Polymarket · 02/01 00:41
+   Iran leadership change by March 31, 2027?
+   43 % → 65 % en 1 h · volume 24 h 147,558 $
+   https://polymarket.com/event/iran-leadership-change-by
+```
