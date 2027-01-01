@@ -7562,3 +7562,12 @@
 🏁 Résultat : 0x5e0dcf92cefc41bce3494f PERD 3,787 $
 ❌ Will the U.S. invade Cuba in 2026? — « Yes » (3,787 $ misés) → -3,787 $
 ```
+
+## Scan du 01/01/2027 10:09
+
+```
+[ 37] 🚀 Envolée de cote · Kalshi · 01/01 10:08
+   Will the President be impeached before Jun 1, 2027? — Before Jun 1, 2027
+   36 % → 67 % en 24 h · volume 24 h 24,246 $
+   https://kalshi.com/markets/kximpeach
+```
