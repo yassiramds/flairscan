@@ -7610,3 +7610,12 @@
    Portefeuille Rabbiddog — créé il y a 76.9 j, 0 trades au total
    https://polymarket.com/market/israel-x-iran-ceasefire-continues-through-january-2-2027
 ```
+
+## Scan du 01/01/2027 13:43
+
+```
+[100] 🚀 Envolée de cote · Polymarket · 01/01 13:43
+   AI lab announces Hadwiger-Nelson problem solution in 2026?
+   1 % → 100 % en 24 h · volume 24 h 48,302 $
+   https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026
+```
