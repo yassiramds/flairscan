@@ -7717,3 +7717,19 @@
    53 % → 32 % en 24 h · volume 24 h 8,472 $
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 01/01/2027 20:14
+
+```
+[ 82] 🕵️ Wallet frais · Polymarket · 01/01 20:05
+   Will Kamala Harris win the 2028 Democratic presidential nomination?
+   3,988 $ sur « Yes » à 6 % → gain potentiel 65,697 $ (1 ordre(s))
+   Portefeuille novice99 — créé il y a 381.1 j, 15 trades au total
+   https://polymarket.com/market/will-kamala-harris-win-the-2028-democratic-presidential-nomination-641
+
+[ 81] 🕵️ Wallet frais · Polymarket · 01/01 20:05
+   Will Abdul El-Sayed win the 2028 Democratic presidential nomination?
+   3,092 $ sur « Yes » à 5 % → gain potentiel 62,926 $ (1 ordre(s))
+   Portefeuille novice99 — créé il y a 381.1 j, 15 trades au total
+   https://polymarket.com/market/will-abdul-el-sayed-win-the-2028-democratic-presidential-nomination
+```
