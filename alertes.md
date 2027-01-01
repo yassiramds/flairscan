@@ -7659,3 +7659,17 @@
    47 % → 0 % en 1 h · volume 24 h 316,458 $
    https://polymarket.com/event/elon-musk-of-tweets-december-25-january-1-2027
 ```
+
+## Scan du 01/01/2027 18:57
+
+```
+[ 20] 🚀 Envolée de cote · Polymarket · 01/01 18:57
+   US x Iran effective ceasefire continues through January 3, 2027?
+   70 % → 53 % en 1 h · volume 24 h 53,354 $
+   https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261231
+
+[ 19] 🚀 Envolée de cote · Polymarket · 01/01 18:57
+   US x Iran effective ceasefire continues through January 2, 2027?
+   74 % → 58 % en 1 h · volume 24 h 203,568 $
+   https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261231
+```
