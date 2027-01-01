@@ -7513,3 +7513,12 @@
    77 % → 99 % en 1 h · volume 24 h 1,112,618 $
    https://polymarket.com/event/how-many-jensen-huang-affairs-will-be-reported-by-december-31
 ```
+
+## Scan du 01/01/2027 05:42
+
+```
+[100] 🚀 Envolée de cote · Kalshi · 01/01 05:42
+   Will xAI release a video game before 2027? — Video Game
+   4 % → 99 % en 24 h · volume 24 h 8,444 $
+   https://kalshi.com/markets/kxxaigame
+```
