@@ -7733,3 +7733,12 @@
    Portefeuille novice99 — créé il y a 381.1 j, 15 trades au total
    https://polymarket.com/market/will-abdul-el-sayed-win-the-2028-democratic-presidential-nomination
 ```
+
+## Scan du 01/01/2027 20:45
+
+```
+[ 69] 🚀 Envolée de cote · Kalshi · 01/01 20:44
+   Google market share this week (OpenRouter) — Above 11.6%
+   15 % → 52 % en 24 h · volume 24 h 5,081 $
+   https://kalshi.com/markets/kxgoogshare
+```
