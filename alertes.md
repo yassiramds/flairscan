@@ -7673,3 +7673,32 @@
    74 % → 58 % en 1 h · volume 24 h 203,568 $
    https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261231
 ```
+
+## Scan du 01/01/2027 19:28
+
+```
+[ 18] 🚀 Envolée de cote · Polymarket · 01/01 19:28
+   Israel x Iran ceasefire continues through January 2, 2027?
+   72 % → 56 % en 1 h · volume 24 h 1,207,580 $
+   https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20261126
+
+[ 18] 🚀 Envolée de cote · Polymarket · 01/01 19:28
+   Israel x Iran ceasefire continues through January 3, 2027?
+   68 % → 52 % en 1 h · volume 24 h 385,523 $
+   https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20261126
+
+[ 18] 🚀 Envolée de cote · Polymarket · 01/01 19:28
+   Israel x Iran ceasefire continues through January 4, 2027?
+   67 % → 52 % en 1 h · volume 24 h 153,929 $
+   https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20261126
+
+[ 18] 🚀 Envolée de cote · Polymarket · 01/01 19:28
+   Israel x Iran ceasefire continues through January 31, 2027?
+   46 % → 30 % en 1 h · volume 24 h 145,608 $
+   https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20261126
+
+[ 18] 🚀 Envolée de cote · Polymarket · 01/01 19:28
+   Iran full airspace closure by January 15, 2027?
+   28 % → 44 % en 1 h · volume 24 h 61,046 $
+   https://polymarket.com/event/iran-full-airspace-closure-byptptpt-20261127
+```
