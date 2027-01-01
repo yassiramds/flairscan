@@ -7591,3 +7591,12 @@
    Portefeuille jensenXman — créé il y a 203.2 j, 9 trades au total
    https://polymarket.com/market/will-xi-jinping-be-the-next-general-secretary-of-the-chinese-communist-party
 ```
+
+## Scan du 01/01/2027 13:12
+
+```
+[ 89] 🚀 Envolée de cote · Kalshi · 01/01 13:12
+   Anthropic market share this week (OpenRouter) — Above 5.3%
+   65 % → 11 % en 24 h · volume 24 h 5,184 $
+   https://kalshi.com/markets/kxanthshare
+```
