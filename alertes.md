@@ -7742,3 +7742,12 @@
    15 % → 52 % en 24 h · volume 24 h 5,081 $
    https://kalshi.com/markets/kxgoogshare
 ```
+
+## Scan du 01/01/2027 21:15
+
+```
+[ 31] 🚀 Envolée de cote · Polymarket · 01/01 21:15
+   Israel x Iran ceasefire continues through January 5, 2027?
+   70 % → 44 % en 24 h · volume 24 h 110,969 $
+   https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20261126
+```
