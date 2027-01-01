@@ -7702,3 +7702,18 @@
    28 % → 44 % en 1 h · volume 24 h 61,046 $
    https://polymarket.com/event/iran-full-airspace-closure-byptptpt-20261127
 ```
+
+## Scan du 01/01/2027 19:59
+
+```
+[ 80] 🕵️ Wallet frais · Polymarket · 01/01 19:45
+   Will China invade Taiwan by December 31, 2027?
+   5,000 $ sur « Yes » à 9 % → gain potentiel 55,555 $ (1 ordre(s))
+   Portefeuille goofylark9958 — créé il y a 15.7 j, 60 trades au total
+   https://polymarket.com/market/will-china-invade-taiwan-by-december-31-2027
+
+[ 25] 🚀 Envolée de cote · Kalshi · 01/01 19:58
+   Karoshi Rotten Tomatoes score? — Above 55
+   53 % → 32 % en 24 h · volume 24 h 8,472 $
+   https://kalshi.com/markets/kxrt
+```
