@@ -7522,3 +7522,17 @@
    4 % → 99 % en 24 h · volume 24 h 8,444 $
    https://kalshi.com/markets/kxxaigame
 ```
+
+## Scan du 01/01/2027 06:12
+
+```
+[ 34] 🚀 Envolée de cote · Polymarket · 01/01 06:12
+   US x Cuba effective ceasefire continues through January 5, 2027?
+   50 % → 79 % en 24 h · volume 24 h 76,547 $
+   https://polymarket.com/event/us-cuba-effective-ceasefire-continues-through
+
+[ 32] 🚀 Envolée de cote · Polymarket · 01/01 06:12
+   US x Cuba effective ceasefire continues through December 31, 2026?
+   72 % → 100 % en 24 h · volume 24 h 180,063 $
+   https://polymarket.com/event/us-cuba-effective-ceasefire-continues-through
+```
