@@ -7499,3 +7499,17 @@
    2 % → 27 % en 24 h · volume 24 h 68,677 $
    https://polymarket.com/event/elon-musk-of-tweets-december-25-january-1-2027
 ```
+
+## Scan du 01/01/2027 04:11
+
+```
+[ 49] 🚀 Envolée de cote · Polymarket · 01/01 04:11
+   Will 5 Jensen Huang affairs be reported by December 31?
+   21 % → 1 % en 1 h · volume 24 h 83,455 $
+   https://polymarket.com/event/how-many-jensen-huang-affairs-will-be-reported-by-december-31
+
+[ 26] 🚀 Envolée de cote · Polymarket · 01/01 04:11
+   Will 4 Jensen Huang affairs be reported by December 31?
+   77 % → 99 % en 1 h · volume 24 h 1,112,618 $
+   https://polymarket.com/event/how-many-jensen-huang-affairs-will-be-reported-by-december-31
+```
