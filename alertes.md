@@ -7784,3 +7784,23 @@
    64 % → 48 % en 1 h · volume 24 h 76,293 $
    https://polymarket.com/event/us-cuba-effective-ceasefire-continues-through
 ```
+
+## Scan du 01/01/2027 23:33
+
+```
+[ 79] 🕵️ Wallet frais · Polymarket · 01/01 23:31
+   Will the Iranian regime fall before 2028?
+   12,329 $ sur « Yes » à 21 % → gain potentiel 59,310 $ (1 ordre(s))
+   Portefeuille ibdsh — créé il y a 38.1 j, 24 trades au total
+   https://polymarket.com/market/will-the-iranian-regime-fall-by-the-end-of-2027
+
+[ 56] 🚀 Envolée de cote · Polymarket · 01/01 23:33
+   Iran leadership change by January 31, 2027?
+   13 % → 40 % en 1 h · volume 24 h 317,446 $
+   https://polymarket.com/event/iran-leadership-change-by
+
+[ 22] 🚀 Envolée de cote · Polymarket · 01/01 23:33
+   Iran leadership change by June 30, 2027?
+   28 % → 48 % en 1 h · volume 24 h 109,182 $
+   https://polymarket.com/event/iran-leadership-change-by
+```
