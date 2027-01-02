@@ -8212,3 +8212,22 @@
    38 % → 59 % en 24 h · volume 24 h 8,264 $
    https://kalshi.com/markets/kxhegsethimpeach
 ```
+
+## Scan du 02/01/2027 07:36
+
+```
+[ 75] 🚀 Envolée de cote · Polymarket · 02/01 07:36
+   Will Elon Musk post 190-214 tweets from December 31 to January 2, 2027?
+   10 % → 53 % en 24 h · volume 24 h 57,919 $
+   https://polymarket.com/event/elon-musk-of-tweets-december-31-january-2-2027
+
+[ 57] 🚀 Envolée de cote · Polymarket · 02/01 07:36
+   Will Elon Musk post 165-189 tweets from December 31 to January 2, 2027?
+   27 % → 0 % en 1 h · volume 24 h 99,236 $
+   https://polymarket.com/event/elon-musk-of-tweets-december-31-january-2-2027
+
+[ 57] 🚀 Envolée de cote · Polymarket · 02/01 07:36
+   Will Elon Musk post 215-239 tweets from December 31 to January 2, 2027?
+   15 % → 43 % en 1 h · volume 24 h 75,181 $
+   https://polymarket.com/event/elon-musk-of-tweets-december-31-january-2-2027
+```
