@@ -8039,3 +8039,25 @@
 🏁 Résultat : Rabbiddog GAGNE 20,810 $
 ✅ Israel x Iran ceasefire continues through January 2, 2027? — « No » (9,000 $ misés) → +20,810 $
 ```
+
+## Scan du 02/01/2027 02:13
+
+```
+🏁 Résultat : snappylobster3603 PERD 3,177 $
+❌ Israel x Iran ceasefire continues through December 31, 2027? — « Yes » (3,177 $ misés) → -3,177 $
+
+[100] 🚀 Envolée de cote · Polymarket · 02/01 02:12
+   Will a coin launched in 2026 end the year above $20B FDV?
+   1 % → 79 % en 24 h · volume 24 h 63,880 $
+   https://polymarket.com/event/will-a-coin-launched-in-2026-end-the-year-above-20b-fdv-398
+
+[ 27] 🚀 Envolée de cote · Kalshi · 02/01 02:12
+   Will Gasoline (All Types) in U.S. City Average for December 2026 be above 328? — Above 328
+   25 % → 48 % en 24 h · volume 24 h 7,072 $
+   https://kalshi.com/markets/kxusgascpi
+
+[ 25] 🚀 Envolée de cote · Kalshi · 02/01 02:12
+   Will SpaceX release Grok 4.8 or greater before Jan 8, 2027? — Before Jan 8, 2027
+   99 % → 78 % en 24 h · volume 24 h 16,058 $
+   https://kalshi.com/markets/kxgrok
+```
