@@ -8032,3 +8032,10 @@
    36 % → 98 % en 24 h · volume 24 h 88,851 $
    https://polymarket.com/event/israeli-airspace-closed-by
 ```
+
+## Scan du 02/01/2027 01:57
+
+```
+🏁 Résultat : Rabbiddog GAGNE 20,810 $
+✅ Israel x Iran ceasefire continues through January 2, 2027? — « No » (9,000 $ misés) → +20,810 $
+```
