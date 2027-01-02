@@ -8231,3 +8231,12 @@
    15 % → 43 % en 1 h · volume 24 h 75,181 $
    https://polymarket.com/event/elon-musk-of-tweets-december-31-january-2-2027
 ```
+
+## Scan du 02/01/2027 08:06
+
+```
+[ 27] 🚀 Envolée de cote · Kalshi · 02/01 08:06
+   Artificial Rotten Tomatoes score? — Above 89
+   38 % → 61 % en 24 h · volume 24 h 6,434 $
+   https://kalshi.com/markets/kxrt
+```
