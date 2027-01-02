@@ -8099,3 +8099,12 @@
    Portefeuille 0xE42b5f3C8EC8DC615cA8A0 — créé il y a 357.1 j, 8 trades au total
    https://polymarket.com/market/will-the-iranian-regime-fall-by-march-31-2027
 ```
+
+## Scan du 02/01/2027 04:30
+
+```
+[ 32] 🚀 Envolée de cote · Kalshi · 02/01 04:30
+   Best AI at the end of 2027? (Arena AI) — Claude
+   50 % → 23 % en 24 h · volume 24 h 7,718 $
+   https://kalshi.com/markets/kxllm1
+```
