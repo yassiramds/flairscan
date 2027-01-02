@@ -8070,3 +8070,22 @@
    27 % → 0 % en 24 h · volume 24 h 62,175 $
    https://polymarket.com/event/elon-musk-of-tweets-december-31-january-2-2027
 ```
+
+## Scan du 02/01/2027 02:59
+
+```
+[ 80] 🚀 Envolée de cote · Kalshi · 02/01 02:58
+   Pendulum Rotten Tomatoes score? — Above 12
+   25 % → 92 % en 24 h · volume 24 h 9,700 $
+   https://kalshi.com/markets/kxrt
+
+[ 62] 🚀 Envolée de cote · Kalshi · 02/01 02:58
+   Pendulum Rotten Tomatoes score? — Above 15
+   15 % → 46 % en 24 h · volume 24 h 7,613 $
+   https://kalshi.com/markets/kxrt
+
+[ 26] 🚀 Envolée de cote · Kalshi · 02/01 02:58
+   Will Gasoline (All Types) in U.S. City Average for December 2026 be above 326? — Above 326
+   58 % → 80 % en 24 h · volume 24 h 7,469 $
+   https://kalshi.com/markets/kxusgascpi
+```
