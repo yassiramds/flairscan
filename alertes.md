@@ -8108,3 +8108,23 @@
    50 % → 23 % en 24 h · volume 24 h 7,718 $
    https://kalshi.com/markets/kxllm1
 ```
+
+## Scan du 02/01/2027 05:16
+
+```
+[ 90] 🕵️ Wallet frais · Polymarket · 02/01 05:09
+   Will Iraq join the Mecca Agreement by December 31, 2027?
+   13,070 $ sur « No » à 12 % → gain potentiel 110,746 $ (2 ordre(s))
+   Portefeuille punchybobcat6142 — créé il y a 0.6 j, 0 trades au total
+   https://polymarket.com/market/will-iraq-join-the-mecca-agreement-by-december-31-2027
+
+[ 63] 🎯 Flux Kalshi · Kalshi · 02/01 05:15
+   Best AI at the end of 2027? (Arena AI)
+   5,406 $ échangés en 24 h sur « YES — Grok » à 13 % — 83 % de tout le volume historique du marché [Science and Technology]
+   https://kalshi.com/markets/kxllm1
+
+[ 45] 🚀 Envolée de cote · Polymarket · 02/01 05:15
+   Will Iraq join the Mecca Agreement by December 31, 2027?
+   10 % → 26 % en 1 h · volume 24 h 111,954 $
+   https://polymarket.com/event/which-countries-will-join-the-mecca-agreement-by-december-31-2027
+```
