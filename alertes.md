@@ -8158,3 +8158,22 @@
    12 % → 36 % en 1 h · volume 24 h 57,885 $
    https://polymarket.com/event/which-countries-will-join-the-mecca-agreement-by-december-31-2027
 ```
+
+## Scan du 02/01/2027 06:02
+
+```
+[ 66] 🚀 Envolée de cote · Kalshi · 02/01 06:01
+   Will OpenAI release Sol 6.3 or greater before Jan 8, 2027? — Before Jan 8, 2027
+   91 % → 36 % en 24 h · volume 24 h 5,125 $
+   https://kalshi.com/markets/kxgpt
+
+[ 53] 🎯 Flux Kalshi · Kalshi · 02/01 06:01
+   Will Trump impose martial law before Jan 1, 2028?
+   5,187 $ échangés en 24 h sur « YES — Before Jan 1, 2028 » à 19 % — 70 % de tout le volume historique du marché [Politics]
+   https://kalshi.com/markets/kxmartial
+
+[ 24] 🚀 Envolée de cote · Kalshi · 02/01 06:01
+   Karoshi Rotten Tomatoes score? — Above 55
+   53 % → 33 % en 24 h · volume 24 h 10,422 $
+   https://kalshi.com/markets/kxrt
+```
