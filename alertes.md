@@ -8249,3 +8249,12 @@
    33 % → 73 % en 24 h · volume 24 h 7,559 $
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 02/01/2027 09:37
+
+```
+[ 37] 🚀 Envolée de cote · Kalshi · 02/01 09:37
+   Karoshi Rotten Tomatoes score? — Above 45
+   67 % → 36 % en 24 h · volume 24 h 8,998 $
+   https://kalshi.com/markets/kxrt
+```
