@@ -8296,3 +8296,17 @@
    6,340 $ échangés en 24 h sur « YES — Jon Ossoff » à 30 % — 64 % de tout le volume historique du marché [Elections]
    https://kalshi.com/markets/kxdpresprimary
 ```
+
+## Scan du 02/01/2027 12:40
+
+```
+[ 75] 🚀 Envolée de cote · Kalshi · 02/01 12:39
+   Will the number of distinct days with a Getty Images editorial photo of Trump be exactly 4 between Dec 28, 2026 and Jan 3, 2027?
+   43 % → 1 % en 24 h · volume 24 h 5,294 $
+   https://kalshi.com/markets/kxtrumpphoto
+
+[ 31] 🎯 Flux Kalshi · Kalshi · 02/01 12:39
+   Will Gasoline (All Types) in U.S. City Average for December 2026 be above 328?
+   5,081 $ échangés en 24 h sur « YES — Above 328 » à 35 % — 48 % de tout le volume historique du marché [Economics]
+   https://kalshi.com/markets/kxusgascpi
+```
