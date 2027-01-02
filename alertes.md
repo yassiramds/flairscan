@@ -7979,3 +7979,47 @@
    79 % → 100 % en 1 h · volume 24 h 146,305 $
    https://polymarket.com/event/iran-full-airspace-closure-byptptpt-20261127
 ```
+
+## Scan du 02/01/2027 01:27
+
+```
+[ 80] 🚀 Envolée de cote · Kalshi · 02/01 01:26
+   Best AI at the end of 2027? (Arena AI) — Grok
+   60 % → 14 % en 24 h · volume 24 h 10,768 $
+   https://kalshi.com/markets/kxllm1
+
+[ 75] 🚀 Envolée de cote · Polymarket · 02/01 01:26
+   Iran full airspace closure by January 31, 2027?
+   36 % → 100 % en 24 h · volume 24 h 72,726 $
+   https://polymarket.com/event/iran-full-airspace-closure-byptptpt-20261127
+
+[ 73] 🚀 Envolée de cote · Kalshi · 02/01 01:26
+   Google market share this week (OpenRouter) — Above 10.9%
+   38 % → 99 % en 24 h · volume 24 h 11,892 $
+   https://kalshi.com/markets/kxgoogshare
+
+[ 69] 🚀 Envolée de cote · Kalshi · 02/01 01:26
+   Pendulum Rotten Tomatoes score? — Above 10
+   37 % → 95 % en 24 h · volume 24 h 33,072 $
+   https://kalshi.com/markets/kxrt
+
+[ 54] 🎯 Flux Kalshi · Kalshi · 02/01 01:26
+   Karoshi Rotten Tomatoes score?
+   5,004 $ échangés en 24 h sur « YES — Above 65 » à 19 % — 74 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+
+[ 45] 🎯 Flux Kalshi · Kalshi · 02/01 01:26
+   Karoshi Rotten Tomatoes score?
+   8,523 $ échangés en 24 h sur « YES — Above 55 » à 34 % — 83 % de tout le volume historique du marché [Entertainment]
+   https://kalshi.com/markets/kxrt
+
+[ 29] 🚀 Envolée de cote · Kalshi · 02/01 01:26
+   Artificial Rotten Tomatoes score? — Above 88
+   45 % → 70 % en 24 h · volume 24 h 6,177 $
+   https://kalshi.com/markets/kxrt
+
+[ 27] 🚀 Envolée de cote · Kalshi · 02/01 01:26
+   Pendulum Rotten Tomatoes score? — Above 5
+   76 % → 99 % en 24 h · volume 24 h 20,631 $
+   https://kalshi.com/markets/kxrt
+```
