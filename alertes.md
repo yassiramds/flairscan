@@ -8310,3 +8310,23 @@
    5,081 $ échangés en 24 h sur « YES — Above 328 » à 35 % — 48 % de tout le volume historique du marché [Economics]
    https://kalshi.com/markets/kxusgascpi
 ```
+
+## Scan du 02/01/2027 15:30
+
+```
+[100] 🚀 Envolée de cote · Polymarket · 02/01 15:29
+   Will Elon Musk post 240+ tweets from December 31 to January 2, 2027?
+   1 % → 100 % en 24 h · volume 24 h 299,485 $
+   https://polymarket.com/event/elon-musk-of-tweets-december-31-january-2-2027
+
+[100] 🚀 Envolée de cote · Kalshi · 02/01 15:29
+   Will Tesla release Q4 FY2026 earnings the week ending Jan 22, 2027?
+   1 % → 84 % en 24 h · volume 24 h 5,935 $
+   https://kalshi.com/markets/kxtslaearn
+
+[ 50] 🕵️ Wallet frais · Polymarket · 02/01 15:18
+   Iran leadership change by January 31, 2027?
+   3,160 $ sur « No » à 32 % → gain potentiel 9,818 $ (1 ordre(s))
+   Portefeuille 0x9F49c3413Dd82A239e16D9 — créé il y a 314.7 j, 20 trades au total
+   https://polymarket.com/market/iran-leadership-change-by-january-31-2027
+```
