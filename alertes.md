@@ -8023,3 +8023,12 @@
    76 % → 99 % en 24 h · volume 24 h 20,631 $
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 02/01/2027 01:42
+
+```
+[ 75] 🚀 Envolée de cote · Polymarket · 02/01 01:42
+   Israeli airspace closed by January 31, 2027?
+   36 % → 98 % en 24 h · volume 24 h 88,851 $
+   https://polymarket.com/event/israeli-airspace-closed-by
+```
