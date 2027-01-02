@@ -8282,3 +8282,17 @@
    Portefeuille happyotter4426 — créé il y a 0.8 j, 2 trades au total
    https://polymarket.com/market/will-the-iranian-regime-fall-by-march-31-2027
 ```
+
+## Scan du 02/01/2027 11:54
+
+```
+[ 98] 🎯 Flux Kalshi · Kalshi · 02/01 11:54
+   Will the President be impeached before Feb 1, 2027?
+   42,489 $ échangés en 24 h sur « YES — Before Feb 1, 2027 » à 10 % — 42 % de tout le volume historique du marché [Politics]
+   https://kalshi.com/markets/kximpeach
+
+[ 42] 🎯 Flux Kalshi · Kalshi · 02/01 11:54
+   Will Jon Ossoff win the 2028 Georgia Democratic primary?
+   6,340 $ échangés en 24 h sur « YES — Jon Ossoff » à 30 % — 64 % de tout le volume historique du marché [Elections]
+   https://kalshi.com/markets/kxdpresprimary
+```
