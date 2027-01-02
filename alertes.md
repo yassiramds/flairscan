@@ -8240,3 +8240,12 @@
    38 % → 61 % en 24 h · volume 24 h 6,434 $
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 02/01/2027 08:52
+
+```
+[ 47] 🚀 Envolée de cote · Kalshi · 02/01 08:52
+   Pendulum Rotten Tomatoes score? — Above 17
+   33 % → 73 % en 24 h · volume 24 h 7,559 $
+   https://kalshi.com/markets/kxrt
+```
