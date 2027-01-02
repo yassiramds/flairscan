@@ -8258,3 +8258,17 @@
    67 % → 36 % en 24 h · volume 24 h 8,998 $
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 02/01/2027 10:23
+
+```
+[ 99] 🚀 Envolée de cote · Kalshi · 02/01 10:23
+   Google market share this week (OpenRouter) — Above 11.6%
+   8 % → 70 % en 24 h · volume 24 h 5,828 $
+   https://kalshi.com/markets/kxgoogshare
+
+[ 99] 🚀 Envolée de cote · Kalshi · 02/01 10:23
+   Google market share this week (OpenRouter) — Above 12.0%
+   10 % → 72 % en 24 h · volume 24 h 5,342 $
+   https://kalshi.com/markets/kxgoogshare
+```
