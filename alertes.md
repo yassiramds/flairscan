@@ -8128,3 +8128,24 @@
    10 % → 26 % en 1 h · volume 24 h 111,954 $
    https://polymarket.com/event/which-countries-will-join-the-mecca-agreement-by-december-31-2027
 ```
+
+## Scan du 02/01/2027 05:31
+
+```
+[100] 🚀 Envolée de cote · Polymarket · 02/01 05:31
+   Will Lebanon join the Mecca Agreement by December 31, 2027?
+   8 % → 85 % en 1 h · volume 24 h 97,671 $
+   https://polymarket.com/event/which-countries-will-join-the-mecca-agreement-by-december-31-2027
+
+[ 88] 🕵️ Wallet frais · Polymarket · 02/01 05:17
+   Will Lebanon join the Mecca Agreement by December 31, 2027?
+   11,503 $ sur « No » à 12 % → gain potentiel 96,497 $ (2 ordre(s))
+   Portefeuille punchybobcat6142 — créé il y a 0.6 j, 0 trades au total
+   https://polymarket.com/market/will-lebanon-join-the-mecca-agreement-by-december-31-2027
+
+[ 80] 🕵️ Wallet frais · Polymarket · 02/01 05:20
+   Will Oman join the Mecca Agreement by December 31, 2027?
+   6,536 $ sur « No » à 12 % → gain potentiel 55,382 $ (1 ordre(s))
+   Portefeuille punchybobcat6142 — créé il y a 0.6 j, 0 trades au total
+   https://polymarket.com/market/will-oman-join-the-mecca-agreement-by-december-31-2027
+```
