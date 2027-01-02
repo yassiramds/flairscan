@@ -8149,3 +8149,12 @@
    Portefeuille punchybobcat6142 — créé il y a 0.6 j, 0 trades au total
    https://polymarket.com/market/will-oman-join-the-mecca-agreement-by-december-31-2027
 ```
+
+## Scan du 02/01/2027 05:46
+
+```
+[ 55] 🚀 Envolée de cote · Polymarket · 02/01 05:46
+   Will Oman join the Mecca Agreement by December 31, 2027?
+   12 % → 36 % en 1 h · volume 24 h 57,885 $
+   https://polymarket.com/event/which-countries-will-join-the-mecca-agreement-by-december-31-2027
+```
