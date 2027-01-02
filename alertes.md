@@ -8061,3 +8061,12 @@
    99 % → 78 % en 24 h · volume 24 h 16,058 $
    https://kalshi.com/markets/kxgrok
 ```
+
+## Scan du 02/01/2027 02:28
+
+```
+[ 57] 🚀 Envolée de cote · Polymarket · 02/01 02:28
+   Will Elon Musk post 140-164 tweets from December 31 to January 2, 2027?
+   27 % → 0 % en 24 h · volume 24 h 62,175 $
+   https://polymarket.com/event/elon-musk-of-tweets-december-31-january-2-2027
+```
