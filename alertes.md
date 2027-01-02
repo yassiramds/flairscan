@@ -8272,3 +8272,13 @@
    10 % → 72 % en 24 h · volume 24 h 5,342 $
    https://kalshi.com/markets/kxgoogshare
 ```
+
+## Scan du 02/01/2027 10:53
+
+```
+[ 80] 🕵️ Wallet frais · Polymarket · 02/01 10:43
+   Will the Iranian regime fall by March 31, 2027?
+   4,200 $ sur « Yes » à 8 % → gain potentiel 51,319 $ (1 ordre(s))
+   Portefeuille happyotter4426 — créé il y a 0.8 j, 2 trades au total
+   https://polymarket.com/market/will-the-iranian-regime-fall-by-march-31-2027
+```
