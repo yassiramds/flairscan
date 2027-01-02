@@ -8177,3 +8177,38 @@
    53 % → 33 % en 24 h · volume 24 h 10,422 $
    https://kalshi.com/markets/kxrt
 ```
+
+## Scan du 02/01/2027 07:21
+
+```
+[ 88] 🕵️ Wallet frais · Polymarket · 02/01 06:38
+   Will Hillary Clinton Testify to Congress about Epstein?
+   14,898 $ sur « No » à 16 % → gain potentiel 93,399 $ (2 ordre(s))
+   Portefeuille punchybobcat6142 — créé il y a 0.7 j, 0 trades au total
+   https://polymarket.com/market/will-hillary-clinton-testify-to-congress-about-epstein-20261217
+
+[ 55] 🎯 Flux Kalshi · Kalshi · 02/01 07:20
+   Best AI at the end of 2027? (Arena AI)
+   6,551 $ échangés en 24 h sur « YES — Claude » à 22 % — 82 % de tout le volume historique du marché [Science and Technology]
+   https://kalshi.com/markets/kxllm1
+
+[ 46] 🚀 Envolée de cote · Polymarket · 02/01 07:20
+   Will Hillary Clinton Testify to Congress about Epstein?
+   12 % → 30 % en 1 h · volume 24 h 93,881 $
+   https://polymarket.com/event/who-will-testify-to-congress-about-epstein-by-june-30-2027
+
+[ 45] 🎯 Flux Kalshi · Kalshi · 02/01 07:20
+   Will Pete Hegseth be impeached before Feb 1, 2027?
+   5,077 $ échangés en 24 h sur « YES — Before Feb 1, 2027 » à 21 % — 41 % de tout le volume historique du marché [Politics]
+   https://kalshi.com/markets/kxhegsethimpeach
+
+[ 28] 🚀 Envolée de cote · Kalshi · 02/01 07:20
+   Will Trump golf on Jan 1, 2027?
+   86 % → 62 % en 24 h · volume 24 h 5,622 $
+   https://kalshi.com/markets/kxtrumpgolfd
+
+[ 25] 🚀 Envolée de cote · Kalshi · 02/01 07:20
+   Will Pete Hegseth be impeached before Mar 1, 2027? — Before Mar 1, 2027
+   38 % → 59 % en 24 h · volume 24 h 8,264 $
+   https://kalshi.com/markets/kxhegsethimpeach
+```
