@@ -7880,3 +7880,102 @@
    43 % → 65 % en 1 h · volume 24 h 147,558 $
    https://polymarket.com/event/iran-leadership-change-by
 ```
+
+## Scan du 02/01/2027 01:11
+
+```
+[100] 🚀 Envolée de cote · Polymarket · 02/01 01:11
+   Israel x Iran ceasefire continues through January 2, 2027?
+   76 % → 0 % en 24 h · volume 24 h 4,960,166 $
+   https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20261126
+
+[100] 🚀 Envolée de cote · Polymarket · 02/01 01:11
+   Israel x Iran ceasefire continues through January 3, 2027?
+   75 % → 0 % en 24 h · volume 24 h 744,289 $
+   https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20261126
+
+[100] 🚀 Envolée de cote · Polymarket · 02/01 01:11
+   Israel x Iran ceasefire continues through January 4, 2027?
+   72 % → 0 % en 24 h · volume 24 h 277,284 $
+   https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20261126
+
+[100] 🚀 Envolée de cote · Polymarket · 02/01 01:11
+   Israel x Iran ceasefire continues through January 5, 2027?
+   70 % → 0 % en 24 h · volume 24 h 209,623 $
+   https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20261126
+
+[100] 🚀 Envolée de cote · Polymarket · 02/01 01:11
+   Israel x Iran ceasefire continues through January 8, 2027?
+   66 % → 0 % en 24 h · volume 24 h 114,086 $
+   https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20261126
+
+[ 99] 🚀 Envolée de cote · Polymarket · 02/01 01:11
+   US x Iran effective ceasefire continues through January 2, 2027?
+   62 % → 0 % en 24 h · volume 24 h 527,830 $
+   https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261231
+
+[ 97] 🚀 Envolée de cote · Polymarket · 02/01 01:11
+   Israel x Iran ceasefire continues through January 15, 2027?
+   60 % → 0 % en 24 h · volume 24 h 71,950 $
+   https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20261126
+
+[ 87] 🚀 Envolée de cote · Polymarket · 02/01 01:11
+   Israel x Iran ceasefire continues through January 31, 2027?
+   52 % → 0 % en 24 h · volume 24 h 295,150 $
+   https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20261126
+
+[ 85] 🚀 Envolée de cote · Polymarket · 02/01 01:11
+   Iran leadership change by January 31, 2027?
+   9 % → 59 % en 24 h · volume 24 h 1,004,081 $
+   https://polymarket.com/event/iran-leadership-change-by
+
+[ 82] 🚀 Envolée de cote · Polymarket · 02/01 01:11
+   Iran leadership change by February 28, 2027?
+   15 % → 62 % en 24 h · volume 24 h 97,428 $
+   https://polymarket.com/event/iran-leadership-change-by
+
+[ 79] 🚀 Envolée de cote · Polymarket · 02/01 01:11
+   Iran leadership change by March 31, 2027?
+   18 % → 62 % en 24 h · volume 24 h 152,045 $
+   https://polymarket.com/event/iran-leadership-change-by
+
+[ 77] 🚀 Envolée de cote · Polymarket · 02/01 01:11
+   US x Iran effective ceasefire continues through January 3, 2027?
+   44 % → 0 % en 24 h · volume 24 h 173,465 $
+   https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261231
+
+[ 77] 🚀 Envolée de cote · Polymarket · 02/01 01:11
+   Israel x Iran ceasefire continues through February 28, 2027?
+   44 % → 0 % en 24 h · volume 24 h 133,486 $
+   https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20261126
+
+[ 77] 🚀 Envolée de cote · Polymarket · 02/01 01:11
+   US x Iran effective ceasefire continues through January 4, 2027?
+   44 % → 0 % en 24 h · volume 24 h 67,712 $
+   https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261231
+
+[ 74] 🚀 Envolée de cote · Polymarket · 02/01 01:11
+   Israel x Iran ceasefire continues through March 31, 2027?
+   42 % → 0 % en 24 h · volume 24 h 88,737 $
+   https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20261126
+
+[ 63] 🚀 Envolée de cote · Polymarket · 02/01 01:11
+   Israel x Iran ceasefire continues through June 30, 2027?
+   32 % → 0 % en 24 h · volume 24 h 67,059 $
+   https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20261126
+
+[ 48] 🚀 Envolée de cote · Polymarket · 02/01 01:11
+   Iran leadership change by June 30, 2027?
+   28 % → 68 % en 24 h · volume 24 h 303,433 $
+   https://polymarket.com/event/iran-leadership-change-by
+
+[ 37] 🚀 Envolée de cote · Polymarket · 02/01 01:11
+   Iran leadership change by December 31, 2027?
+   38 % → 68 % en 24 h · volume 24 h 333,242 $
+   https://polymarket.com/event/iran-leadership-change-by
+
+[ 24] 🚀 Envolée de cote · Polymarket · 02/01 01:11
+   Iran full airspace closure by January 15, 2027?
+   79 % → 100 % en 1 h · volume 24 h 146,305 $
+   https://polymarket.com/event/iran-full-airspace-closure-byptptpt-20261127
+```
